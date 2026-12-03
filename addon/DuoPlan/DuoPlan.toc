@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Duo Plan |cff4fc6c0Deveol|r & |cff7cc47cDreamer|r
+## Notes: Questy, dungeony a gear 48-60 pre shamana a druida. /duo, /duo dalej
+## Author: Deveol
+## Version: 1.1.0
+## SavedVariables: DuoPlanDB
+## SavedVariablesPerCharacter: DuoPlanChar
+
+Data.lua
+DuoPlan.lua

@@ -1,0 +1,1993 @@
+[
+ {
+  "id": "teraz",
+  "h": "Teraz: Maraudon",
+  "lead": "Desolace, level 46–55. Všetky questy si zoberte pred vstupom – väčšina sa dá zdieľať, ale „nezdieľateľné“ musí každý zobrať sám.",
+  "notes": [
+   [
+    "",
+    "Prsteň, ktorý hľadáte: <b>Blackstone Ring</b> padá z Princess Theradras (posledný boss, ~44 %), +1 % hit a +20 AP. Hodí sa obom (Enh aj tank) – rollnite si. Ďalší prsteň je odmena z questu <b>Vyletongue Corruption</b> (Woodseed Hoop)."
+   ],
+   [
+    "warn",
+    "Pri odmenách z questov berte veci pre hlavný spec (shaman Enh, Dreamer tank). Off-spec gear zbierajte z dropov – quest sa dá odovzdať iba raz."
+   ]
+  ],
+  "groups": [
+   {
+    "h": "Questy",
+    "rows": [
+     {
+      "k": "q",
+      "id": "m1",
+      "n": "Shadowshard Fragments",
+      "lv": "38+",
+      "e": false,
+      "w": "Uthel'nay, Valley of Spirits, Orgrimmar · zdieľateľný",
+      "t": "10× Shadowshard Fragment z Shadowshard Rumblerov a Smasherov tesne pred Maraudonom.",
+      "r": "Zealous Shadowshard Pendant (+14 AP: Enh, tank) alebo Prodigious Shadowshard Pendant (spell dmg: Balance)"
+     },
+     {
+      "k": "q",
+      "id": "m2",
+      "n": "Vyletongue Corruption",
+      "lv": "41+",
+      "e": false,
+      "w": "Vark Battlescar, Shadowprey Village · nezdieľateľný",
+      "t": "Naplň Coated Cerulean Vial v oranžovom jazierku vonku (pravá cesta na rázcestí), vnútri vylieč 8 Vylestem Vines. Noxxious Scions sú imúnni na Nature – shaman Fire/Frost shock.",
+      "r": "Woodseed Hoop (prsteň) · Sagebrush Girdle (leather opasok – tank) · Branchclaw Gauntlets (plate)"
+     },
+     {
+      "k": "q",
+      "id": "m3",
+      "n": "Corruption of Earth and Seed",
+      "lv": "45+",
+      "e": false,
+      "w": "Selendra, Shadowprey Village · zdieľateľný",
+      "t": "Zabiť Princess Theradras.",
+      "r": "Thrash Blade · Resurgence Rod · Verdant Keeper's Aim"
+     },
+     {
+      "k": "q",
+      "id": "m4",
+      "n": "Twisted Evils",
+      "lv": "41+",
+      "e": false,
+      "w": "Willow, Kormek's Hut pri Thunderaxe Fortress · zdieľateľný",
+      "t": "15× Theradric Crystal Carving z mobov v Maraudone. Nameless Prophet vonku ich dáva 100 % a hneď sa respawnuje.",
+      "r": "Relentless Chain (mail hruď) · Sprightring Helm (leather) · Acumen Robes · Hulkstone Pauldrons"
+     },
+     {
+      "k": "q",
+      "id": "m5",
+      "n": "Legends of Maraudon → The Scepter of Celebras",
+      "lv": "41+",
+      "e": false,
+      "w": "Cavindra, jaskyňa pred Maraudonom · zdieľateľný",
+      "t": "Celebrian Rod (Noxxion) + Celebrian Diamond (Lord Vyletongue), potom zabiť Celebras the Cursed a počkať na rituál.",
+      "r": "Scepter of Celebras – teleport priamo do vnútornej časti (Inner)."
+     },
+     {
+      "k": "q",
+      "id": "m6",
+      "n": "The Pariah's Instructions",
+      "lv": "39+",
+      "e": false,
+      "w": "Centaur Pariah, cesta južne od Mannoroc Coven · nezdieľateľný",
+      "t": "Nameless Prophet → Amulet of Spirits, potom 5 Khanov (Kolk, Gelk, Magra, Maraudos, Veng) a ich drahokamy.",
+      "r": "Mark of the Chosen (trinket – tank, zostáva aj na 60)"
+     },
+     {
+      "k": "q",
+      "id": "m7",
+      "n": "Rot and Regret",
+      "lv": "45+",
+      "e": false,
+      "w": "obe frakcie · zadávateľa overte v Questie",
+      "t": "Quest pre Maraudon v dátach Forever.",
+      "r": "Overgrown Cuffs (leather zápästie – Dreamer) · Thornplated Cord (plate)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hinterlands",
+  "h": "Hinterlands – Revantusk Village",
+  "lead": "Level 48–51. Horde hub je na východnom pobreží. Elitky na Jintha'Alor sú vo dvojici zvládnuteľné od ~50 (tank + shaman s liečením), pullujte po jednom.",
+  "notes": [
+   [
+    "",
+    "Z questu Job Opening si shaman berie <b>Rune of the Guard Captain</b> (melee trinket, prebis pre Horde Enh). Dreamer tiež Rune – <b>Jewel of the Guard Captain</b> je caster verzia, ktorú Timesaver dáva do Balance prebisu."
+   ]
+  ],
+  "groups": [
+   {
+    "h": "Zobrať pred cestou",
+    "rows": [
+     {
+      "k": "q",
+      "id": "h1",
+      "n": "Ripple Recovery → Ripple Recovery (2) → A Sticky Situation → Ripple Delivery",
+      "lv": "48",
+      "e": false,
+      "w": "Dran a Malton Droffers, Droffers and Son Salvage, Orgrimmar",
+      "t": "Reťaz končí pri Gilveradin Sunchaser západne od Quel'Danil Lodge.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h2",
+      "n": "Lines of Communication",
+      "lv": "47",
+      "e": false,
+      "w": "Oran Snakewrithe, Magic Quarter, Undercity",
+      "t": "Plus Rin'ji is Trapped! → Rin'ji's Secret → Oran's Gratitude (Quel'Danil Lodge).",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h3",
+      "n": "Venom Bottles → Undamaged Venom Sac → Consult Master Gadrin → The Spider God",
+      "lv": "43–45",
+      "e": false,
+      "w": "Venom Bottle v Zun'watha; Apothecary Lydon (Tarren Mill); Master Gadrin (Sen'jin Village)",
+      "t": "Pokračuje na Summoning Shadra (55, elitný, skupina) a Venom to the Undercity.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h4",
+      "n": "The Atal'ai Exile → Return to Fel'Zerul",
+      "lv": "44",
+      "e": false,
+      "w": "Fel'zerul, Stonard (predpoklad Pool of Tears)",
+      "t": "Otvára Sunken Temple quest Jammal'an the Prophet – pre tanka dôležité.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "h": "Revantusk Village",
+    "rows": [
+     {
+      "k": "q",
+      "id": "h5",
+      "n": "Avenging the Fallen",
+      "lv": "48",
+      "e": false,
+      "w": "Huntsman Markhor",
+      "t": "Zabiť Razorbeak Skylord a priniesť Skylord Plume.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h6",
+      "n": "Hunt the Savages · Stalking the Stalkers",
+      "lv": "48",
+      "e": false,
+      "w": "Huntsman Markhor",
+      "t": "Dva kill questy v okolí.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h7",
+      "n": "Cannibalistic Cousins",
+      "lv": "48",
+      "e": false,
+      "w": "Mystic Yayo'jin",
+      "t": "",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h8",
+      "n": "Gammerita, Mon! → Snapjaws, Mon!",
+      "lv": "48–50",
+      "e": false,
+      "w": "Katoom the Angler",
+      "t": "Korytnačky na pobreží.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h9",
+      "n": "Lard Lost His Lunch",
+      "lv": "49",
+      "e": false,
+      "w": "Revantusk Village",
+      "t": "",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h10",
+      "n": "Separation Anxiety",
+      "lv": "50",
+      "e": true,
+      "w": "Huntsman Markhor",
+      "t": "Lebka a kosti Huntsman Malkhor.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h11",
+      "n": "Message to the Wildhammer (3 časti)",
+      "lv": "48–50",
+      "e": false,
+      "w": "Otho Moji'ko",
+      "t": "PvP quest proti Aerie Peak – na Normal rulesete nechajte na koniec alebo vynechajte.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "h": "Jintha'Alor (elitné)",
+    "rows": [
+     {
+      "k": "q",
+      "id": "h12",
+      "n": "Kidnapped Elder Torntusk! → Recover the Key! → Return to Primal Torntusk",
+      "lv": "51",
+      "e": true,
+      "w": "Primal Torntusk, Revantusk",
+      "t": "Elder Torntusk je väznený na Jintha'Alor.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "h13",
+      "n": "Job Opening: Guard Captain of Revantusk Village",
+      "lv": "51",
+      "e": true,
+      "w": "Call to Arms! tabuľa → Primal Torntusk",
+      "t": "Vybiť Vilebranch Berserkers, Shadow Hunters, Blood Drinkers a Soul Eaters (v Classic 20 z každého).",
+      "r": "Rune of the Guard Captain (melee) alebo Jewel of the Guard Captain (caster)"
+     },
+     {
+      "k": "q",
+      "id": "h14",
+      "n": "Wanted: Vile Priestess Hexx and Her Minions",
+      "lv": "51",
+      "e": true,
+      "w": "Call to Arms! tabuľa",
+      "t": "Hexx je úplne hore na Jintha'Alor.",
+      "r": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dalej",
+  "h": "Dungeony a zóny 50–60",
+  "lead": "Odporúčané poradie po Maraudone. Alcaz Prison a Blackmaw Hold sú nové a majú dobré questové odmeny.",
+  "notes": [],
+  "groups": [
+   {
+    "h": "Alcaz Prison (48–55, nové) – Dustwallow Marsh",
+    "rows": [
+     {
+      "k": "q",
+      "id": "a1",
+      "n": "No Orc Left Behind → The Honor of the Kor'kron → Bad News for Folkar → Thrall Needs to Know",
+      "lv": "48+",
+      "e": false,
+      "w": "Sergeant Ulka pred väznicou (70.4, 19.0); vchod v suteréne veže (75.3, 14.1)",
+      "t": "Nájsť Commandera Folkara, stopy Varian Wrynna (Perfumed Note po Blazeroarovi), správa Thrallovi. Finálny boss je 53, nechoďte skôr ako ~50.",
+      "r": "Fatebound Buckler (štít) · Courier's Clasp (krk) · Dustwallow Dirk"
+     },
+     {
+      "k": "q",
+      "id": "a2",
+      "n": "Blood Red Bandanas",
+      "lv": "48+",
+      "e": false,
+      "w": "pravdepodobne Kor'kron pri väznici → Eitrigg, Grommash Hold",
+      "t": "8× Blood Red Bandana z Defias strážcov.",
+      "r": "Bloodsplattered Bandana (leather hlava, +17 Sta – tank) · Makeshift Belt"
+     },
+     {
+      "k": "q",
+      "id": "a3",
+      "n": "A Little Payback",
+      "lv": "53",
+      "e": false,
+      "w": "zadávateľa overte v Questie",
+      "t": "15 Strashaz Soldiers, 8 Strashaz Enchantresses, hlava Tidemistress Ca'zass.",
+      "r": "Naga Scale Spaulders (mail) · Kor'kron Battle Gauntlets · Marshdweller's Pants"
+     },
+     {
+      "k": "q",
+      "id": "a4",
+      "n": "The Missing Kor'kron · The Elite of the Elite",
+      "lv": "53",
+      "e": false,
+      "w": "Nazeer Bloodpike, Brackenwall Village",
+      "t": "Pravdepodobné úvodné questy k väznici.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "h": "Zul'Farrak (44–54) a Sunken Temple (50–60)",
+    "rows": [
+     {
+      "k": "q",
+      "id": "z1",
+      "n": "Divino-matic Rod",
+      "lv": "45+",
+      "e": false,
+      "w": "Zul'Farrak",
+      "t": "",
+      "r": "Masons Fraternity Ring (+14 Agi – Enh aj tank)"
+     },
+     {
+      "k": "q",
+      "id": "z2",
+      "n": "Tiara of the Deep",
+      "lv": "45+",
+      "e": false,
+      "w": "Zul'Farrak (Hydromancer Velratha)",
+      "t": "",
+      "r": "Dank Shoulderpads (leather, +13 Sta – tank)"
+     },
+     {
+      "k": "q",
+      "id": "z3",
+      "n": "Gahz'rilla",
+      "lv": "45+",
+      "e": false,
+      "w": "Zul'Farrak",
+      "t": "",
+      "r": "Carrot on a Stick (+3 % rýchlosť mountu)"
+     },
+     {
+      "k": "q",
+      "id": "st1",
+      "n": "The Temple of Atal'Hakkar",
+      "lv": "50",
+      "e": false,
+      "w": "Horde verzia",
+      "t": "",
+      "r": "Guardian Talisman"
+     },
+     {
+      "k": "q",
+      "id": "st2",
+      "n": "Jammal'an the Prophet",
+      "lv": "53",
+      "e": false,
+      "w": "Atal'ai Exile, Shadra'Alor (Hinterlands)",
+      "t": "",
+      "r": "Leggings of Freedom and Sorrow (leather, +8 Defense – tank) · Helm of Exile (mail Int)"
+     },
+     {
+      "k": "q",
+      "id": "st3",
+      "n": "The God Hakkar",
+      "lv": "53",
+      "e": false,
+      "w": "Sunken Temple",
+      "t": "",
+      "r": "Shapeshifter's Helm (leather, +7 Defense – tank) · Gemburst Circlet · Avenguard Helm"
+     },
+     {
+      "k": "q",
+      "id": "st4",
+      "n": "The Essence of Eranikus",
+      "lv": "53",
+      "e": false,
+      "w": "Sunken Temple",
+      "t": "",
+      "r": "Chained Essence of Eranikus (trinket)"
+     }
+    ]
+   },
+   {
+    "h": "Triedne questy",
+    "rows": [
+     {
+      "k": "q",
+      "id": "c1",
+      "n": "Shaman: Elemental Mastery",
+      "lv": "50",
+      "e": false,
+      "w": "shaman trainer (Horde)",
+      "t": "",
+      "r": "Azurite Fists · Enamored Water Spirit · Wildstaff"
+     },
+     {
+      "k": "q",
+      "id": "c2",
+      "n": "Druid: Torwa Pathfinder",
+      "lv": "50",
+      "e": false,
+      "w": "Un'Goro Crater",
+      "t": "",
+      "r": "Grizzled Pelt · Forest's Embrace · Moonshadow Stave"
+     },
+     {
+      "k": "q",
+      "id": "c3",
+      "n": "Shaman: Material Assistance",
+      "lv": "60",
+      "e": false,
+      "w": "shaman class quest",
+      "t": "",
+      "r": "Skyfury Helm alebo Skyfury Gauntlets (Gauntlets = Enh prebis podľa Timesaver)"
+     }
+    ]
+   },
+   {
+    "h": "Azshara: Blackmaw Hold (55–60, nové) + Timbermaw",
+    "rows": [
+     {
+      "k": "q",
+      "id": "b1",
+      "n": "Get to the Roots of It",
+      "lv": "45+",
+      "e": false,
+      "w": "Jediga, Valormok (Azshara) → Nara Wildmane (Thunder Bluff); predpoklad Beneath Nordrassil",
+      "t": "10 Nordrassil Root Caps v dungeone.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "b2",
+      "n": "Blackmaw Magic",
+      "lv": "52+",
+      "e": false,
+      "w": "Muln Earthfury, Skywatcher Plateau (Mulgore)",
+      "t": "Zabiť Elder Shaman Bloodmane, priniesť Blackmaw Ritual Totem.",
+      "r": "+300 Earthen Ring rep"
+     },
+     {
+      "k": "q",
+      "id": "b3",
+      "n": "The Twin Bears",
+      "lv": "47+",
+      "e": false,
+      "w": "Lorekeeper Nok, Ursolan (sever Azshary) · Timbermaw neutral",
+      "t": "Totem of Ursoc a Totem of Ursol v dungeone.",
+      "r": "Guidance of Ursoc (plášť Str – Enh/tank) · Wisdom of Ursol (caster)"
+     },
+     {
+      "k": "q",
+      "id": "b4",
+      "n": "Claws That Rend, Tusks That Gore",
+      "lv": "—",
+      "e": false,
+      "w": "Ogtinc (stred Azshary)",
+      "t": "Drop z Withermaw a Bonesnout the Unbroken.",
+      "r": "Great Bear Claw · Staff of Wild Beasts · Wild Malleus"
+     },
+     {
+      "k": "q",
+      "id": "b5",
+      "n": "A Lost Memento",
+      "lv": "47+",
+      "e": false,
+      "w": "Feathered Charm Necklace z mobov → Un'ell",
+      "t": "",
+      "r": "Nama's Cherished Necklace (krk, AP)"
+     },
+     {
+      "k": "q",
+      "id": "b6",
+      "n": "Blackmaw Pouches (opakovateľný)",
+      "lv": "55+",
+      "e": false,
+      "w": "Ekkal, Ruins of Eldarath",
+      "t": "5 pouchov z mobov; potom opakovateľne za 100 Timbermaw rep.",
+      "r": "+150 Timbermaw Hold"
+     },
+     {
+      "k": "q",
+      "id": "b7",
+      "n": "Blackmaw Reclamation",
+      "lv": "47+",
+      "e": false,
+      "w": "Gatekeeper Rageroar, Ursolan · po 5-dielnej reťazi (Legashi Threat / Master Feardred)",
+      "t": "Zabiť Varrox Bleakhoof.",
+      "r": "Ouroboros Ring (tank prebis) · Engraved Band (Enh) · Eagle's Head Signet · Malefactor's End"
+     },
+     {
+      "k": "q",
+      "id": "b8",
+      "n": "Deadwood of the North · Winterfall Activity",
+      "lv": "45+",
+      "e": false,
+      "w": "Timbermaw questy (Felwood / Winterspring)",
+      "t": "Timbermaw reputácia je potrebná na LW patterny u Meilosha.",
+      "r": "Helm of the Pathfinder · Gloves of the Pathfinder · Vest of the Den Watcher"
+     }
+    ]
+   },
+   {
+    "h": "Ostatné 52–60",
+    "rows": [
+     {
+      "k": "q",
+      "id": "o1",
+      "n": "Blackrock Depths – questy a Ring of Law",
+      "lv": "52+",
+      "e": false,
+      "w": "Searing Gorge / Burning Steppes",
+      "t": "Ring of Law = The Gladiator mail set (shaman). Magmus = Totem of Rage (Enh). Lokhtos Darkbargainer predáva LW patterny.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "o2",
+      "n": "Dire Maul East (Warpwood Quarter)",
+      "lv": "54+",
+      "e": false,
+      "w": "Feralas",
+      "t": "Alzzin → Ring of Demonic Guile. Warpwood Treant → Pattern: Living Crown (Resto). Vonku Gordok Ogre-Mage → Pattern: Dawn Armor.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "o3",
+      "n": "Mount Hyjal – reťaz až po Work Well Done",
+      "lv": "55–60",
+      "e": false,
+      "w": "Vstup cez Darkwhisper Gorge (južný Winterspring); Ketharas, Tiala Whitemane",
+      "t": "The Staff of the Mountain → Paying Back the Pact (elite) → Ve'han's Fall (elite) → Work Well Done (stačí level 54).",
+      "r": "Vyberte 1: Horn of Ve'han (tank prebis) · Hermit's Pauldron (Enh) · Ring of Nature's Cycles · Wild Wristguards · Ketharas' Linked Belt"
+     },
+     {
+      "k": "q",
+      "id": "o4",
+      "n": "Quest In Dreams (Tirion Fordring, WPL)",
+      "lv": "58+",
+      "e": false,
+      "w": "Western Plaguelands, reťaz od Tiriona Fordringa",
+      "t": "Enh si vyberá Mark of Fordring, Resto Fordring's Seal – iba jedno na postavu.",
+      "r": "Mark of Fordring (Enh krk) · Fordring's Seal (Resto prsteň)"
+     },
+     {
+      "k": "q",
+      "id": "o5",
+      "n": "Tier 0 farma (Scholo, Strat, LBRS, UBRS)",
+      "lv": "58+",
+      "e": false,
+      "w": "Shaman: The Elements · Druid: Wildheart Raiment",
+      "t": "Gandling = hlava pre oboch, Drakkisath = hruď, Baron Rivendare = nohy. Opasok, zápästia a ruky sú BoE – pozrite AH.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "o6",
+      "n": "Tier 0.5 reťaz (An Earnest Proposition)",
+      "lv": "58+",
+      "e": false,
+      "w": "Mokvar, Grommash Hold, Orgrimmar",
+      "t": "Potrebný celý Tier 0, Honored s Argent Dawn a okolo 220 g. Pri každom odovzdaní vyberte verziu pre spec. Druhý spec sa potom dá dokúpiť u Mokvara.",
+      "r": "Shaman: The Five Thunders · Druid: Feralheart Raiment"
+     },
+     {
+      "k": "q",
+      "id": "o7",
+      "n": "Pix Xizzix – Tarnished Undermine Reals",
+      "lv": "55+",
+      "e": false,
+      "w": "Booty Bay",
+      "t": "Reals padajú z bossov 55+ dungeonov. Predáva Stalwart Cloak, Adaptive Combat Assistant, Howler's Furs, Channeler's Ring, Serenity Field, Weakness Analyzer, idoly…",
+      "r": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "leveling",
+  "h": "Leveling gear 48–58",
+  "lead": "Čo zobrať cestou. Každý riadok patrí jednej postave. Ak niečo chcete obaja (napr. Blackstone Ring), rollnite.",
+  "notes": [],
+  "groups": [
+   {
+    "h": "Shaman",
+    "rows": [
+     {
+      "k": "g",
+      "id": "ls1",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Prsteň",
+      "n": "Blackstone Ring",
+      "src": "Maraudon – Princess Theradras",
+      "alt": "+1 % hit, +20 AP · roll s Dreamerom"
+     },
+     {
+      "k": "g",
+      "id": "ls2",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Zápästie",
+      "n": "Bracers of the Stone Princess",
+      "src": "Maraudon – Princess Theradras",
+      "alt": "+28 AP"
+     },
+     {
+      "k": "g",
+      "id": "ls3",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Ruky",
+      "n": "Rockgrip Gauntlets",
+      "src": "Maraudon – Landslide",
+      "alt": "+28 AP"
+     },
+     {
+      "k": "g",
+      "id": "ls4",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hlava",
+      "n": "Bloomsprout Headpiece",
+      "src": "Maraudon – Meshlok the Harvester",
+      "alt": "+36 AP, mail"
+     },
+     {
+      "k": "g",
+      "id": "ls5",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Krk",
+      "n": "Zealous Shadowshard Pendant",
+      "src": "Quest Shadowshard Fragments",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls6",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Krk",
+      "n": "Sentimental Locket",
+      "src": "Alcaz Prison – Katerina the Cleaner",
+      "alt": "+7 Str"
+     },
+     {
+      "k": "g",
+      "id": "ls7",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hruď",
+      "n": "Cutthroat Chestguard",
+      "src": "Alcaz Prison – Katerina the Cleaner",
+      "alt": "+20 Sta, +32 AP"
+     },
+     {
+      "k": "g",
+      "id": "ls8",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Prsteň",
+      "n": "Masons Fraternity Ring",
+      "src": "Quest Divino-matic Rod (ZF)",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls9",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hruď",
+      "n": "Sacrificial Chain Vest",
+      "src": "Zul'Farrak – Theka the Martyr",
+      "alt": "+34 AP"
+     },
+     {
+      "k": "g",
+      "id": "ls10",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hlava",
+      "n": "Undying Headdress",
+      "src": "Zul'Farrak – Nekrum Gutchewer",
+      "alt": "+26 AP"
+     },
+     {
+      "k": "g",
+      "id": "ls11",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Trinket",
+      "n": "Rune of the Guard Captain",
+      "src": "Quest Job Opening (Hinterlands)",
+      "alt": "zostáva aj na 60"
+     },
+     {
+      "k": "g",
+      "id": "ls12",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Ruky",
+      "n": "Bricksteel Gauntlets",
+      "src": "Quest Runecloth (Horde)",
+      "alt": "+18 Str"
+     },
+     {
+      "k": "g",
+      "id": "ls13",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hlava",
+      "n": "Impish Chain Hood",
+      "src": "Blackmaw Hold – Impaan the Imprisoner",
+      "alt": "+34 AP"
+     },
+     {
+      "k": "g",
+      "id": "ls14",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "2H",
+      "n": "Flameslash Crescent",
+      "src": "Blackmaw Hold – Impaan the Imprisoner",
+      "alt": "Method ho dáva ako dostupnejšiu alternatívu zbrane"
+     },
+     {
+      "k": "g",
+      "id": "ls15",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Prsteň",
+      "n": "Engraved Band",
+      "src": "Quest Blackmaw Reclamation",
+      "alt": "+14 Str, +0,5 % crit"
+     },
+     {
+      "k": "g",
+      "id": "ls16",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Plášť",
+      "n": "Guidance of Ursoc",
+      "src": "Quest The Twin Bears",
+      "alt": "+10 Str"
+     },
+     {
+      "k": "g",
+      "id": "ls17",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Zbraň",
+      "n": "Charstone Dirk",
+      "src": "Maraudon – Princess Theradras",
+      "alt": "+116 healing"
+     },
+     {
+      "k": "g",
+      "id": "ls18",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Zápästie",
+      "n": "Seascale Bracers",
+      "src": "Alcaz Prison – Tidemistress Ca'zass",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls19",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Hruď",
+      "n": "Gahz'rilla Scale Armor",
+      "src": "Zul'Farrak – Gahz'rilla",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls20",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Pás",
+      "n": "Deep Ritual Girdle",
+      "src": "Zul'Farrak – Hydromancer Velratha",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls21",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Plecia",
+      "n": "Sandfury Pauldrons",
+      "src": "Zul'Farrak – Theka the Martyr",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls22",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Hlava",
+      "n": "Horns of Eranikus",
+      "src": "Sunken Temple – Shade of Eranikus",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ls23",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Zbraň",
+      "n": "Fist of Revelation",
+      "src": "Blackmaw Hold – Gortek the Apprentice",
+      "alt": "+124 healing"
+     }
+    ]
+   },
+   {
+    "h": "Dreamer (druid)",
+    "rows": [
+     {
+      "k": "g",
+      "id": "ld1",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Prsteň",
+      "n": "Blackstone Ring",
+      "src": "Maraudon – Princess Theradras",
+      "alt": "roll so shamanom"
+     },
+     {
+      "k": "g",
+      "id": "ld2",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Pás",
+      "n": "Sagebrush Girdle",
+      "src": "Quest Vyletongue Corruption",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld3",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Trinket",
+      "n": "Mark of the Chosen",
+      "src": "Quest The Pariah's Instructions",
+      "alt": "zostáva aj na 60"
+     },
+     {
+      "k": "g",
+      "id": "ld4",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Topánky",
+      "n": "Albino Crocscale Boots",
+      "src": "Maraudon – Rotgrip",
+      "alt": "+20 Agi"
+     },
+     {
+      "k": "g",
+      "id": "ld5",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Krk",
+      "n": "Zealous Shadowshard Pendant",
+      "src": "Quest Shadowshard Fragments",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld6",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Set",
+      "n": "Defias Enforcer's Garb (5 kusov)",
+      "src": "Alcaz Prison: Shoulderpads (The Questioner), Legguards (Blazeroar), Mask/Chest/Prowlers BoE z trashu",
+      "alt": "3 kusy +15 Sta, 5 kusov crit proc"
+     },
+     {
+      "k": "g",
+      "id": "ld7",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Trinket",
+      "n": "Fingerbreaker Stamp",
+      "src": "Alcaz Prison – The Questioner",
+      "alt": "+6 Defense"
+     },
+     {
+      "k": "g",
+      "id": "ld8",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Plášť",
+      "n": "Blackmetal Cape",
+      "src": "Zul'Farrak – Sergeant Bly",
+      "alt": "+12 Agi"
+     },
+     {
+      "k": "g",
+      "id": "ld9",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Plecia",
+      "n": "Dank Shoulderpads",
+      "src": "Quest Tiara of the Deep (ZF)",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld10",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Prsteň",
+      "n": "Masons Fraternity Ring",
+      "src": "Quest Divino-matic Rod (ZF)",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld11",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Trinket",
+      "n": "Rune of the Guard Captain",
+      "src": "Quest Job Opening (Hinterlands)",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld12",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Nohy (legs)",
+      "n": "Leggings of Freedom and Sorrow",
+      "src": "Quest Jammal'an the Prophet (ST)",
+      "alt": "+8 Defense"
+     },
+     {
+      "k": "g",
+      "id": "ld13",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Hlava",
+      "n": "Shapeshifter's Helm",
+      "src": "Quest The God Hakkar (ST)",
+      "alt": "+7 Defense"
+     },
+     {
+      "k": "g",
+      "id": "ld14",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Topánky",
+      "n": "Slitherscale Boots",
+      "src": "Sunken Temple – Spawn of Hakkar",
+      "alt": "+7 Defense"
+     },
+     {
+      "k": "g",
+      "id": "ld15",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Trinket",
+      "n": "Lucky Shovelnose Tuft",
+      "src": "Blackmaw Hold – Bonesnout the Unbroken",
+      "alt": "on-use Dodge"
+     },
+     {
+      "k": "g",
+      "id": "ld16",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Prsteň",
+      "n": "Ouroboros Ring",
+      "src": "Quest Blackmaw Reclamation",
+      "alt": "zostáva aj na 60"
+     },
+     {
+      "k": "g",
+      "id": "ld17",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Plášť",
+      "n": "Guidance of Ursoc",
+      "src": "Quest The Twin Bears",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld18",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Hlava",
+      "n": "Helm of the Pathfinder",
+      "src": "Quest Deadwood of the North",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld19",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "2H",
+      "n": "Tuskblade Halberd",
+      "src": "Blackmaw Hold – Bonesnout the Unbroken",
+      "alt": "-2 % dodge/parry"
+     },
+     {
+      "k": "g",
+      "id": "ld20",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Zbraň",
+      "n": "Blade of Eternal Darkness",
+      "src": "Maraudon – Princess Theradras",
+      "alt": "+62 spell dmg"
+     },
+     {
+      "k": "g",
+      "id": "ld21",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Nohy (legs)",
+      "n": "Brusslehide Leggings",
+      "src": "Maraudon – Razorlash",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld22",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Hlava",
+      "n": "Soothsayer's Headdress",
+      "src": "Maraudon – Celebras the Cursed",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld23",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Prsteň",
+      "n": "Brainlash",
+      "src": "Zul'Farrak – Sergeant Bly",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld24",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Hruď",
+      "n": "Jinxed Hoodoo Skin",
+      "src": "Zul'Farrak – Shadowpriest Sezz'ziz",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld25",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Nohy (legs)",
+      "n": "Hydra Leather Legs",
+      "src": "Zul'Farrak – Gahz'rilla",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld26",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Trinket",
+      "n": "Theka's Last Breath",
+      "src": "Zul'Farrak – Theka the Martyr",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld27",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Ruky",
+      "n": "Withering Grips",
+      "src": "Blackmaw Hold – Withermaw",
+      "alt": ""
+     },
+     {
+      "k": "g",
+      "id": "ld28",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Hruď",
+      "n": "Lunarlight Robe",
+      "src": "Blackmaw Hold – Moontouched Wanderer",
+      "alt": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "prebis",
+  "h": "Prebis 60 – odporúčaný výber",
+  "lead": "Pre každý slot jedna položka, vybraná porovnaním štyroch zdrojov (detail v tabuľkách nižšie). Pod položkou vidíš, čo radí každý zdroj.",
+  "notes": [
+   [
+    "",
+    "Raidový BiS sa zatiaľ porovnať nedá: loot z Barrow Deeps a Hyjal Summit ešte nie je v klientovi a tier sety sa otvoria až 9. 12. Toto je teda najlepší gear pred raidmi."
+   ],
+   [
+    "warn",
+    "Kusy The Five Thunders (shaman) a Feralheart (druid) sú Tier 0.5 – najprv celý Tier 0, potom reťaz u Mokvara (58+). Dovtedy nosíte to, čo je uvedené za „dovtedy“."
+   ]
+  ],
+  "groups": [
+   {
+    "h": "Shaman – Enhancement",
+    "rows": [
+     {
+      "k": "g",
+      "id": "pe1",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hlava",
+      "n": "Black Dragonscale Helm",
+      "src": "Leatherworking (BoE); neskôr Face of The Five Thunders z T0.5",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Mask of the Unforgiven; ConquestCapped: Black Dragonscale Helm; Method: Face of The Five Thunders; Rankedboost: Black Dragonscale Helm"
+     },
+     {
+      "k": "g",
+      "id": "pe2",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Krk",
+      "n": "Mark of Fordring",
+      "src": "Quest In Dreams (WPL)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Beads of Ogre Might; ConquestCapped: Mark of Fordring; Method: Mark of Fordring; Rankedboost: Chains of the Lich"
+     },
+     {
+      "k": "g",
+      "id": "pe3",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Plecia",
+      "n": "Spaulders of The Five Thunders",
+      "src": "T0.5 (aj v reálnom sete CC); dovtedy Spiritcaller Spaulders (LW)",
+      "alt": "zdroje sa nezhodujú · Timesaver: Truestrike Shoulders; ConquestCapped: Darkspear Epaulets; Method: Spaulders of The Five Thunders; Rankedboost: Spiritcaller Spaulders"
+     },
+     {
+      "k": "g",
+      "id": "pe4",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Plášť",
+      "n": "Howler's Furs",
+      "src": "Pix Xizzix, 75 Real – istý zdroj; zdroje sa nezhodujú",
+      "alt": "zdroje sa nezhodujú · Timesaver: Cape of the Black Baron; ConquestCapped: Howler's Furs; Method: Arcanoweave Cloak; Rankedboost: Fel Cape"
+     },
+     {
+      "k": "g",
+      "id": "pe5",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Hruď",
+      "n": "Dawn Armor alebo Timbermaw Tunic",
+      "src": "Leatherworking – Timesaver aj CC majú oba kusy navrchu",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Dawn Armor; ConquestCapped: Timbermaw Tunic; Method: Chain of The Five Thunders; Rankedboost: Ogre Forged Hauberk"
+     },
+     {
+      "k": "g",
+      "id": "pe6",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Zápästie",
+      "n": "Tranquil Wristguards",
+      "src": "Leatherworking (BoE)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Slashclaw Bracers; ConquestCapped: Tranquil Wristguards; Method: Bands of The Five Thunders; Rankedboost: Tranquil Wristguards"
+     },
+     {
+      "k": "g",
+      "id": "pe7",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Ruky",
+      "n": "Skyfury Gauntlets",
+      "src": "Shaman quest Material Assistance (60) – najľahšie dostupné",
+      "alt": "zdroje sa nezhodujú · Timesaver: Skyfury Gauntlets; ConquestCapped: Bloodmail Gauntlets; Method: Fists of The Five Thunders; Rankedboost: Spiritcaller Grips"
+     },
+     {
+      "k": "g",
+      "id": "pe8",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Pás",
+      "n": "Girdle of The Five Thunders",
+      "src": "T0.5, 2. krok (Just Compensation); dovtedy Might of the Timbermaw (LW)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Might of the Timbermaw; ConquestCapped: Girdle of The Five Thunders; Method: Girdle of The Five Thunders; Rankedboost: Heavy Timbermaw Belt"
+     },
+     {
+      "k": "g",
+      "id": "pe9",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Nohy",
+      "n": "Pristine Scorpid Leggings",
+      "src": "Leatherworking (pattern Scholomance)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Pristine Scorpid Leggings; ConquestCapped: Outrider's Chain Leggings; Method: Pristine Scorpid Leggings; Rankedboost: Spiritcaller Leggings"
+     },
+     {
+      "k": "g",
+      "id": "pe10",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Topánky",
+      "n": "Bloodmail Boots",
+      "src": "Scholomance trash",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Windreaver Greaves; ConquestCapped: Bloodmail Boots; Method: Bloodmail Boots; Rankedboost: Spiritcaller Treads"
+     },
+     {
+      "k": "g",
+      "id": "pe11",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Prsteň 1",
+      "n": "Blackstone Ring → Don Julio's Band",
+      "src": "Teraz Maraudon; neskôr Frostwolf Clan Exalted (CC aj Method)",
+      "alt": "zhoda 3/4 zdrojov · Timesaver: Blackstone Ring; ConquestCapped: Don Julio's Band; Method: Channeler's Ring; Rankedboost: Warden's Signet of Ferocity"
+     },
+     {
+      "k": "g",
+      "id": "pe12",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Prsteň 2",
+      "n": "Channeler's Ring",
+      "src": "Pix Xizzix, 75 Real (CC aj Method); alt. Ring of Demonic Guile (DM East)",
+      "alt": "zhoda 3/4 zdrojov · Timesaver: Ring of Demonic Guile; ConquestCapped: Channeler's Ring; Method: Don Julio's Band; Rankedboost: Magni's Will (len Alliance)"
+     },
+     {
+      "k": "g",
+      "id": "pe13",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Trinket 1",
+      "n": "Counterattack Lodestone",
+      "src": "Dire Maul North – tribute (Mizzle the Crafty)",
+      "alt": "zdroje sa nezhodujú · Timesaver: Smolderweb's Eye; ConquestCapped: Behemoth Bones; Method: Heart of Wyrmthalak; Rankedboost: Counterattack Lodestone"
+     },
+     {
+      "k": "g",
+      "id": "pe14",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Trinket 2",
+      "n": "Rune of the Guard Captain",
+      "src": "Hinterlands quest – máš ho skoro hneď; alt. Hand of Justice (BRD)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Rune of the Guard Captain; ConquestCapped: Counterattack Lodestone; Method: Hand of Justice; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pe15",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Zbraň",
+      "n": "Forest Defender's Axe",
+      "src": "Blacksmithing (kúpiť / objednať)",
+      "alt": "zhoda 3/4 zdrojov · Timesaver: Forest Defender's Axe; ConquestCapped: Forest Defender's Axe; Method: The Unstoppable Force; Rankedboost: Forest Defender's Axe"
+     },
+     {
+      "k": "g",
+      "id": "pe16",
+      "o": "s",
+      "sp": "Enh",
+      "sl": "Totem",
+      "n": "Totem of Rage",
+      "src": "BRD – Magmus",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: —; ConquestCapped: Totem of Rage; Method: Totem of Rage; Rankedboost: —"
+     }
+    ]
+   },
+   {
+    "h": "Shaman – Restoration",
+    "rows": [
+     {
+      "k": "g",
+      "id": "pr1",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Hlava",
+      "n": "Living Crown",
+      "src": "Leatherworking (pattern Warpwood Treant, DM East)",
+      "alt": "zhoda 3/4 zdrojov · Timesaver: Living Crown; ConquestCapped: Living Crown; Method: Living Crown; Rankedboost: Black Dragonscale Helm"
+     },
+     {
+      "k": "g",
+      "id": "pr2",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Krk",
+      "n": "Animated Chain Necklace",
+      "src": "Stratholme – Ramstein the Gorger",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Animated Chain Necklace; ConquestCapped: Animated Chain Necklace; Method: Jeweled Amulet of Cainwyn; Rankedboost: Onyxia Tooth Pendant (od 9. 12.)"
+     },
+     {
+      "k": "g",
+      "id": "pr3",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Plecia",
+      "n": "Mantle of The Five Thunders",
+      "src": "T0.5 Resto verzia",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Eternity Pauldrons; ConquestCapped: Mantle of The Five Thunders; Method: Mantle of The Five Thunders; Rankedboost: Spiritcaller Mantle"
+     },
+     {
+      "k": "g",
+      "id": "pr4",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Plášť",
+      "n": "Hide of the Wild",
+      "src": "Leatherworking (pattern z Dire Maul)",
+      "alt": "zhoda 4/4 zdrojov · Timesaver: Hide of the Wild; ConquestCapped: Hide of the Wild; Method: Hide of the Wild; Rankedboost: Hide of the Wild"
+     },
+     {
+      "k": "g",
+      "id": "pr5",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Hruď",
+      "n": "Red Dragonscale Breastplate → Tunic of The Five Thunders",
+      "src": "LW (pattern Drakkisath, UBRS), potom T0.5 – remíza 2:2",
+      "alt": "zhoda 4/4 zdrojov · Timesaver: Red Dragonscale Breastplate; ConquestCapped: Tunic of The Five Thunders; Method: Tunic of The Five Thunders; Rankedboost: Red Dragonscale Breastplate"
+     },
+     {
+      "k": "g",
+      "id": "pr6",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Zápästie",
+      "n": "Bracers of The Five Thunders",
+      "src": "T0.5; dovtedy Loomguard Armbraces (Scholo)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Loomguard Armbraces; ConquestCapped: Bracers of The Five Thunders; Method: Bracers of The Five Thunders; Rankedboost: Spitfire Bracers"
+     },
+     {
+      "k": "g",
+      "id": "pr7",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Ruky",
+      "n": "Grasp of The Five Thunders",
+      "src": "T0.5; dovtedy Harmonious Gauntlets (DM – King Gordok)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Harmonious Gauntlets; ConquestCapped: Grasp of The Five Thunders; Method: Grasp of The Five Thunders; Rankedboost: Green Dragonscale Gauntlets"
+     },
+     {
+      "k": "g",
+      "id": "pr8",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Pás",
+      "n": "Eyestalk Cord",
+      "src": "DM – Immol'thar; zdroje sa nezhodujú",
+      "alt": "zdroje sa nezhodujú · Timesaver: Eyestalk Cord; ConquestCapped: Sash of Mercy; Method: Sash of The Five Thunders; Rankedboost: Mender's Mail Belt"
+     },
+     {
+      "k": "g",
+      "id": "pr9",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Nohy",
+      "n": "Legplates of the Chromatic Defier",
+      "src": "Quest, Western Plaguelands",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Legplates of the Chromatic Defier; ConquestCapped: Leggings of The Five Thunders; Method: Legplates of the Chromatic Defier; Rankedboost: Red Dragonscale Leggings"
+     },
+     {
+      "k": "g",
+      "id": "pr10",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Topánky",
+      "n": "Greaves of The Five Thunders",
+      "src": "T0.5; dovtedy Spiritcaller Greaves (LW)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Spiritcaller Greaves; ConquestCapped: Greaves of The Five Thunders; Method: Greaves of The Five Thunders; Rankedboost: Broodwatcher's Treaders"
+     },
+     {
+      "k": "g",
+      "id": "pr11",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Prsteň 1",
+      "n": "Fordring's Seal",
+      "src": "Quest In Dreams (WPL) – nedá sa spolu s Mark of Fordring",
+      "alt": "zhoda 3/4 zdrojov · Timesaver: Fordring's Seal; ConquestCapped: Fordring's Seal; Method: Band of Mending; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pr12",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Prsteň 2",
+      "n": "Band of Mending",
+      "src": "Stratholme – Grand Crusader Dathrohan",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Royal Seal of Alexis (Horde); ConquestCapped: Band of Mending; Method: Fordring's Seal; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pr13",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Trinket 1",
+      "n": "Serenity Field",
+      "src": "Pix Xizzix, 125 Real (CC aj Method)",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Heart of the Primeval; ConquestCapped: Serenity Field; Method: Burst of Knowledge; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pr14",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Trinket 2",
+      "n": "Burst of Knowledge",
+      "src": "BRD – Ambassador Flamelash (Method + reálny set CC)",
+      "alt": "zdroje sa nezhodujú · Timesaver: Second Wind; ConquestCapped: Royal Seal of Eldre'Thalas; Method: Serenity Field; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pr15",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Zbraň",
+      "n": "Gift of the Elven Magi",
+      "src": "Stratholme – Balnazzar / Dathrohan (Method + reálny set CC)",
+      "alt": "zdroje sa nezhodujú · Timesaver: Hammer of Revitalization; ConquestCapped: Hammer of the Grand Crusader (2H); Method: Gift of the Elven Magi; Rankedboost: Persuader / Stormcarver"
+     },
+     {
+      "k": "g",
+      "id": "pr16",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Off-hand",
+      "n": "Evergreen Shield",
+      "src": "Blacksmithing",
+      "alt": "zhoda 2/4 zdrojov · Timesaver: Evergreen Shield; ConquestCapped: —; Method: Lei of the Lifegiver; Rankedboost: Evergreen Shield"
+     },
+     {
+      "k": "g",
+      "id": "pr17",
+      "o": "s",
+      "sp": "Resto",
+      "sl": "Totem",
+      "n": "Totem of Sustaining",
+      "src": "Scholomance; alt. Totem of Tides (DM East – Isalien)",
+      "alt": "zdroje sa nezhodujú · Timesaver: —; ConquestCapped: Totem of Sustaining; Method: Totem of Tides; Rankedboost: —"
+     }
+    ]
+   },
+   {
+    "h": "Dreamer – Feral tank",
+    "rows": [
+     {
+      "k": "g",
+      "id": "pt1",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Hlava",
+      "n": "Feralheart Faceguard",
+      "src": "T0.5 tank verzia; dovtedy Outlaw's Collar (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Faceguard; Method: Feralheart Faceguard; Rankedboost: Outlaw's Collar; Timesaver*: Mask of the Unforgiven"
+     },
+     {
+      "k": "g",
+      "id": "pt2",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Krk",
+      "n": "Horn of Ve'han",
+      "src": "Quest Work Well Done (Mount Hyjal)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Horn of Ve'han; Method: Horn of Ve'han; Rankedboost: Onyxia Tooth Pendant (od 9. 12.); Timesaver*: Beads of Ogre Might"
+     },
+     {
+      "k": "g",
+      "id": "pt3",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Plecia",
+      "n": "Feralheart Pauldrons",
+      "src": "T0.5; dovtedy Golden Mantle of the Dawn (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Pauldrons; Method: Feralheart Pauldrons; Rankedboost: Golden Mantle of the Dawn; Timesaver*: Truestrike Shoulders"
+     },
+     {
+      "k": "g",
+      "id": "pt4",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Plášť",
+      "n": "Stalwart Cloak",
+      "src": "Pix Xizzix, 75 Real",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Stalwart Cloak; Method: Stalwart Cloak; Rankedboost: Fel Cape; Timesaver*: Cape of the Black Baron"
+     },
+     {
+      "k": "g",
+      "id": "pt5",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Hruď",
+      "n": "Feralheart Armor",
+      "src": "T0.5; dovtedy Dire Warbear Harness (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Armor; Method: Feralheart Armor; Rankedboost: Warbear Harness; Timesaver*: Dawn Armor"
+     },
+     {
+      "k": "g",
+      "id": "pt6",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Zápästie",
+      "n": "Feralheart Wristguards",
+      "src": "T0.5, 1. krok",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Wristguards; Method: Feralheart Wristguards; Rankedboost: —; Timesaver*: Blackmist Armguards"
+     },
+     {
+      "k": "g",
+      "id": "pt7",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Ruky",
+      "n": "Timbermaw Brawlers",
+      "src": "LW (Meilosh); alt. Slaghide Gauntlets of the Bear (LBRS – Urok Doomhowl)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Goo-Covered Demonic Gauntlet; Method: Slaghide Gauntlets of the Bear; Rankedboost: Timbermaw Brawlers; Timesaver*: Timbermaw Brawlers"
+     },
+     {
+      "k": "g",
+      "id": "pt8",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Pás",
+      "n": "Dinosaur Hide Belt",
+      "src": "Shaper's Terrace trash / AH; zdroje sa nezhodujú (CC má aj ako alt)",
+      "alt": "zdroje sa nezhodujú · ConquestCapped: Feralheart Waistguard; Method: Dinosaur Hide Belt; Rankedboost: Hivethrasher's Girdle; Timesaver*: Might of the Timbermaw"
+     },
+     {
+      "k": "g",
+      "id": "pt9",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Nohy",
+      "n": "Feralheart Legguards",
+      "src": "T0.5; dovtedy Dire Warbear Woolies (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Legguards; Method: Feralheart Legguards; Rankedboost: Elderwild Pants; Timesaver*: Plaguehound Leggings"
+     },
+     {
+      "k": "g",
+      "id": "pt10",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Topánky",
+      "n": "Feralheart Treads",
+      "src": "T0.5; dovtedy Dawn Treaders (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Treads; Method: Feralheart Treads; Rankedboost: Dawn Treaders; Timesaver*: Grovekeeper Sandals"
+     },
+     {
+      "k": "g",
+      "id": "pt11",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Prsteň 1",
+      "n": "Ouroboros Ring",
+      "src": "Quest Blackmaw Reclamation",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Ouroboros Ring; Method: Ouroboros Ring; Rankedboost: —; Timesaver*: Blackstone Ring"
+     },
+     {
+      "k": "g",
+      "id": "pt12",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Prsteň 2",
+      "n": "Ring of Protection",
+      "src": "Quest Hidden Treasures (EPL)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Ring of Protection; Method: Ring of Protection; Rankedboost: Dragonslayer's Signet (od 9. 12.); Timesaver*: Venomvessel Ring"
+     },
+     {
+      "k": "g",
+      "id": "pt13",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Trinket 1",
+      "n": "Mark of the Chosen",
+      "src": "Quest The Pariah's Instructions – máš ho z Maraudonu",
+      "alt": "zdroje sa nezhodujú · ConquestCapped: Mark of the Chosen; Method: Glimmering Mithril Insignia; Rankedboost: —; Timesaver*: Smolderweb's Eye"
+     },
+     {
+      "k": "g",
+      "id": "pt14",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Trinket 2",
+      "n": "Adaptive Combat Assistant",
+      "src": "Pix Xizzix, 125 Real",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Adaptive Combat Assistant; Method: Adaptive Combat Assistant; Rankedboost: —; Timesaver*: Rune of the Guard Captain"
+     },
+     {
+      "k": "g",
+      "id": "pt15",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Zbraň",
+      "n": "Unyielding Maul",
+      "src": "Dire Maul North – tribute",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Unyielding Maul; Method: Unyielding Maul; Rankedboost: Thorium Greatmace; Timesaver*: Blackfury"
+     },
+     {
+      "k": "g",
+      "id": "pt16",
+      "o": "d",
+      "sp": "Tank",
+      "sl": "Idol",
+      "n": "Idol of Brutality",
+      "src": "Stratholme – Magistrate Barthilas",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Idol of Brutality; Method: Idol of Brutality; Rankedboost: —; Timesaver*: —"
+     }
+    ]
+   },
+   {
+    "h": "Dreamer – Balance",
+    "rows": [
+     {
+      "k": "g",
+      "id": "pb1",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Hlava",
+      "n": "Feralheart Cowl",
+      "src": "T0.5 Balance verzia; dovtedy Living Crown (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Cowl; Method: Feralheart Cowl; Timesaver: Mask of the Unforgiven; Rankedboost: Living Crown"
+     },
+     {
+      "k": "g",
+      "id": "pb2",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Krk",
+      "n": "Nacreous Shell Necklace",
+      "src": "Stratholme – Cannon Master Willey; alt. Orb of the Darkmoon (Darkmoon Faire)",
+      "alt": "zhoda 3/4 zdrojov · ConquestCapped: Nacreous Shell Necklace; Method: Orb of the Darkmoon / Nacreous Shell Necklace; Timesaver: Orb of the Darkmoon; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pb3",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Plecia",
+      "n": "Feralheart Spaulders",
+      "src": "T0.5 Balance verzia",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Spaulders; Method: Feralheart Spaulders; Timesaver: Ironfeather Shoulders; Rankedboost: Stormshroud Shoulders"
+     },
+     {
+      "k": "g",
+      "id": "pb4",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Plášť",
+      "n": "Arcanoweave Cloak",
+      "src": "Pix Xizzix, 75 Real; alt. Cloak of Earth and Sky (Tailoring) – remíza 2:2",
+      "alt": "zhoda 4/4 zdrojov · ConquestCapped: Arcanoweave Cloak; Method: Arcanoweave Cloak; Timesaver: Cloak of Earth and Sky; Rankedboost: Cloak of Earth and Sky"
+     },
+     {
+      "k": "g",
+      "id": "pb5",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Hruď",
+      "n": "Feralheart Vest",
+      "src": "T0.5 Balance verzia",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Vest; Method: Feralheart Vest; Timesaver: Chestplate of Tranquility; Rankedboost: Ironfeather Breastplate"
+     },
+     {
+      "k": "g",
+      "id": "pb6",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Zápästie",
+      "n": "Feralheart Wraps",
+      "src": "T0.5, 1. krok; zdroje sa nezhodujú",
+      "alt": "zdroje sa nezhodujú · ConquestCapped: Feralheart Wraps; Method: Mighty Armsplints of Magic; Timesaver: Skycaller's Leather Bracers; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pb7",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Ruky",
+      "n": "Feralheart Hands",
+      "src": "T0.5; dovtedy Grovekeeper Grips (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Hands; Method: Feralheart Hands; Timesaver: Grovekeeper Grips; Rankedboost: Skycaller's Leather Gauntlets"
+     },
+     {
+      "k": "g",
+      "id": "pb8",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Pás",
+      "n": "Girdle of Insight",
+      "src": "Leatherworking",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Belt of the Archmage; Method: Feralheart Sash; Timesaver: Girdle of Insight; Rankedboost: Girdle of Insight"
+     },
+     {
+      "k": "g",
+      "id": "pb9",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Nohy",
+      "n": "Ironfeather Leggings",
+      "src": "Leatherworking (pattern UBRS)",
+      "alt": "zhoda 4/4 zdrojov · ConquestCapped: Ironfeather Leggings; Method: Ironfeather Leggings; Timesaver: Ironfeather Leggings; Rankedboost: Ironfeather Leggings"
+     },
+     {
+      "k": "g",
+      "id": "pb10",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Topánky",
+      "n": "Feralheart Galoshes",
+      "src": "T0.5; dovtedy Grovekeeper Stompers (LW)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Galoshes; Method: Feralheart Galoshes; Timesaver: Grovekeeper Stompers; Rankedboost: Bileblister Boots"
+     },
+     {
+      "k": "g",
+      "id": "pb11",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Prsteň 1",
+      "n": "Rune Band of Wizardry",
+      "src": "UBRS – Lord Valthalak",
+      "alt": "zhoda 3/4 zdrojov · ConquestCapped: Rune Band of Wizardry; Method: Rune Band of Wizardry; Timesaver: Rune Band of Wizardry; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pb12",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Prsteň 2",
+      "n": "Channeler's Ring",
+      "src": "Pix Xizzix, 75 Real",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Channeler's Ring; Method: Channeler's Ring / Eye of Orgrimmar; Timesaver: Don Mauricio's Band of Domination; Rankedboost: Dragonslayer's Signet (od 9. 12.)"
+     },
+     {
+      "k": "g",
+      "id": "pb13",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Trinket 1",
+      "n": "Eye of the Beast",
+      "src": "Quest For The Horde! (UBRS)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Eye of the Beast; Method: Eye of the Beast; Timesaver: Heart of the Primeval; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pb14",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Trinket 2",
+      "n": "Weakness Analyzer",
+      "src": "Pix Xizzix, 125 Real; alt. Jewel of the Guard Captain (Hinterlands)",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Weakness Analyzer; Method: Weakness Analyzer; Timesaver: Jewel of the Guard Captain; Rankedboost: —"
+     },
+     {
+      "k": "g",
+      "id": "pb15",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Zbraň",
+      "n": "Witchblade + Obsidian Bauble",
+      "src": "Gandling (Scholo) dáva Witchblade aj Headmaster's Charge; Bauble z DM – Pusillin",
+      "alt": "zdroje sa nezhodujú · ConquestCapped: Witchblade + Obsidian Bauble; Method: Headmaster's Charge; Timesaver: Mastersmith's Hammer + Tome of the Lost; Rankedboost: Persuader"
+     },
+     {
+      "k": "g",
+      "id": "pb16",
+      "o": "d",
+      "sp": "Balance",
+      "sl": "Idol",
+      "n": "Swarming Idol",
+      "src": "Pix Xizzix, 50 Real",
+      "alt": "zhoda 2/4 zdrojov · ConquestCapped: Swarming Idol; Method: Swarming Idol; Timesaver: —; Rankedboost: —"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lw",
+  "h": "Leatherworking, Skinning a reputácie",
+  "lead": "Obaja máte LW – môžete si vyrábať navzájom. Patterny, ktoré sa oplatí zháňať, a rep, ktorý ich odomyká.",
+  "notes": [
+   [
+    "",
+    "Materiály na epické LW kusy (podľa databáz Forever): Pristine Scorpid Leggings = 20 Rugged Leather, 40 Heavy Scorpid Scale, 12 Enchanted Leather, 4 Cured Rugged Hide, 10 Pristine Scale, 2 Rune Thread, 20 Fel Leather. Timbermaw Tunic = 6 Enchanted Leather, 20 Powerful Mojo, 20 Living Essence, 10 Pristine Scale, 4 Cured Rugged Hide, 10 Rune Thread, 20 Fel Leather. Rugged Leather si skinujte a odkladajte už teraz."
+   ]
+  ],
+  "groups": [
+   {
+    "h": "Patterny",
+    "rows": [
+     {
+      "k": "q",
+      "id": "lw1",
+      "n": "Pattern: Might of the Timbermaw (265)",
+      "lv": "—",
+      "e": false,
+      "w": "Meilosh, Timbermaw Hold (Felwood) · treba Timbermaw rep",
+      "t": "Enh pás, kým nemáte Girdle of The Five Thunders.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw2",
+      "n": "Pattern: Timbermaw Brawlers (295) · Dire Warbear Harness/Woolies (290)",
+      "lv": "—",
+      "e": false,
+      "w": "Meilosh (Felwood)",
+      "t": "Brawlers = ruky pre tanka (Rankedboost, Timesaver); Dire Warbear hruď a nohy sú tank alternatívy k Feralheart.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw3",
+      "n": "Pattern: Timbermaw Tunic (300)",
+      "lv": "—",
+      "e": false,
+      "w": "Blackmaw Druid (trash) v Blackmaw Hold",
+      "t": "Enh hruď (ConquestCapped BiS).",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw4",
+      "n": "Pattern: Dawn Armor (300)",
+      "lv": "—",
+      "e": false,
+      "w": "Gordok Ogre-Mage, Feralas (58.8, 45.2) – elitný vonku pri Dire Maul, ~1,2 %",
+      "t": "Enh hruď (Timesaver BiS).",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw5",
+      "n": "Pattern: Pristine Scorpid Leggings (300)",
+      "lv": "—",
+      "e": false,
+      "w": "Spectral Researcher (trash) v Scholomance, ~4 %",
+      "t": "Enh nohy – zhodujú sa Timesaver aj Method.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw6",
+      "n": "Patterny Spiritcaller a Grovekeeper (300)",
+      "lv": "—",
+      "e": false,
+      "w": "Aisarra Nightmeadow, Mount Hyjal",
+      "t": "Spiritcaller = shaman mail, Grovekeeper = druid leather. Rankedboost z nich skladá väčšinu crafted prebisu.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw7",
+      "n": "Pattern: Living Crown (300)",
+      "lv": "—",
+      "e": false,
+      "w": "Warpwood Treant, Dire Maul East (podľa ConquestCapped)",
+      "t": "Resto hlava – zhoda troch zdrojov.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw8",
+      "n": "Hide of the Wild (300)",
+      "lv": "—",
+      "e": false,
+      "w": "Knot Thimblejack's Cache v DM (ConquestCapped) alebo Gordok Warlock (Timesaver)",
+      "t": "Resto plášť – zhoda všetkých štyroch zdrojov.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw9",
+      "n": "Golden Mantle of the Dawn (295) · Dawn Treaders (265)",
+      "lv": "—",
+      "e": false,
+      "w": "Argent Dawn quartermaster (Hasana v Tirisfal; Miranda Breechlock v EPL)",
+      "t": "Plecia a topánky pre tanka, kým nie je Feralheart.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw10",
+      "n": "Ironfeather Leggings (300) · Girdle of Insight (290)",
+      "lv": "—",
+      "e": false,
+      "w": "Ironfeather: Firebrand Invoker (UBRS); Girdle of Insight: Gordok Warlock (DM)",
+      "t": "Balance nohy (zhoda 4 zdrojov) a pás (2 zdroje).",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "lw11",
+      "n": "Mender's Mail patterny (do 250)",
+      "lv": "—",
+      "e": false,
+      "w": "Pawani, Durotar Supply and Logistics (Barrens 49.6, 29.6) – Honored, 90 Merchant's Favor",
+      "t": "Resto alternatívy (Mender's Mail Belt…).",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "h": "Reputácie a meny",
+    "rows": [
+     {
+      "k": "q",
+      "id": "r1",
+      "n": "Durotar Supply and Logistics",
+      "lv": "—",
+      "e": false,
+      "w": "Barrens západne od Crossroads; Dokimi (50.0, 29.2) berie Waylaid Crates",
+      "t": "Prvý naplnený crate dá Shipping Label = 2 000 rep + 50 Merchant's Favor. Craftsman's Writs dávajú rep.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "r2",
+      "n": "Timbermaw Hold",
+      "lv": "—",
+      "e": false,
+      "w": "Felwood / Azshara (Blackmaw Hold questy, Blackmaw Pouches)",
+      "t": "Odomyká Meilosh patterny; Ouroboros Ring potrebuje Neutral.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "r3",
+      "n": "Argent Dawn – Honored",
+      "lv": "—",
+      "e": false,
+      "w": "Western/Eastern Plaguelands, Scholo, Strat",
+      "t": "Potrebné na Tier 0.5 (Hallowed Brazier) a Dawn patterny.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "r4",
+      "n": "Frostwolf Clan – Exalted (voliteľné)",
+      "lv": "—",
+      "e": false,
+      "w": "Alterac Valley",
+      "t": "Don Julio's Band (Enh, CC aj Method), Lei of the Lifegiver (Resto, Method).",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "r5",
+      "n": "Guardians of Hyjal",
+      "lv": "—",
+      "e": false,
+      "w": "Mount Hyjal",
+      "t": "Work Well Done dáva +150; vyšší rep odomyká crafted tier recepty.",
+      "r": ""
+     },
+     {
+      "k": "q",
+      "id": "r6",
+      "n": "Dual spec – máte obaja?",
+      "lv": "40+",
+      "e": false,
+      "w": "class trainer, 50 g",
+      "t": "Prepínanie mimo boja; respec v rámci specu stále stojí zlato.",
+      "r": ""
+     }
+    ]
+   }
+  ]
+ }
+]
