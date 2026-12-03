@@ -30,6 +30,8 @@ Po zmene:
 ```bash
 bash build/make.sh   # postaví addon/DuoPlan/Data.lua, index.html a DuoPlan.zip
 bash build/test.sh   # test addonu proti simulovanému WoW API (lua5.1)
+python3 -m http.server 8765 &  # test stránky (Playwright):
+node build/test_page.js http://localhost:8765/
 ```
 
 Zmena poradia alebo počtu riadkov zmení verziu kódu postupu – starý kód sa potom

@@ -2,461 +2,492 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WoW Forever – duo plán 48–60</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16171a">
+<title>Duo plán 48–60 · WoW Forever</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: kamarátsky, praktický – zoznam úloh pre dvoch hráčov, nič navyše
-   IDEA: party frame + quest log z WoW – dve postavy hore, pod nimi odškrtávací denník
-   v1.1: hore „Na rade“, zbaliteľné sekcie s počítadlami, lepiaca lišta s filtrom,
-         gear vedľa seba, level postáv, stav „čaká na kamoša“, kód DUO2 s kontrolou verzie */
-:root{color-scheme:light dark;--stick:110px;
- --bg:light-dark(#f4f2ef,#121315);--card:light-dark(#ffffff,#1b1d20);--ink:light-dark(#1d1b19,#ecebe8);
- --mute:light-dark(#6b6660,#a19d97);--line:light-dark(#e3ded7,#2c2f33);--red:#8e1b1b;--red2:light-dark(#8e1b1b,#d0524b);
- --teal:light-dark(#137474,#4fc6c0);--green:light-dark(#2f6b2f,#7cc47c);--chip:light-dark(#efe9e1,#24272b);--gold:light-dark(#8a5a00,#e3b341)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Duo plán v2 – to-do aplikácia namiesto dlhej stránky.
+   Vľavo zoznamy (ako projekty v to-do appke), vpravo jeden zoznam úloh.
+   Hotové a „na vyšší level“ sa skladajú dole; detail úlohy sa rozbalí až po kliknutí.
+   Farby: tmavé železo, Horde karmínová ako akcent, tyrkysová = shaman, zelená = druid. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f3f1ee,#111214);--side:light-dark(#ebe7e1,#17181b);--card:light-dark(#ffffff,#1d1f23);--card2:light-dark(#f7f5f2,#23262b);
+ --ink:light-dark(#1d1b19,#ecebe8);--mute:light-dark(#6b6660,#9d9a94);--line:light-dark(#e2ddd5,#2b2e33);
+ --red:#9b1c1c;--red2:light-dark(#9b1c1c,#e0605a);--teal:light-dark(#127272,#4fc6c0);--green:light-dark(#2f6b2f,#7cc47c);
+ --gold:light-dark(#8a5a00,#e3b341);--chip:light-dark(#ece7e0,#272a30);--r:12px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
-h1{font-size:clamp(24px,3.4vw,38px)}h2{font-size:clamp(20px,2.6vw,27px)}h3{font-size:17px;margin:22px 0 8px}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2{font-family:Cinzel,Georgia,serif;margin:0;line-height:1.1;text-wrap:balance}
 a{color:var(--teal)}
-button{font-family:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding-left:max(4vw,14px);padding-right:max(4vw,14px)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 
-/* ---------- hlavička (kompaktná) ---------- */
-.hero{background:var(--red);color:#fff;padding:22px 0 18px}
-.hero p{max-width:72ch;margin:6px 0 0;opacity:.92;font-size:15px}
-.party{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
-.frame{display:flex;gap:12px;align-items:center;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 12px}
-.frame.me{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
-.frame svg{flex:none;width:48px;height:48px}
-.frame .top{display:flex;gap:8px;align-items:baseline}
-.frame .nm{font:600 17px Cinzel,serif;background:transparent;border:0;border-bottom:1px dashed rgba(255,255,255,.4);color:#fff;width:100%;padding:2px 0}
-.frame .lvl{display:flex;align-items:center;gap:4px;font-size:13px;opacity:.9;white-space:nowrap}
-.frame .lvl input{width:54px;font:600 15px Inter,sans-serif;background:rgba(0,0,0,.3);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:4px 6px;min-height:32px}
-.frame .role{font-size:13px;opacity:.85}
-.bar{height:10px;background:rgba(0,0,0,.35);border-radius:6px;overflow:hidden;margin-top:6px}
-.bar i{display:block;height:100%;width:0;transition:width .4s}
-.fs .bar i{background:#4fc6c0}.fd .bar i{background:#7cc47c}
-.pct{font-size:13px;margin-top:2px;opacity:.9}
-
-/* ---------- lepiaca lišta: sekcie + filter ---------- */
-.stick{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.nav{display:flex;gap:6px;padding-top:8px;padding-bottom:6px;overflow-x:auto;scrollbar-width:none}
-.nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--chip);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500;border:1px solid transparent}
-.nav a b{font-weight:600;color:var(--mute);margin-left:6px;font-size:12px}
-.nav a.on{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 14%,var(--chip))}
-.nav a.full b{color:var(--green)}
-.tools{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding-bottom:8px}
-.seg{display:inline-flex;background:var(--chip);border-radius:10px;padding:3px}
-.seg button{font:500 14px Inter,sans-serif;border:0;border-radius:8px;padding:6px 12px;min-height:38px;cursor:pointer;background:transparent;color:var(--ink)}
-.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.15)}
-label.tg{display:inline-flex;gap:8px;align-items:center;font-size:14px;min-height:38px;cursor:pointer}
-label.tg input{width:18px;height:18px}
-
-/* ---------- akcie (nelepia) ---------- */
-.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:12px}
-.btn{font:500 14px Inter,sans-serif;border:0;border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--red);color:#fff}
+/* ---------- horná lišta ---------- */
+.top{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:14px;
+ padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:var(--card);border-bottom:1px solid var(--line)}
+.top::before{content:"";position:absolute;inset:0 auto auto 0;height:3px;width:100%;background:linear-gradient(90deg,var(--red),#5a0f0f)}
+.ib{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:0;background:transparent;font-size:20px}
+.ib:hover{background:var(--chip)}
+#drawerBtn{display:none}
+.brand{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.brand b{font:700 19px Cinzel,serif;letter-spacing:.02em}
+.brand small{color:var(--mute);font-weight:600}
+.party{display:flex;gap:10px;justify-content:center}
+.pc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 10px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:6px 10px;min-width:220px}
+.pc.me{border-color:color-mix(in srgb,var(--ink) 40%,transparent)}
+.pc .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 12px Inter,sans-serif;color:#fff;grid-row:span 2}
+.pc.s .av{background:var(--teal)}.pc.d .av{background:var(--green)}
+.pc .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc .nm em{font-style:normal;font-weight:500;color:var(--mute);font-size:12px;margin-left:4px}
+.pc .lv{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--mute)}
+.pc .lv input{width:46px;padding:2px 6px;border-radius:6px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:14px}
+.pc .pb{grid-column:2/4;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.bar{flex:1;height:6px;border-radius:4px;background:var(--chip);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:4px;transition:width .35s}
+.s .bar i,.bar.s i{background:var(--teal)}.d .bar i,.bar.d i{background:var(--green)}.bar.q i{background:var(--red2)}
+.tact{display:flex;gap:6px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:9px 14px;min-height:40px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
 .btn.ghost{background:var(--chip);color:var(--ink)}
-a.btn{display:inline-flex;align-items:center;text-decoration:none}
-select{font:15px Inter,sans-serif;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
-.sync{font-size:13px;color:var(--mute)}
+.btn.small{min-height:32px;padding:5px 10px;font-size:13px}
 
-main{padding-bottom:60px}
-section{padding-top:26px;scroll-margin-top:calc(var(--stick) + 8px)}
-.sh{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;cursor:pointer;padding:6px 0;border-radius:8px}
-.sh:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.sh .cnt{font:600 14px Inter,sans-serif;color:var(--mute);background:var(--chip);border-radius:999px;padding:3px 10px;white-space:nowrap}
-.sh .cnt.full{color:#fff;background:var(--green)}
-.sh .chev{margin-left:auto;font-size:20px;color:var(--mute);transition:transform .2s}
-.sh[aria-expanded=false] .chev{transform:rotate(-90deg)}
-.lead{color:var(--mute);max-width:72ch;margin:4px 0 6px}
-.note{background:var(--card);border-left:4px solid var(--teal);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:15px}
-.note.warn{border-color:var(--red2)}
+/* ---------- rozloženie ---------- */
+.shell{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:calc(100vh - 61px)}
+.side{background:var(--side);border-right:1px solid var(--line);padding:14px 10px 40px;position:sticky;top:61px;height:calc(100vh - 61px);overflow-y:auto}
+.side h3{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:18px 10px 6px}
+.li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;border:0;background:transparent;text-align:left;padding:8px 10px;border-radius:9px;font-size:14px}
+.li:hover{background:color-mix(in srgb,var(--chip) 70%,transparent)}
+.li[aria-current=true]{background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.12);font-weight:600}
+.li .ic{width:18px;height:18px;display:grid;place-items:center;font-size:14px}
+.li .dot{width:9px;height:9px;border-radius:50%;background:var(--red2)}
+.li .dot.s{background:var(--teal)}.li .dot.d{background:var(--green)}
+.li .ct{font-size:12px;font-weight:600;color:var(--mute);background:var(--chip);border-radius:999px;padding:1px 8px}
+.li .ct.ok{background:transparent;color:var(--green);font-size:14px}
+.li .ct.hot{background:color-mix(in srgb,var(--red2) 22%,transparent);color:var(--red2)}
+.li.isdone .nm{color:var(--mute)}
+.main{padding:26px max(20px,4vw) 120px}
+.wrapm{max-width:780px;margin:0 auto}
+.scrim{display:none}
 
-/* ---------- riadky ---------- */
-.list{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:10px 14px;border-top:1px solid var(--line)}
-.row:first-child{border-top:0}
-.ticks{display:flex;gap:6px;padding-top:2px}
-.tk{width:44px;height:44px;border-radius:10px;border:2px solid var(--line);background:transparent;cursor:pointer;font:700 13px Inter,sans-serif;color:var(--mute);display:grid;place-items:center}
-.tk.s[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
-.tk.d[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
-.tk.mine{border-color:color-mix(in srgb,var(--ink) 45%,transparent)}
-.tk.lock{border-style:dashed}
-.tk:focus-visible,.btn:focus-visible,.seg button:focus-visible,.nav a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.tt{font-weight:600}
-.tg2{display:inline-block;font-size:12px;font-weight:600;border-radius:5px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap;background:var(--chip);color:var(--mute)}
-.tg2.el{color:#fff;background:var(--red2)}
-.tg2.lowl{color:var(--red2);background:color-mix(in srgb,var(--red2) 14%,transparent)}
-.tg2.wait{color:var(--gold);background:color-mix(in srgb,var(--gold) 15%,transparent)}
-.tg2.ns{color:var(--ink)}
-.wh{font-size:14px;color:var(--mute)}.tx{font-size:15px;margin-top:3px}
-.rew{font-size:14px;margin-top:4px}.rew b{font-weight:600}
-.done .tt,.done .tx,.done .rew{opacity:.5}.done .tt{text-decoration:line-through}
-.sp{display:inline-block;font-size:12px;font-weight:600;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px;white-space:nowrap}
-.sp.s{background:color-mix(in srgb,var(--teal) 18%,transparent);color:var(--teal)}
-.sp.d{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
-.slot{font-size:13px;color:var(--mute);white-space:nowrap}
-.alt{font-size:13px;color:var(--mute);margin-top:2px}
+/* ---------- hlavička zoznamu ---------- */
+.crumb{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lh h1{font-size:clamp(24px,3vw,32px);margin:4px 0 10px}
+.lh h1:focus{outline:none}
+.lprog{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mute);max-width:420px}
+.lprog .bar{height:8px}
+.lead{color:var(--mute);margin:12px 0 0;max-width:70ch}
+.hrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+details.tips{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+details.tips summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:14px;list-style:none;display:flex;gap:8px;align-items:center}
+details.tips summary::before{content:"💡"}
+details.tips summary::-webkit-details-marker{display:none}
+.note{padding:0 14px 12px;font-size:14px}
+.note.warn{color:var(--red2)}
 
-/* gear vedľa seba */
-.gcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
-.gcol>h3.who{margin-top:14px;font-size:20px}
-.gcol.s>h3.who{color:var(--teal)}.gcol.d>h3.who{color:var(--green)}
-.gcol .row{padding:8px 12px;gap:10px}
-@media(max-width:900px){.gcols{grid-template-columns:minmax(0,1fr)}}
+/* ---------- úlohy ---------- */
+.tasks{list-style:none;margin:18px 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.task{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;align-items:start;padding:10px 12px;border-top:1px solid var(--line);transition:opacity .25s,transform .25s}
+.task:first-child{border-top:0}
+.task.leaving{opacity:0;transform:translateX(16px)}
+.cks{display:flex;gap:6px}
+.ck{width:30px;height:30px;margin-top:1px;border-radius:50%;border:2px solid color-mix(in srgb,var(--mute) 70%,transparent);background:transparent;display:grid;place-items:center;padding:0;font:700 10px Inter,sans-serif;color:var(--mute);position:relative}
+.ck::after{content:"";position:absolute;inset:-7px}
+.ck svg{width:16px;height:16px;opacity:0}
+.ck.s:hover{border-color:var(--teal)}.ck.d:hover{border-color:var(--green)}
+.ck[aria-pressed=true]{color:#fff}.ck[aria-pressed=true] svg{opacity:1}
+.ck.s[aria-pressed=true]{background:var(--teal);border-color:var(--teal)}.ck.d[aria-pressed=true]{background:var(--green);border-color:var(--green)}
+.ck.low{border-style:dashed}
+.tb{border:0;background:transparent;text-align:left;padding:4px 0;display:block;width:100%}
+.tt{font-weight:600;font-size:15px}
+.done .tt{text-decoration:line-through;color:var(--mute)}
+.meta{display:block;color:var(--mute);font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb[aria-expanded=true] .meta{white-space:normal}
+.chips{display:inline;margin-left:4px}
+.c{display:inline-block;font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;margin:0 0 0 4px;vertical-align:2px;background:var(--chip);color:var(--mute);white-space:nowrap}
+.c.el{background:var(--red2);color:#fff}
+.c.low{color:var(--red2);background:color-mix(in srgb,var(--red2) 13%,transparent)}
+.c.ns{color:var(--gold);background:color-mix(in srgb,var(--gold) 13%,transparent)}
+.c.s{color:var(--teal);background:color-mix(in srgb,var(--teal) 14%,transparent)}
+.c.d{color:var(--green);background:color-mix(in srgb,var(--green) 14%,transparent)}
+.c.lst{background:transparent;border:1px solid var(--line)}
+.side2{display:flex;align-items:center;gap:6px;padding-top:4px}
+.mate{min-width:34px;height:24px;border-radius:999px;border:1.5px dashed color-mix(in srgb,var(--mute) 60%,transparent);background:transparent;font:700 11px Inter,sans-serif;color:var(--mute);padding:0 7px}
+.mate.s[aria-pressed=true]{background:color-mix(in srgb,var(--teal) 20%,transparent);border:1.5px solid var(--teal);color:var(--teal)}
+.mate.d[aria-pressed=true]{background:color-mix(in srgb,var(--green) 20%,transparent);border:1.5px solid var(--green);color:var(--green)}
+.exp{color:var(--mute);font-size:13px;transition:transform .2s;padding:4px}
+.task.open .exp{transform:rotate(180deg)}
+.det{grid-column:2/4;margin:6px 0 4px;padding:10px 12px;background:var(--card2);border-radius:10px;font-size:14px}
+.det p{margin:0 0 6px}.det p:last-child{margin:0}
+.det .k{color:var(--mute);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;display:block}
+.sub{margin:22px 0 0;font:700 12px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between;align-items:center;gap:8px}
+details.fold{margin-top:14px}
+details.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 4px;font-weight:600;color:var(--mute);font-size:14px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::before{content:"▸";transition:transform .2s}
+details.fold[open]>summary::before{transform:rotate(90deg)}
+details.fold .tasks{margin-top:4px}
+.empty{padding:28px 18px;text-align:center;color:var(--mute)}
+.empty b{display:block;font:700 20px Cinzel,serif;color:var(--ink);margin-bottom:4px}
+.nextl{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);color:var(--ink);width:100%;text-align:left}
+.nextl span{color:var(--mute);font-size:13px;display:block}
+.nextl b{font-weight:600}
+.nextl:hover{border-color:var(--teal)}
+.cur{margin-top:18px;padding:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--red) 22%,var(--card)),var(--card));border:1px solid var(--line);border-radius:var(--r)}
+.cur h2{font-size:22px;margin:4px 0 10px}
 
-/* ---------- Na rade ---------- */
-.nextc{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.nextc h2{font-size:21px}
-.ncols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-top:6px}
-.ncols h3{margin:6px 0 4px;font:600 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
-.ni{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
-.ni:first-of-type{border-top:0}
-.ni .tk{width:38px;height:38px}
-.ni a{color:var(--ink);text-decoration:none;font-weight:600}.ni a:hover{text-decoration:underline}
-.ni .wh{font-size:13px}
-.empty{color:var(--mute);font-size:14px;padding:6px 0}
-@media(max-width:760px){.ncols{grid-template-columns:minmax(0,1fr)}}
-
-/* ---------- porovnanie ---------- */
+/* ---------- toast + dialógy ---------- */
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,160%);background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:transform .25s;z-index:40;max-width:calc(100vw - 24px)}
+.toast.on{transform:translate(-50%,0)}
+.toast button{border:0;background:transparent;color:var(--teal);font-weight:700;padding:6px 8px;border-radius:8px}
+.toast span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(640px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+dialog.wide{max-width:min(1100px,96vw)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dlg{padding:20px}
+.dlg h2{font-size:22px;margin-bottom:6px}
+.dlg .x{float:right;margin:-6px -6px 0 0}
+.hint{font-size:13px;color:var(--mute)}
+.dlg input[type=text],.dlg textarea{width:100%;font:14px/1.45 ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.dlg textarea{min-height:180px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.field{display:grid;gap:4px;margin:12px 0}
+.field label{font-size:13px;font-weight:600;color:var(--mute)}
+.field input,.field select{min-height:42px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.whob{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}
+.whob button{border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:14px;text-align:left;font:600 17px Cinzel,serif}
+.whob button span{display:block;font:400 13px Inter,sans-serif;color:var(--mute);margin-top:2px}
+.whob button.s:hover,.whob button.s:focus-visible{border-color:var(--teal)}.whob button.d:hover,.whob button.d:focus-visible{border-color:var(--green)}
+.menu{display:grid;gap:6px;margin-top:14px}
+.menu .btn{justify-content:flex-start}
+.chunk{margin-top:12px}.chunk .h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
 .scroll{overflow-x:auto}
-details.cmpw{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 14px}
-details.cmpw>summary{cursor:pointer;padding:14px 0;font:600 17px Cinzel,serif;list-style-position:inside}
-details.cmpw[open]>summary{border-bottom:1px solid var(--line);margin-bottom:6px}
-table.cmp{border-collapse:collapse;width:100%;min-width:860px;background:var(--card);font-size:14px}
-.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.cmp{border-collapse:collapse;width:100%;min-width:860px;font-size:13px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
 .cmp th{font-weight:600;background:var(--chip);white-space:nowrap}
 .cmp td.hit{background:color-mix(in srgb,var(--teal) 15%,transparent);font-weight:600}
 .cmp td.rec b{display:block}.cmp td.rec span{color:var(--mute)}
 .cmp td.slot{white-space:nowrap;color:var(--mute)}
-.tw{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px}
-.legend{font-size:14px;color:var(--mute);margin:6px 0}
 
-dialog{border:0;border-radius:14px;padding:0;max-width:min(720px,94vw);width:100%;background:var(--card);color:var(--ink)}
-dialog::backdrop{background:rgba(0,0,0,.55)}
-.dlg{padding:18px}.dlg textarea,.dlg input[type=text]{width:100%;font:15px/1.45 ui-monospace,Menlo,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px}
-.dlg textarea{min-height:200px}
-.chunk{margin-top:12px}.chunk .h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
-.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.whob{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 8px}
-.whob button{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:14px;cursor:pointer;text-align:left;font:600 17px Cinzel,serif}
-.whob button span{display:block;font:400 13px Inter,sans-serif;color:var(--mute);margin-top:2px}
-.whob button.s:hover,.whob button.s:focus-visible{border-color:var(--teal)}.whob button.d:hover,.whob button.d:focus-visible{border-color:var(--green)}
-footer{color:var(--mute);font-size:14px;padding-bottom:40px}
-@media(max-width:600px){
- .hero{padding:14px 0 12px}.hero p{display:none}
- .party{gap:8px}.frame{padding:8px 10px;gap:8px}.frame svg{display:none}.frame .role{display:none}
- .frame .top{flex-wrap:wrap;gap:2px 8px}.frame .nm{font-size:15px}
- .seg button{padding:6px 10px}
- .row{padding:10px 10px;gap:10px}
+/* ---------- mobil ---------- */
+@media(max-width:900px){
+ .top{grid-template-columns:auto minmax(0,1fr) auto;gap:8px;padding-top:8px;padding-bottom:8px}
+ #drawerBtn{display:grid}
+ .party{grid-column:1/-1;grid-row:2;justify-content:stretch}
+ .pc{min-width:0;flex:1;padding:5px 8px;gap:2px 8px}
+ .pc .av{width:26px;height:26px;font-size:11px}
+ .pc .nm em{display:none}
+ .shell{grid-template-columns:minmax(0,1fr)}
+ .side{position:fixed;z-index:30;top:0;left:0;bottom:0;height:auto;width:min(320px,86vw);transform:translateX(-102%);transition:transform .25s;padding-top:calc(14px + env(safe-area-inset-top));box-shadow:0 0 40px rgba(0,0,0,.4)}
+ .side.open{transform:none}
+ .scrim{display:block;position:fixed;inset:0;z-index:25;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s}
+ .scrim.on{opacity:1;pointer-events:auto}
+ .main{padding:16px 12px 120px}
+ #shareBtn .lbl{display:none}
+ .tact .btn{padding:9px 12px}
 }
-@media(prefers-reduced-motion:reduce){.bar i,.sh .chev{transition:none}}
+@media(max-width:420px){.brand small{display:none}.pc .lv span{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
- <h1>Duo plán 48 → 60</h1>
- <p>Questy, dungeony a gear pre Enhancement/Resto shamana a druida (tank/Balance) vo WoW Forever. Obaja Leatherworking + Skinning, Horde. Každý odškrtáva za seba – tyrkysové políčko je shaman, zelené druid.</p>
- <div class="party">
-  <div class="frame fs" id="fr-s">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0e3f3f" stroke="#4fc6c0" stroke-width="3"/><path d="M32 12c7 9 12 15 12 22a12 12 0 0 1-24 0c0-7 5-13 12-22z" fill="#4fc6c0"/><path d="M27 37c1 4 3 6 6 6" stroke="#0e3f3f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
-   <div style="flex:1"><div class="top"><input class="nm" id="nm-s" value="Deveol" aria-label="Meno shamana"><label class="lvl">lvl <input type="number" id="lv-s" min="1" max="60" inputmode="numeric" aria-label="Level shamana"></label></div><div class="role">Shaman · Enhancement / Restoration</div><div class="bar"><i id="bar-s"></i></div><div class="pct" id="pct-s">0 %</div></div>
-  </div>
-  <div class="frame fd" id="fr-d">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1f3a1f" stroke="#7cc47c" stroke-width="3"/><ellipse cx="32" cy="38" rx="10" ry="8" fill="#7cc47c"/><circle cx="21" cy="25" r="4.5" fill="#7cc47c"/><circle cx="29" cy="20" r="4.5" fill="#7cc47c"/><circle cx="37" cy="20" r="4.5" fill="#7cc47c"/><circle cx="44" cy="25" r="4.5" fill="#7cc47c"/></svg>
-   <div style="flex:1"><div class="top"><input class="nm" id="nm-d" value="Dreamer" aria-label="Meno druida"><label class="lvl">lvl <input type="number" id="lv-d" min="1" max="60" inputmode="numeric" aria-label="Level druida"></label></div><div class="role">Druid · Feral tank / Balance</div><div class="bar"><i id="bar-d"></i></div><div class="pct" id="pct-d">0 %</div></div>
-  </div>
+<header class="top">
+ <button class="ib" id="drawerBtn" aria-label="Zoznamy" aria-controls="side" aria-expanded="false">☰</button>
+ <div class="brand"><b>Duo plán</b><small>48 → 60</small></div>
+ <div class="party" id="party"></div>
+ <div class="tact">
+  <button class="btn" id="shareBtn" title="Poslať kamošovi odkaz s tvojím postupom"><span aria-hidden="true">↗</span><span class="lbl">Poslať postup</span></button>
+  <button class="ib" id="moreBtn" aria-label="Viac možností">⋯</button>
  </div>
-</div></header>
-
-<div class="stick" id="stick"><div class="wrap">
- <nav class="nav" id="nav" aria-label="Sekcie"></nav>
- <div class="tools">
-  <div class="seg" role="group" aria-label="Filter"><button data-v="all" aria-pressed="true">Obaja</button><button data-v="s" aria-pressed="false" id="seg-s">Deveol</button><button data-v="d" aria-pressed="false" id="seg-d">Dreamer</button></div>
-  <label class="tg"><input type="checkbox" id="hideDone"> Skryť hotové</label>
- </div>
-</div></div>
-
-<div class="wrap">
- <div class="actions">
-  <label class="tg">Som <select id="me"><option value="">—</option><option value="s">Deveol</option><option value="d">Dreamer</option></select></label>
-  <button class="btn" id="shareBtn">Poslať odkaz s postupom</button>
-  <button class="btn ghost" id="codeBtn">Kód postupu</button>
-  <button class="btn ghost" id="exportBtn">Text na skopírovanie</button>
-  <a class="btn ghost" id="dlAddon" href="DuoPlan.zip" download>Stiahnuť addon</a>
-  <span class="sync" id="sync">Ukladá sa v tomto prehliadači.</span>
- </div>
- <div class="nextc" id="next" aria-live="polite"></div>
- <main id="app"></main>
- <footer>
-  <p><b>Addon do hry:</b> stiahni <a href="DuoPlan.zip" id="dlAddon2">DuoPlan.zip</a>, rozbaľ do <code>World of Warcraft\_forever_\Interface\AddOns\</code> a v hre napíš <code>/duo</code>. Keď ste spolu v party, addon si postup posiela sám a questy aj gear odškrtáva automaticky.</p>
-  <p>Zdroje: Timesaver.gg, ConquestCapped, Method.gg, Rankedboost (prebis), Warcraft Wiki (WoW Forever), Warcraft Tavern, Gfinity – stav k 3. 12. 2026. Forever veľa vecí mení oproti Classic, preto drop šance, levely a zadávateľov questov overte v hre (Questie / tooltip). Raidy (Barrow Deeps, Hyjal Summit, Onyxia) sa otvárajú 9. 12.</p>
- </footer>
+</header>
+<div class="shell">
+ <aside class="side" id="side" aria-label="Zoznamy"></aside>
+ <main class="main" id="main"><div class="wrapm" id="view"></div></main>
 </div>
+<div class="scrim" id="scrim"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastTxt"></span><button id="toastUndo">Späť</button></div>
 
 <dialog id="whoDlg"><div class="dlg">
  <h2>Kto si?</h2>
- <p class="sync">Podľa toho stránka zvýrazní tvoje políčka, ukáže „Na rade“ pre teba a pri importe vie, ktorý stĺpec je kamošov. Zmeníš to kedykoľvek vo voľbe „Som“.</p>
- <div class="whob"><button class="s" data-who="s"><b id="who-s">Deveol</b><span>Shaman · Enh / Resto</span></button><button class="d" data-who="d"><b id="who-d">Dreamer</b><span>Druid · tank / Balance</span></button></div>
+ <p class="hint">Tvoje políčko bude veľké, kamošovo malé vedľa. „Na rade“ ukáže úlohy pre teba. Zmeníš to kedykoľvek v menu ⋯.</p>
+ <div class="whob"><button class="s" data-who="s"><b class="who-s">Deveol</b><span>Shaman · Enh / Resto</span></button><button class="d" data-who="d"><b class="who-d">Dreamer</b><span>Druid · tank / Balance</span></button></div>
  <p><button class="btn ghost" data-who="">Len sa pozerám</button></p>
 </div></dialog>
-<dialog id="dlg"><div class="dlg">
- <h2>Text na zdieľanie</h2>
- <p class="sync">Iba neodškrtnuté položky podľa aktuálneho filtra. Rozdelené na správy do 1 900 znakov (limit Discordu je 2 000).</p>
- <div id="chunks"></div>
- <p><button class="btn ghost" data-close>Zavrieť</button></p>
+
+<dialog id="moreDlg"><div class="dlg">
+ <button class="ib x" data-close aria-label="Zavrieť">✕</button>
+ <h2>Nastavenia a zdieľanie</h2>
+ <div class="field"><label for="me">Som</label><select id="me"><option value="">— len sa pozerám —</option><option value="s">Deveol</option><option value="d">Dreamer</option></select></div>
+ <div class="two">
+  <div class="field"><label for="nm-s">Meno shamana</label><input id="nm-s" maxlength="24"></div>
+  <div class="field"><label for="nm-d">Meno druida</label><input id="nm-d" maxlength="24"></div>
+ </div>
+ <div class="menu">
+  <button class="btn ghost" id="codeBtn">🔑 Kód postupu (aj pre addon)</button>
+  <button class="btn ghost" id="exportBtn">📋 Zoznam neodškrtnutých ako text</button>
+  <a class="btn ghost" id="dlAddon" href="DuoPlan.zip" download>⬇ Stiahnuť addon do hry</a>
+ </div>
+ <p class="hint">Addon: rozbaľ do <code>World of Warcraft\_forever_\Interface\AddOns\</code>, v hre <code>/duo</code>. V party si postup posielate sami a questy aj gear sa odškrtávajú automaticky.</p>
+ <p class="hint">Zdroje: Timesaver.gg, ConquestCapped, Method.gg, Rankedboost, Warcraft Wiki, Warcraft Tavern, Gfinity – stav k 3. 12. 2026. Drop šance, levely a zadávateľov overte v hre (Questie). Raidy sa otvárajú 9. 12.</p>
+ <p class="hint">Postup sa ukladá v tomto prehliadači. Kamošovi ho pošleš tlačidlom ↗.</p>
 </div></dialog>
+
 <dialog id="codeDlg"><div class="dlg">
+ <button class="ib x" data-close aria-label="Zavrieť">✕</button>
  <h2>Kód postupu</h2>
- <p>Krátky kód s odškrtnutím oboch postáv. Pošli ho kamošovi na Discord alebo WhatsApp – on si ho vloží u seba. Rovnaký kód berie aj addon v hre (<b>/duo kod</b> a <b>/duo import</b>).</p>
- <label for="myCode" class="sync">Tvoj kód</label>
- <input type="text" id="myCode" readonly>
+ <p class="hint">Krátky kód s odškrtnutím oboch postáv. Rovnaký kód berie aj addon (<b>/duo kod</b>, <b>/duo import</b>).</p>
+ <div class="field"><label for="myCode">Tvoj kód</label><input type="text" id="myCode" readonly></div>
  <div class="btns"><button class="btn" id="copyCode">Kopírovať kód</button></div>
- <label for="inCode" class="sync">Vlož kód od kamoša</label>
- <input type="text" id="inCode" placeholder="DUO2.…">
+ <div class="field"><label for="inCode">Kód od kamoša</label><input type="text" id="inCode" placeholder="DUO2.…"></div>
  <div class="btns"><button class="btn" id="impOther">Načítať jeho postup</button><button class="btn ghost" id="impAll">Prepísať všetko</button></div>
- <p class="sync" id="codeMsg">„Načítať jeho postup“ zmení len stĺpec druhej postavy (podľa voľby „Som“). Tvoje odškrtnutia zostanú.</p>
- <p><button class="btn ghost" data-close>Zavrieť</button></p>
+ <p class="hint" id="codeMsg">„Načítať jeho postup“ zmení len stĺpec druhej postavy. Tvoje odškrtnutia zostanú.</p>
 </div></dialog>
+
+<dialog id="dlg"><div class="dlg">
+ <button class="ib x" data-close aria-label="Zavrieť">✕</button>
+ <h2>Text na zdieľanie</h2>
+ <p class="hint">Neodškrtnuté úlohy, rozdelené na správy do 1 900 znakov.</p>
+ <div id="chunks"></div>
+</div></dialog>
+
+<dialog id="cmpDlg" class="wide"><div class="dlg">
+ <button class="ib x" data-close aria-label="Zavrieť">✕</button>
+ <h2 id="cmpTitle">Porovnanie zdrojov</h2>
+ <p class="hint">Čo radí každý web pre daný slot. Zvýraznené = zhoda s odporúčaním. Timesaver počíta zo stat weights, ConquestCapped overuje proti tooltipom Forever, Method (9. 11.) a Rankedboost sú staršie.</p>
+ <div id="cmpBody"></div>
+</div></dialog>
+
 <script>
 {
 const S=[{"id": "teraz", "h": "Teraz: Maraudon", "lead": "Desolace, level 46–55. Všetky questy si zoberte pred vstupom – väčšina sa dá zdieľať, ale „nezdieľateľné“ musí každý zobrať sám.", "notes": [["", "Prsteň, ktorý hľadáte: <b>Blackstone Ring<\/b> padá z Princess Theradras (posledný boss, ~44 %), +1 % hit a +20 AP. Hodí sa obom (Enh aj tank) – rollnite si. Ďalší prsteň je odmena z questu <b>Vyletongue Corruption<\/b> (Woodseed Hoop)."], ["warn", "Pri odmenách z questov berte veci pre hlavný spec (shaman Enh, Dreamer tank). Off-spec gear zbierajte z dropov – quest sa dá odovzdať iba raz."]], "groups": [{"h": "Questy", "rows": [{"k": "q", "id": "m1", "n": "Shadowshard Fragments", "lv": "38+", "e": false, "w": "Uthel'nay, Valley of Spirits, Orgrimmar · zdieľateľný", "t": "10× Shadowshard Fragment z Shadowshard Rumblerov a Smasherov tesne pred Maraudonom.", "r": "Zealous Shadowshard Pendant (+14 AP: Enh, tank) alebo Prodigious Shadowshard Pendant (spell dmg: Balance)"}, {"k": "q", "id": "m2", "n": "Vyletongue Corruption", "lv": "41+", "e": false, "w": "Vark Battlescar, Shadowprey Village · nezdieľateľný", "t": "Naplň Coated Cerulean Vial v oranžovom jazierku vonku (pravá cesta na rázcestí), vnútri vylieč 8 Vylestem Vines. Noxxious Scions sú imúnni na Nature – shaman Fire/Frost shock.", "r": "Woodseed Hoop (prsteň) · Sagebrush Girdle (leather opasok – tank) · Branchclaw Gauntlets (plate)"}, {"k": "q", "id": "m3", "n": "Corruption of Earth and Seed", "lv": "45+", "e": false, "w": "Selendra, Shadowprey Village · zdieľateľný", "t": "Zabiť Princess Theradras.", "r": "Thrash Blade · Resurgence Rod · Verdant Keeper's Aim"}, {"k": "q", "id": "m4", "n": "Twisted Evils", "lv": "41+", "e": false, "w": "Willow, Kormek's Hut pri Thunderaxe Fortress · zdieľateľný", "t": "15× Theradric Crystal Carving z mobov v Maraudone. Nameless Prophet vonku ich dáva 100 % a hneď sa respawnuje.", "r": "Relentless Chain (mail hruď) · Sprightring Helm (leather) · Acumen Robes · Hulkstone Pauldrons"}, {"k": "q", "id": "m5", "n": "Legends of Maraudon → The Scepter of Celebras", "lv": "41+", "e": false, "w": "Cavindra, jaskyňa pred Maraudonom · zdieľateľný", "t": "Celebrian Rod (Noxxion) + Celebrian Diamond (Lord Vyletongue), potom zabiť Celebras the Cursed a počkať na rituál.", "r": "Scepter of Celebras – teleport priamo do vnútornej časti (Inner)."}, {"k": "q", "id": "m6", "n": "The Pariah's Instructions", "lv": "39+", "e": false, "w": "Centaur Pariah, cesta južne od Mannoroc Coven · nezdieľateľný", "t": "Nameless Prophet → Amulet of Spirits, potom 5 Khanov (Kolk, Gelk, Magra, Maraudos, Veng) a ich drahokamy.", "r": "Mark of the Chosen (trinket – tank, zostáva aj na 60)"}, {"k": "q", "id": "m7", "n": "Rot and Regret", "lv": "45+", "e": false, "w": "obe frakcie · zadávateľa overte v Questie", "t": "Quest pre Maraudon v dátach Forever.", "r": "Overgrown Cuffs (leather zápästie – Dreamer) · Thornplated Cord (plate)"}]}]}, {"id": "hinterlands", "h": "Hinterlands – Revantusk Village", "lead": "Level 48–51. Horde hub je na východnom pobreží. Elitky na Jintha'Alor sú vo dvojici zvládnuteľné od ~50 (tank + shaman s liečením), pullujte po jednom.", "notes": [["", "Z questu Job Opening si shaman berie <b>Rune of the Guard Captain<\/b> (melee trinket, prebis pre Horde Enh). Dreamer tiež Rune – <b>Jewel of the Guard Captain<\/b> je caster verzia, ktorú Timesaver dáva do Balance prebisu."]], "groups": [{"h": "Zobrať pred cestou", "rows": [{"k": "q", "id": "h1", "n": "Ripple Recovery → Ripple Recovery (2) → A Sticky Situation → Ripple Delivery", "lv": "48", "e": false, "w": "Dran a Malton Droffers, Droffers and Son Salvage, Orgrimmar", "t": "Reťaz končí pri Gilveradin Sunchaser západne od Quel'Danil Lodge.", "r": ""}, {"k": "q", "id": "h2", "n": "Lines of Communication", "lv": "47", "e": false, "w": "Oran Snakewrithe, Magic Quarter, Undercity", "t": "Plus Rin'ji is Trapped! → Rin'ji's Secret → Oran's Gratitude (Quel'Danil Lodge).", "r": ""}, {"k": "q", "id": "h3", "n": "Venom Bottles → Undamaged Venom Sac → Consult Master Gadrin → The Spider God", "lv": "43–45", "e": false, "w": "Venom Bottle v Zun'watha; Apothecary Lydon (Tarren Mill); Master Gadrin (Sen'jin Village)", "t": "Pokračuje na Summoning Shadra (55, elitný, skupina) a Venom to the Undercity.", "r": ""}, {"k": "q", "id": "h4", "n": "The Atal'ai Exile → Return to Fel'Zerul", "lv": "44", "e": false, "w": "Fel'zerul, Stonard (predpoklad Pool of Tears)", "t": "Otvára Sunken Temple quest Jammal'an the Prophet – pre tanka dôležité.", "r": ""}]}, {"h": "Revantusk Village", "rows": [{"k": "q", "id": "h5", "n": "Avenging the Fallen", "lv": "48", "e": false, "w": "Huntsman Markhor", "t": "Zabiť Razorbeak Skylord a priniesť Skylord Plume.", "r": ""}, {"k": "q", "id": "h6", "n": "Hunt the Savages · Stalking the Stalkers", "lv": "48", "e": false, "w": "Huntsman Markhor", "t": "Dva kill questy v okolí.", "r": ""}, {"k": "q", "id": "h7", "n": "Cannibalistic Cousins", "lv": "48", "e": false, "w": "Mystic Yayo'jin", "t": "", "r": ""}, {"k": "q", "id": "h8", "n": "Gammerita, Mon! → Snapjaws, Mon!", "lv": "48–50", "e": false, "w": "Katoom the Angler", "t": "Korytnačky na pobreží.", "r": ""}, {"k": "q", "id": "h9", "n": "Lard Lost His Lunch", "lv": "49", "e": false, "w": "Revantusk Village", "t": "", "r": ""}, {"k": "q", "id": "h10", "n": "Separation Anxiety", "lv": "50", "e": true, "w": "Huntsman Markhor", "t": "Lebka a kosti Huntsman Malkhor.", "r": ""}, {"k": "q", "id": "h11", "n": "Message to the Wildhammer (3 časti)", "lv": "48–50", "e": false, "w": "Otho Moji'ko", "t": "PvP quest proti Aerie Peak – na Normal rulesete nechajte na koniec alebo vynechajte.", "r": ""}]}, {"h": "Jintha'Alor (elitné)", "rows": [{"k": "q", "id": "h12", "n": "Kidnapped Elder Torntusk! → Recover the Key! → Return to Primal Torntusk", "lv": "51", "e": true, "w": "Primal Torntusk, Revantusk", "t": "Elder Torntusk je väznený na Jintha'Alor.", "r": ""}, {"k": "q", "id": "h13", "n": "Job Opening: Guard Captain of Revantusk Village", "lv": "51", "e": true, "w": "Call to Arms! tabuľa → Primal Torntusk", "t": "Vybiť Vilebranch Berserkers, Shadow Hunters, Blood Drinkers a Soul Eaters (v Classic 20 z každého).", "r": "Rune of the Guard Captain (melee) alebo Jewel of the Guard Captain (caster)"}, {"k": "q", "id": "h14", "n": "Wanted: Vile Priestess Hexx and Her Minions", "lv": "51", "e": true, "w": "Call to Arms! tabuľa", "t": "Hexx je úplne hore na Jintha'Alor.", "r": ""}]}]}, {"id": "dalej", "h": "Dungeony a zóny 50–60", "lead": "Odporúčané poradie po Maraudone. Alcaz Prison a Blackmaw Hold sú nové a majú dobré questové odmeny.", "notes": [], "groups": [{"h": "Alcaz Prison (48–55, nové) – Dustwallow Marsh", "rows": [{"k": "q", "id": "a1", "n": "No Orc Left Behind → The Honor of the Kor'kron → Bad News for Folkar → Thrall Needs to Know", "lv": "48+", "e": false, "w": "Sergeant Ulka pred väznicou (70.4, 19.0); vchod v suteréne veže (75.3, 14.1)", "t": "Nájsť Commandera Folkara, stopy Varian Wrynna (Perfumed Note po Blazeroarovi), správa Thrallovi. Finálny boss je 53, nechoďte skôr ako ~50.", "r": "Fatebound Buckler (štít) · Courier's Clasp (krk) · Dustwallow Dirk"}, {"k": "q", "id": "a2", "n": "Blood Red Bandanas", "lv": "48+", "e": false, "w": "pravdepodobne Kor'kron pri väznici → Eitrigg, Grommash Hold", "t": "8× Blood Red Bandana z Defias strážcov.", "r": "Bloodsplattered Bandana (leather hlava, +17 Sta – tank) · Makeshift Belt"}, {"k": "q", "id": "a3", "n": "A Little Payback", "lv": "53", "e": false, "w": "zadávateľa overte v Questie", "t": "15 Strashaz Soldiers, 8 Strashaz Enchantresses, hlava Tidemistress Ca'zass.", "r": "Naga Scale Spaulders (mail) · Kor'kron Battle Gauntlets · Marshdweller's Pants"}, {"k": "q", "id": "a4", "n": "The Missing Kor'kron · The Elite of the Elite", "lv": "53", "e": false, "w": "Nazeer Bloodpike, Brackenwall Village", "t": "Pravdepodobné úvodné questy k väznici.", "r": ""}]}, {"h": "Zul'Farrak (44–54) a Sunken Temple (50–60)", "rows": [{"k": "q", "id": "z1", "n": "Divino-matic Rod", "lv": "45+", "e": false, "w": "Zul'Farrak", "t": "", "r": "Masons Fraternity Ring (+14 Agi – Enh aj tank)"}, {"k": "q", "id": "z2", "n": "Tiara of the Deep", "lv": "45+", "e": false, "w": "Zul'Farrak (Hydromancer Velratha)", "t": "", "r": "Dank Shoulderpads (leather, +13 Sta – tank)"}, {"k": "q", "id": "z3", "n": "Gahz'rilla", "lv": "45+", "e": false, "w": "Zul'Farrak", "t": "", "r": "Carrot on a Stick (+3 % rýchlosť mountu)"}, {"k": "q", "id": "st1", "n": "The Temple of Atal'Hakkar", "lv": "50", "e": false, "w": "Horde verzia", "t": "", "r": "Guardian Talisman"}, {"k": "q", "id": "st2", "n": "Jammal'an the Prophet", "lv": "53", "e": false, "w": "Atal'ai Exile, Shadra'Alor (Hinterlands)", "t": "", "r": "Leggings of Freedom and Sorrow (leather, +8 Defense – tank) · Helm of Exile (mail Int)"}, {"k": "q", "id": "st3", "n": "The God Hakkar", "lv": "53", "e": false, "w": "Sunken Temple", "t": "", "r": "Shapeshifter's Helm (leather, +7 Defense – tank) · Gemburst Circlet · Avenguard Helm"}, {"k": "q", "id": "st4", "n": "The Essence of Eranikus", "lv": "53", "e": false, "w": "Sunken Temple", "t": "", "r": "Chained Essence of Eranikus (trinket)"}]}, {"h": "Triedne questy", "rows": [{"k": "q", "id": "c1", "n": "Shaman: Elemental Mastery", "lv": "50", "e": false, "w": "shaman trainer (Horde)", "t": "", "r": "Azurite Fists · Enamored Water Spirit · Wildstaff"}, {"k": "q", "id": "c2", "n": "Druid: Torwa Pathfinder", "lv": "50", "e": false, "w": "Un'Goro Crater", "t": "", "r": "Grizzled Pelt · Forest's Embrace · Moonshadow Stave"}, {"k": "q", "id": "c3", "n": "Shaman: Material Assistance", "lv": "60", "e": false, "w": "shaman class quest", "t": "", "r": "Skyfury Helm alebo Skyfury Gauntlets (Gauntlets = Enh prebis podľa Timesaver)"}]}, {"h": "Azshara: Blackmaw Hold (55–60, nové) + Timbermaw", "rows": [{"k": "q", "id": "b1", "n": "Get to the Roots of It", "lv": "45+", "e": false, "w": "Jediga, Valormok (Azshara) → Nara Wildmane (Thunder Bluff); predpoklad Beneath Nordrassil", "t": "10 Nordrassil Root Caps v dungeone.", "r": ""}, {"k": "q", "id": "b2", "n": "Blackmaw Magic", "lv": "52+", "e": false, "w": "Muln Earthfury, Skywatcher Plateau (Mulgore)", "t": "Zabiť Elder Shaman Bloodmane, priniesť Blackmaw Ritual Totem.", "r": "+300 Earthen Ring rep"}, {"k": "q", "id": "b3", "n": "The Twin Bears", "lv": "47+", "e": false, "w": "Lorekeeper Nok, Ursolan (sever Azshary) · Timbermaw neutral", "t": "Totem of Ursoc a Totem of Ursol v dungeone.", "r": "Guidance of Ursoc (plášť Str – Enh/tank) · Wisdom of Ursol (caster)"}, {"k": "q", "id": "b4", "n": "Claws That Rend, Tusks That Gore", "lv": "—", "e": false, "w": "Ogtinc (stred Azshary)", "t": "Drop z Withermaw a Bonesnout the Unbroken.", "r": "Great Bear Claw · Staff of Wild Beasts · Wild Malleus"}, {"k": "q", "id": "b5", "n": "A Lost Memento", "lv": "47+", "e": false, "w": "Feathered Charm Necklace z mobov → Un'ell", "t": "", "r": "Nama's Cherished Necklace (krk, AP)"}, {"k": "q", "id": "b6", "n": "Blackmaw Pouches (opakovateľný)", "lv": "55+", "e": false, "w": "Ekkal, Ruins of Eldarath", "t": "5 pouchov z mobov; potom opakovateľne za 100 Timbermaw rep.", "r": "+150 Timbermaw Hold"}, {"k": "q", "id": "b7", "n": "Blackmaw Reclamation", "lv": "47+", "e": false, "w": "Gatekeeper Rageroar, Ursolan · po 5-dielnej reťazi (Legashi Threat / Master Feardred)", "t": "Zabiť Varrox Bleakhoof.", "r": "Ouroboros Ring (tank prebis) · Engraved Band (Enh) · Eagle's Head Signet · Malefactor's End"}, {"k": "q", "id": "b8", "n": "Deadwood of the North · Winterfall Activity", "lv": "45+", "e": false, "w": "Timbermaw questy (Felwood / Winterspring)", "t": "Timbermaw reputácia je potrebná na LW patterny u Meilosha.", "r": "Helm of the Pathfinder · Gloves of the Pathfinder · Vest of the Den Watcher"}]}, {"h": "Ostatné 52–60", "rows": [{"k": "q", "id": "o1", "n": "Blackrock Depths – questy a Ring of Law", "lv": "52+", "e": false, "w": "Searing Gorge / Burning Steppes", "t": "Ring of Law = The Gladiator mail set (shaman). Magmus = Totem of Rage (Enh). Lokhtos Darkbargainer predáva LW patterny.", "r": ""}, {"k": "q", "id": "o2", "n": "Dire Maul East (Warpwood Quarter)", "lv": "54+", "e": false, "w": "Feralas", "t": "Alzzin → Ring of Demonic Guile. Warpwood Treant → Pattern: Living Crown (Resto). Vonku Gordok Ogre-Mage → Pattern: Dawn Armor.", "r": ""}, {"k": "q", "id": "o3", "n": "Mount Hyjal – reťaz až po Work Well Done", "lv": "55–60", "e": false, "w": "Vstup cez Darkwhisper Gorge (južný Winterspring); Ketharas, Tiala Whitemane", "t": "The Staff of the Mountain → Paying Back the Pact (elite) → Ve'han's Fall (elite) → Work Well Done (stačí level 54).", "r": "Vyberte 1: Horn of Ve'han (tank prebis) · Hermit's Pauldron (Enh) · Ring of Nature's Cycles · Wild Wristguards · Ketharas' Linked Belt"}, {"k": "q", "id": "o4", "n": "Quest In Dreams (Tirion Fordring, WPL)", "lv": "58+", "e": false, "w": "Western Plaguelands, reťaz od Tiriona Fordringa", "t": "Enh si vyberá Mark of Fordring, Resto Fordring's Seal – iba jedno na postavu.", "r": "Mark of Fordring (Enh krk) · Fordring's Seal (Resto prsteň)"}, {"k": "q", "id": "o5", "n": "Tier 0 farma (Scholo, Strat, LBRS, UBRS)", "lv": "58+", "e": false, "w": "Shaman: The Elements · Druid: Wildheart Raiment", "t": "Gandling = hlava pre oboch, Drakkisath = hruď, Baron Rivendare = nohy. Opasok, zápästia a ruky sú BoE – pozrite AH.", "r": ""}, {"k": "q", "id": "o6", "n": "Tier 0.5 reťaz (An Earnest Proposition)", "lv": "58+", "e": false, "w": "Mokvar, Grommash Hold, Orgrimmar", "t": "Potrebný celý Tier 0, Honored s Argent Dawn a okolo 220 g. Pri každom odovzdaní vyberte verziu pre spec. Druhý spec sa potom dá dokúpiť u Mokvara.", "r": "Shaman: The Five Thunders · Druid: Feralheart Raiment"}, {"k": "q", "id": "o7", "n": "Pix Xizzix – Tarnished Undermine Reals", "lv": "55+", "e": false, "w": "Booty Bay", "t": "Reals padajú z bossov 55+ dungeonov. Predáva Stalwart Cloak, Adaptive Combat Assistant, Howler's Furs, Channeler's Ring, Serenity Field, Weakness Analyzer, idoly…", "r": ""}]}]}, {"id": "leveling", "h": "Leveling gear 48–58", "lead": "Čo zobrať cestou. Každý riadok patrí jednej postave. Ak niečo chcete obaja (napr. Blackstone Ring), rollnite.", "notes": [], "groups": [{"h": "Shaman", "rows": [{"k": "g", "id": "ls1", "o": "s", "sp": "Enh", "sl": "Prsteň", "n": "Blackstone Ring", "src": "Maraudon – Princess Theradras", "alt": "+1 % hit, +20 AP · roll s Dreamerom"}, {"k": "g", "id": "ls2", "o": "s", "sp": "Enh", "sl": "Zápästie", "n": "Bracers of the Stone Princess", "src": "Maraudon – Princess Theradras", "alt": "+28 AP"}, {"k": "g", "id": "ls3", "o": "s", "sp": "Enh", "sl": "Ruky", "n": "Rockgrip Gauntlets", "src": "Maraudon – Landslide", "alt": "+28 AP"}, {"k": "g", "id": "ls4", "o": "s", "sp": "Enh", "sl": "Hlava", "n": "Bloomsprout Headpiece", "src": "Maraudon – Meshlok the Harvester", "alt": "+36 AP, mail"}, {"k": "g", "id": "ls5", "o": "s", "sp": "Enh", "sl": "Krk", "n": "Zealous Shadowshard Pendant", "src": "Quest Shadowshard Fragments", "alt": ""}, {"k": "g", "id": "ls6", "o": "s", "sp": "Enh", "sl": "Krk", "n": "Sentimental Locket", "src": "Alcaz Prison – Katerina the Cleaner", "alt": "+7 Str"}, {"k": "g", "id": "ls7", "o": "s", "sp": "Enh", "sl": "Hruď", "n": "Cutthroat Chestguard", "src": "Alcaz Prison – Katerina the Cleaner", "alt": "+20 Sta, +32 AP"}, {"k": "g", "id": "ls8", "o": "s", "sp": "Enh", "sl": "Prsteň", "n": "Masons Fraternity Ring", "src": "Quest Divino-matic Rod (ZF)", "alt": ""}, {"k": "g", "id": "ls9", "o": "s", "sp": "Enh", "sl": "Hruď", "n": "Sacrificial Chain Vest", "src": "Zul'Farrak – Theka the Martyr", "alt": "+34 AP"}, {"k": "g", "id": "ls10", "o": "s", "sp": "Enh", "sl": "Hlava", "n": "Undying Headdress", "src": "Zul'Farrak – Nekrum Gutchewer", "alt": "+26 AP"}, {"k": "g", "id": "ls11", "o": "s", "sp": "Enh", "sl": "Trinket", "n": "Rune of the Guard Captain", "src": "Quest Job Opening (Hinterlands)", "alt": "zostáva aj na 60"}, {"k": "g", "id": "ls12", "o": "s", "sp": "Enh", "sl": "Ruky", "n": "Bricksteel Gauntlets", "src": "Quest Runecloth (Horde)", "alt": "+18 Str"}, {"k": "g", "id": "ls13", "o": "s", "sp": "Enh", "sl": "Hlava", "n": "Impish Chain Hood", "src": "Blackmaw Hold – Impaan the Imprisoner", "alt": "+34 AP"}, {"k": "g", "id": "ls14", "o": "s", "sp": "Enh", "sl": "2H", "n": "Flameslash Crescent", "src": "Blackmaw Hold – Impaan the Imprisoner", "alt": "Method ho dáva ako dostupnejšiu alternatívu zbrane"}, {"k": "g", "id": "ls15", "o": "s", "sp": "Enh", "sl": "Prsteň", "n": "Engraved Band", "src": "Quest Blackmaw Reclamation", "alt": "+14 Str, +0,5 % crit"}, {"k": "g", "id": "ls16", "o": "s", "sp": "Enh", "sl": "Plášť", "n": "Guidance of Ursoc", "src": "Quest The Twin Bears", "alt": "+10 Str"}, {"k": "g", "id": "ls17", "o": "s", "sp": "Resto", "sl": "Zbraň", "n": "Charstone Dirk", "src": "Maraudon – Princess Theradras", "alt": "+116 healing"}, {"k": "g", "id": "ls18", "o": "s", "sp": "Resto", "sl": "Zápästie", "n": "Seascale Bracers", "src": "Alcaz Prison – Tidemistress Ca'zass", "alt": ""}, {"k": "g", "id": "ls19", "o": "s", "sp": "Resto", "sl": "Hruď", "n": "Gahz'rilla Scale Armor", "src": "Zul'Farrak – Gahz'rilla", "alt": ""}, {"k": "g", "id": "ls20", "o": "s", "sp": "Resto", "sl": "Pás", "n": "Deep Ritual Girdle", "src": "Zul'Farrak – Hydromancer Velratha", "alt": ""}, {"k": "g", "id": "ls21", "o": "s", "sp": "Resto", "sl": "Plecia", "n": "Sandfury Pauldrons", "src": "Zul'Farrak – Theka the Martyr", "alt": ""}, {"k": "g", "id": "ls22", "o": "s", "sp": "Resto", "sl": "Hlava", "n": "Horns of Eranikus", "src": "Sunken Temple – Shade of Eranikus", "alt": ""}, {"k": "g", "id": "ls23", "o": "s", "sp": "Resto", "sl": "Zbraň", "n": "Fist of Revelation", "src": "Blackmaw Hold – Gortek the Apprentice", "alt": "+124 healing"}]}, {"h": "Dreamer (druid)", "rows": [{"k": "g", "id": "ld1", "o": "d", "sp": "Tank", "sl": "Prsteň", "n": "Blackstone Ring", "src": "Maraudon – Princess Theradras", "alt": "roll so shamanom"}, {"k": "g", "id": "ld2", "o": "d", "sp": "Tank", "sl": "Pás", "n": "Sagebrush Girdle", "src": "Quest Vyletongue Corruption", "alt": ""}, {"k": "g", "id": "ld3", "o": "d", "sp": "Tank", "sl": "Trinket", "n": "Mark of the Chosen", "src": "Quest The Pariah's Instructions", "alt": "zostáva aj na 60"}, {"k": "g", "id": "ld4", "o": "d", "sp": "Tank", "sl": "Topánky", "n": "Albino Crocscale Boots", "src": "Maraudon – Rotgrip", "alt": "+20 Agi"}, {"k": "g", "id": "ld5", "o": "d", "sp": "Tank", "sl": "Krk", "n": "Zealous Shadowshard Pendant", "src": "Quest Shadowshard Fragments", "alt": ""}, {"k": "g", "id": "ld6", "o": "d", "sp": "Tank", "sl": "Set", "n": "Defias Enforcer's Garb (5 kusov)", "src": "Alcaz Prison: Shoulderpads (The Questioner), Legguards (Blazeroar), Mask/Chest/Prowlers BoE z trashu", "alt": "3 kusy +15 Sta, 5 kusov crit proc"}, {"k": "g", "id": "ld7", "o": "d", "sp": "Tank", "sl": "Trinket", "n": "Fingerbreaker Stamp", "src": "Alcaz Prison – The Questioner", "alt": "+6 Defense"}, {"k": "g", "id": "ld8", "o": "d", "sp": "Tank", "sl": "Plášť", "n": "Blackmetal Cape", "src": "Zul'Farrak – Sergeant Bly", "alt": "+12 Agi"}, {"k": "g", "id": "ld9", "o": "d", "sp": "Tank", "sl": "Plecia", "n": "Dank Shoulderpads", "src": "Quest Tiara of the Deep (ZF)", "alt": ""}, {"k": "g", "id": "ld10", "o": "d", "sp": "Tank", "sl": "Prsteň", "n": "Masons Fraternity Ring", "src": "Quest Divino-matic Rod (ZF)", "alt": ""}, {"k": "g", "id": "ld11", "o": "d", "sp": "Tank", "sl": "Trinket", "n": "Rune of the Guard Captain", "src": "Quest Job Opening (Hinterlands)", "alt": ""}, {"k": "g", "id": "ld12", "o": "d", "sp": "Tank", "sl": "Nohy (legs)", "n": "Leggings of Freedom and Sorrow", "src": "Quest Jammal'an the Prophet (ST)", "alt": "+8 Defense"}, {"k": "g", "id": "ld13", "o": "d", "sp": "Tank", "sl": "Hlava", "n": "Shapeshifter's Helm", "src": "Quest The God Hakkar (ST)", "alt": "+7 Defense"}, {"k": "g", "id": "ld14", "o": "d", "sp": "Tank", "sl": "Topánky", "n": "Slitherscale Boots", "src": "Sunken Temple – Spawn of Hakkar", "alt": "+7 Defense"}, {"k": "g", "id": "ld15", "o": "d", "sp": "Tank", "sl": "Trinket", "n": "Lucky Shovelnose Tuft", "src": "Blackmaw Hold – Bonesnout the Unbroken", "alt": "on-use Dodge"}, {"k": "g", "id": "ld16", "o": "d", "sp": "Tank", "sl": "Prsteň", "n": "Ouroboros Ring", "src": "Quest Blackmaw Reclamation", "alt": "zostáva aj na 60"}, {"k": "g", "id": "ld17", "o": "d", "sp": "Tank", "sl": "Plášť", "n": "Guidance of Ursoc", "src": "Quest The Twin Bears", "alt": ""}, {"k": "g", "id": "ld18", "o": "d", "sp": "Tank", "sl": "Hlava", "n": "Helm of the Pathfinder", "src": "Quest Deadwood of the North", "alt": ""}, {"k": "g", "id": "ld19", "o": "d", "sp": "Tank", "sl": "2H", "n": "Tuskblade Halberd", "src": "Blackmaw Hold – Bonesnout the Unbroken", "alt": "-2 % dodge/parry"}, {"k": "g", "id": "ld20", "o": "d", "sp": "Balance", "sl": "Zbraň", "n": "Blade of Eternal Darkness", "src": "Maraudon – Princess Theradras", "alt": "+62 spell dmg"}, {"k": "g", "id": "ld21", "o": "d", "sp": "Balance", "sl": "Nohy (legs)", "n": "Brusslehide Leggings", "src": "Maraudon – Razorlash", "alt": ""}, {"k": "g", "id": "ld22", "o": "d", "sp": "Balance", "sl": "Hlava", "n": "Soothsayer's Headdress", "src": "Maraudon – Celebras the Cursed", "alt": ""}, {"k": "g", "id": "ld23", "o": "d", "sp": "Balance", "sl": "Prsteň", "n": "Brainlash", "src": "Zul'Farrak – Sergeant Bly", "alt": ""}, {"k": "g", "id": "ld24", "o": "d", "sp": "Balance", "sl": "Hruď", "n": "Jinxed Hoodoo Skin", "src": "Zul'Farrak – Shadowpriest Sezz'ziz", "alt": ""}, {"k": "g", "id": "ld25", "o": "d", "sp": "Balance", "sl": "Nohy (legs)", "n": "Hydra Leather Legs", "src": "Zul'Farrak – Gahz'rilla", "alt": ""}, {"k": "g", "id": "ld26", "o": "d", "sp": "Balance", "sl": "Trinket", "n": "Theka's Last Breath", "src": "Zul'Farrak – Theka the Martyr", "alt": ""}, {"k": "g", "id": "ld27", "o": "d", "sp": "Balance", "sl": "Ruky", "n": "Withering Grips", "src": "Blackmaw Hold – Withermaw", "alt": ""}, {"k": "g", "id": "ld28", "o": "d", "sp": "Balance", "sl": "Hruď", "n": "Lunarlight Robe", "src": "Blackmaw Hold – Moontouched Wanderer", "alt": ""}]}]}, {"id": "prebis", "h": "Prebis 60 – odporúčaný výber", "lead": "Pre každý slot jedna položka, vybraná porovnaním štyroch zdrojov (detail v tabuľkách nižšie). Pod položkou vidíš, čo radí každý zdroj.", "notes": [["", "Raidový BiS sa zatiaľ porovnať nedá: loot z Barrow Deeps a Hyjal Summit ešte nie je v klientovi a tier sety sa otvoria až 9. 12. Toto je teda najlepší gear pred raidmi."], ["warn", "Kusy The Five Thunders (shaman) a Feralheart (druid) sú Tier 0.5 – najprv celý Tier 0, potom reťaz u Mokvara (58+). Dovtedy nosíte to, čo je uvedené za „dovtedy“."]], "groups": [{"h": "Shaman – Enhancement", "rows": [{"k": "g", "id": "pe1", "o": "s", "sp": "Enh", "sl": "Hlava", "n": "Black Dragonscale Helm", "src": "Leatherworking (BoE); neskôr Face of The Five Thunders z T0.5", "alt": "zhoda 2/4 zdrojov · Timesaver: Mask of the Unforgiven; ConquestCapped: Black Dragonscale Helm; Method: Face of The Five Thunders; Rankedboost: Black Dragonscale Helm"}, {"k": "g", "id": "pe2", "o": "s", "sp": "Enh", "sl": "Krk", "n": "Mark of Fordring", "src": "Quest In Dreams (WPL)", "alt": "zhoda 2/4 zdrojov · Timesaver: Beads of Ogre Might; ConquestCapped: Mark of Fordring; Method: Mark of Fordring; Rankedboost: Chains of the Lich"}, {"k": "g", "id": "pe3", "o": "s", "sp": "Enh", "sl": "Plecia", "n": "Spaulders of The Five Thunders", "src": "T0.5 (aj v reálnom sete CC); dovtedy Spiritcaller Spaulders (LW)", "alt": "zdroje sa nezhodujú · Timesaver: Truestrike Shoulders; ConquestCapped: Darkspear Epaulets; Method: Spaulders of The Five Thunders; Rankedboost: Spiritcaller Spaulders"}, {"k": "g", "id": "pe4", "o": "s", "sp": "Enh", "sl": "Plášť", "n": "Howler's Furs", "src": "Pix Xizzix, 75 Real – istý zdroj; zdroje sa nezhodujú", "alt": "zdroje sa nezhodujú · Timesaver: Cape of the Black Baron; ConquestCapped: Howler's Furs; Method: Arcanoweave Cloak; Rankedboost: Fel Cape"}, {"k": "g", "id": "pe5", "o": "s", "sp": "Enh", "sl": "Hruď", "n": "Dawn Armor alebo Timbermaw Tunic", "src": "Leatherworking – Timesaver aj CC majú oba kusy navrchu", "alt": "zhoda 2/4 zdrojov · Timesaver: Dawn Armor; ConquestCapped: Timbermaw Tunic; Method: Chain of The Five Thunders; Rankedboost: Ogre Forged Hauberk"}, {"k": "g", "id": "pe6", "o": "s", "sp": "Enh", "sl": "Zápästie", "n": "Tranquil Wristguards", "src": "Leatherworking (BoE)", "alt": "zhoda 2/4 zdrojov · Timesaver: Slashclaw Bracers; ConquestCapped: Tranquil Wristguards; Method: Bands of The Five Thunders; Rankedboost: Tranquil Wristguards"}, {"k": "g", "id": "pe7", "o": "s", "sp": "Enh", "sl": "Ruky", "n": "Skyfury Gauntlets", "src": "Shaman quest Material Assistance (60) – najľahšie dostupné", "alt": "zdroje sa nezhodujú · Timesaver: Skyfury Gauntlets; ConquestCapped: Bloodmail Gauntlets; Method: Fists of The Five Thunders; Rankedboost: Spiritcaller Grips"}, {"k": "g", "id": "pe8", "o": "s", "sp": "Enh", "sl": "Pás", "n": "Girdle of The Five Thunders", "src": "T0.5, 2. krok (Just Compensation); dovtedy Might of the Timbermaw (LW)", "alt": "zhoda 2/4 zdrojov · Timesaver: Might of the Timbermaw; ConquestCapped: Girdle of The Five Thunders; Method: Girdle of The Five Thunders; Rankedboost: Heavy Timbermaw Belt"}, {"k": "g", "id": "pe9", "o": "s", "sp": "Enh", "sl": "Nohy", "n": "Pristine Scorpid Leggings", "src": "Leatherworking (pattern Scholomance)", "alt": "zhoda 2/4 zdrojov · Timesaver: Pristine Scorpid Leggings; ConquestCapped: Outrider's Chain Leggings; Method: Pristine Scorpid Leggings; Rankedboost: Spiritcaller Leggings"}, {"k": "g", "id": "pe10", "o": "s", "sp": "Enh", "sl": "Topánky", "n": "Bloodmail Boots", "src": "Scholomance trash", "alt": "zhoda 2/4 zdrojov · Timesaver: Windreaver Greaves; ConquestCapped: Bloodmail Boots; Method: Bloodmail Boots; Rankedboost: Spiritcaller Treads"}, {"k": "g", "id": "pe11", "o": "s", "sp": "Enh", "sl": "Prsteň 1", "n": "Blackstone Ring → Don Julio's Band", "src": "Teraz Maraudon; neskôr Frostwolf Clan Exalted (CC aj Method)", "alt": "zhoda 3/4 zdrojov · Timesaver: Blackstone Ring; ConquestCapped: Don Julio's Band; Method: Channeler's Ring; Rankedboost: Warden's Signet of Ferocity"}, {"k": "g", "id": "pe12", "o": "s", "sp": "Enh", "sl": "Prsteň 2", "n": "Channeler's Ring", "src": "Pix Xizzix, 75 Real (CC aj Method); alt. Ring of Demonic Guile (DM East)", "alt": "zhoda 3/4 zdrojov · Timesaver: Ring of Demonic Guile; ConquestCapped: Channeler's Ring; Method: Don Julio's Band; Rankedboost: Magni's Will (len Alliance)"}, {"k": "g", "id": "pe13", "o": "s", "sp": "Enh", "sl": "Trinket 1", "n": "Counterattack Lodestone", "src": "Dire Maul North – tribute (Mizzle the Crafty)", "alt": "zdroje sa nezhodujú · Timesaver: Smolderweb's Eye; ConquestCapped: Behemoth Bones; Method: Heart of Wyrmthalak; Rankedboost: Counterattack Lodestone"}, {"k": "g", "id": "pe14", "o": "s", "sp": "Enh", "sl": "Trinket 2", "n": "Rune of the Guard Captain", "src": "Hinterlands quest – máš ho skoro hneď; alt. Hand of Justice (BRD)", "alt": "zhoda 2/4 zdrojov · Timesaver: Rune of the Guard Captain; ConquestCapped: Counterattack Lodestone; Method: Hand of Justice; Rankedboost: —"}, {"k": "g", "id": "pe15", "o": "s", "sp": "Enh", "sl": "Zbraň", "n": "Forest Defender's Axe", "src": "Blacksmithing (kúpiť / objednať)", "alt": "zhoda 3/4 zdrojov · Timesaver: Forest Defender's Axe; ConquestCapped: Forest Defender's Axe; Method: The Unstoppable Force; Rankedboost: Forest Defender's Axe"}, {"k": "g", "id": "pe16", "o": "s", "sp": "Enh", "sl": "Totem", "n": "Totem of Rage", "src": "BRD – Magmus", "alt": "zhoda 2/4 zdrojov · Timesaver: —; ConquestCapped: Totem of Rage; Method: Totem of Rage; Rankedboost: —"}]}, {"h": "Shaman – Restoration", "rows": [{"k": "g", "id": "pr1", "o": "s", "sp": "Resto", "sl": "Hlava", "n": "Living Crown", "src": "Leatherworking (pattern Warpwood Treant, DM East)", "alt": "zhoda 3/4 zdrojov · Timesaver: Living Crown; ConquestCapped: Living Crown; Method: Living Crown; Rankedboost: Black Dragonscale Helm"}, {"k": "g", "id": "pr2", "o": "s", "sp": "Resto", "sl": "Krk", "n": "Animated Chain Necklace", "src": "Stratholme – Ramstein the Gorger", "alt": "zhoda 2/4 zdrojov · Timesaver: Animated Chain Necklace; ConquestCapped: Animated Chain Necklace; Method: Jeweled Amulet of Cainwyn; Rankedboost: Onyxia Tooth Pendant (od 9. 12.)"}, {"k": "g", "id": "pr3", "o": "s", "sp": "Resto", "sl": "Plecia", "n": "Mantle of The Five Thunders", "src": "T0.5 Resto verzia", "alt": "zhoda 2/4 zdrojov · Timesaver: Eternity Pauldrons; ConquestCapped: Mantle of The Five Thunders; Method: Mantle of The Five Thunders; Rankedboost: Spiritcaller Mantle"}, {"k": "g", "id": "pr4", "o": "s", "sp": "Resto", "sl": "Plášť", "n": "Hide of the Wild", "src": "Leatherworking (pattern z Dire Maul)", "alt": "zhoda 4/4 zdrojov · Timesaver: Hide of the Wild; ConquestCapped: Hide of the Wild; Method: Hide of the Wild; Rankedboost: Hide of the Wild"}, {"k": "g", "id": "pr5", "o": "s", "sp": "Resto", "sl": "Hruď", "n": "Red Dragonscale Breastplate → Tunic of The Five Thunders", "src": "LW (pattern Drakkisath, UBRS), potom T0.5 – remíza 2:2", "alt": "zhoda 4/4 zdrojov · Timesaver: Red Dragonscale Breastplate; ConquestCapped: Tunic of The Five Thunders; Method: Tunic of The Five Thunders; Rankedboost: Red Dragonscale Breastplate"}, {"k": "g", "id": "pr6", "o": "s", "sp": "Resto", "sl": "Zápästie", "n": "Bracers of The Five Thunders", "src": "T0.5; dovtedy Loomguard Armbraces (Scholo)", "alt": "zhoda 2/4 zdrojov · Timesaver: Loomguard Armbraces; ConquestCapped: Bracers of The Five Thunders; Method: Bracers of The Five Thunders; Rankedboost: Spitfire Bracers"}, {"k": "g", "id": "pr7", "o": "s", "sp": "Resto", "sl": "Ruky", "n": "Grasp of The Five Thunders", "src": "T0.5; dovtedy Harmonious Gauntlets (DM – King Gordok)", "alt": "zhoda 2/4 zdrojov · Timesaver: Harmonious Gauntlets; ConquestCapped: Grasp of The Five Thunders; Method: Grasp of The Five Thunders; Rankedboost: Green Dragonscale Gauntlets"}, {"k": "g", "id": "pr8", "o": "s", "sp": "Resto", "sl": "Pás", "n": "Eyestalk Cord", "src": "DM – Immol'thar; zdroje sa nezhodujú", "alt": "zdroje sa nezhodujú · Timesaver: Eyestalk Cord; ConquestCapped: Sash of Mercy; Method: Sash of The Five Thunders; Rankedboost: Mender's Mail Belt"}, {"k": "g", "id": "pr9", "o": "s", "sp": "Resto", "sl": "Nohy", "n": "Legplates of the Chromatic Defier", "src": "Quest, Western Plaguelands", "alt": "zhoda 2/4 zdrojov · Timesaver: Legplates of the Chromatic Defier; ConquestCapped: Leggings of The Five Thunders; Method: Legplates of the Chromatic Defier; Rankedboost: Red Dragonscale Leggings"}, {"k": "g", "id": "pr10", "o": "s", "sp": "Resto", "sl": "Topánky", "n": "Greaves of The Five Thunders", "src": "T0.5; dovtedy Spiritcaller Greaves (LW)", "alt": "zhoda 2/4 zdrojov · Timesaver: Spiritcaller Greaves; ConquestCapped: Greaves of The Five Thunders; Method: Greaves of The Five Thunders; Rankedboost: Broodwatcher's Treaders"}, {"k": "g", "id": "pr11", "o": "s", "sp": "Resto", "sl": "Prsteň 1", "n": "Fordring's Seal", "src": "Quest In Dreams (WPL) – nedá sa spolu s Mark of Fordring", "alt": "zhoda 3/4 zdrojov · Timesaver: Fordring's Seal; ConquestCapped: Fordring's Seal; Method: Band of Mending; Rankedboost: —"}, {"k": "g", "id": "pr12", "o": "s", "sp": "Resto", "sl": "Prsteň 2", "n": "Band of Mending", "src": "Stratholme – Grand Crusader Dathrohan", "alt": "zhoda 2/4 zdrojov · Timesaver: Royal Seal of Alexis (Horde); ConquestCapped: Band of Mending; Method: Fordring's Seal; Rankedboost: —"}, {"k": "g", "id": "pr13", "o": "s", "sp": "Resto", "sl": "Trinket 1", "n": "Serenity Field", "src": "Pix Xizzix, 125 Real (CC aj Method)", "alt": "zhoda 2/4 zdrojov · Timesaver: Heart of the Primeval; ConquestCapped: Serenity Field; Method: Burst of Knowledge; Rankedboost: —"}, {"k": "g", "id": "pr14", "o": "s", "sp": "Resto", "sl": "Trinket 2", "n": "Burst of Knowledge", "src": "BRD – Ambassador Flamelash (Method + reálny set CC)", "alt": "zdroje sa nezhodujú · Timesaver: Second Wind; ConquestCapped: Royal Seal of Eldre'Thalas; Method: Serenity Field; Rankedboost: —"}, {"k": "g", "id": "pr15", "o": "s", "sp": "Resto", "sl": "Zbraň", "n": "Gift of the Elven Magi", "src": "Stratholme – Balnazzar / Dathrohan (Method + reálny set CC)", "alt": "zdroje sa nezhodujú · Timesaver: Hammer of Revitalization; ConquestCapped: Hammer of the Grand Crusader (2H); Method: Gift of the Elven Magi; Rankedboost: Persuader / Stormcarver"}, {"k": "g", "id": "pr16", "o": "s", "sp": "Resto", "sl": "Off-hand", "n": "Evergreen Shield", "src": "Blacksmithing", "alt": "zhoda 2/4 zdrojov · Timesaver: Evergreen Shield; ConquestCapped: —; Method: Lei of the Lifegiver; Rankedboost: Evergreen Shield"}, {"k": "g", "id": "pr17", "o": "s", "sp": "Resto", "sl": "Totem", "n": "Totem of Sustaining", "src": "Scholomance; alt. Totem of Tides (DM East – Isalien)", "alt": "zdroje sa nezhodujú · Timesaver: —; ConquestCapped: Totem of Sustaining; Method: Totem of Tides; Rankedboost: —"}]}, {"h": "Dreamer – Feral tank", "rows": [{"k": "g", "id": "pt1", "o": "d", "sp": "Tank", "sl": "Hlava", "n": "Feralheart Faceguard", "src": "T0.5 tank verzia; dovtedy Outlaw's Collar (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Faceguard; Method: Feralheart Faceguard; Rankedboost: Outlaw's Collar; Timesaver*: Mask of the Unforgiven"}, {"k": "g", "id": "pt2", "o": "d", "sp": "Tank", "sl": "Krk", "n": "Horn of Ve'han", "src": "Quest Work Well Done (Mount Hyjal)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Horn of Ve'han; Method: Horn of Ve'han; Rankedboost: Onyxia Tooth Pendant (od 9. 12.); Timesaver*: Beads of Ogre Might"}, {"k": "g", "id": "pt3", "o": "d", "sp": "Tank", "sl": "Plecia", "n": "Feralheart Pauldrons", "src": "T0.5; dovtedy Golden Mantle of the Dawn (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Pauldrons; Method: Feralheart Pauldrons; Rankedboost: Golden Mantle of the Dawn; Timesaver*: Truestrike Shoulders"}, {"k": "g", "id": "pt4", "o": "d", "sp": "Tank", "sl": "Plášť", "n": "Stalwart Cloak", "src": "Pix Xizzix, 75 Real", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Stalwart Cloak; Method: Stalwart Cloak; Rankedboost: Fel Cape; Timesaver*: Cape of the Black Baron"}, {"k": "g", "id": "pt5", "o": "d", "sp": "Tank", "sl": "Hruď", "n": "Feralheart Armor", "src": "T0.5; dovtedy Dire Warbear Harness (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Armor; Method: Feralheart Armor; Rankedboost: Warbear Harness; Timesaver*: Dawn Armor"}, {"k": "g", "id": "pt6", "o": "d", "sp": "Tank", "sl": "Zápästie", "n": "Feralheart Wristguards", "src": "T0.5, 1. krok", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Wristguards; Method: Feralheart Wristguards; Rankedboost: —; Timesaver*: Blackmist Armguards"}, {"k": "g", "id": "pt7", "o": "d", "sp": "Tank", "sl": "Ruky", "n": "Timbermaw Brawlers", "src": "LW (Meilosh); alt. Slaghide Gauntlets of the Bear (LBRS – Urok Doomhowl)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Goo-Covered Demonic Gauntlet; Method: Slaghide Gauntlets of the Bear; Rankedboost: Timbermaw Brawlers; Timesaver*: Timbermaw Brawlers"}, {"k": "g", "id": "pt8", "o": "d", "sp": "Tank", "sl": "Pás", "n": "Dinosaur Hide Belt", "src": "Shaper's Terrace trash / AH; zdroje sa nezhodujú (CC má aj ako alt)", "alt": "zdroje sa nezhodujú · ConquestCapped: Feralheart Waistguard; Method: Dinosaur Hide Belt; Rankedboost: Hivethrasher's Girdle; Timesaver*: Might of the Timbermaw"}, {"k": "g", "id": "pt9", "o": "d", "sp": "Tank", "sl": "Nohy", "n": "Feralheart Legguards", "src": "T0.5; dovtedy Dire Warbear Woolies (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Legguards; Method: Feralheart Legguards; Rankedboost: Elderwild Pants; Timesaver*: Plaguehound Leggings"}, {"k": "g", "id": "pt10", "o": "d", "sp": "Tank", "sl": "Topánky", "n": "Feralheart Treads", "src": "T0.5; dovtedy Dawn Treaders (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Treads; Method: Feralheart Treads; Rankedboost: Dawn Treaders; Timesaver*: Grovekeeper Sandals"}, {"k": "g", "id": "pt11", "o": "d", "sp": "Tank", "sl": "Prsteň 1", "n": "Ouroboros Ring", "src": "Quest Blackmaw Reclamation", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Ouroboros Ring; Method: Ouroboros Ring; Rankedboost: —; Timesaver*: Blackstone Ring"}, {"k": "g", "id": "pt12", "o": "d", "sp": "Tank", "sl": "Prsteň 2", "n": "Ring of Protection", "src": "Quest Hidden Treasures (EPL)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Ring of Protection; Method: Ring of Protection; Rankedboost: Dragonslayer's Signet (od 9. 12.); Timesaver*: Venomvessel Ring"}, {"k": "g", "id": "pt13", "o": "d", "sp": "Tank", "sl": "Trinket 1", "n": "Mark of the Chosen", "src": "Quest The Pariah's Instructions – máš ho z Maraudonu", "alt": "zdroje sa nezhodujú · ConquestCapped: Mark of the Chosen; Method: Glimmering Mithril Insignia; Rankedboost: —; Timesaver*: Smolderweb's Eye"}, {"k": "g", "id": "pt14", "o": "d", "sp": "Tank", "sl": "Trinket 2", "n": "Adaptive Combat Assistant", "src": "Pix Xizzix, 125 Real", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Adaptive Combat Assistant; Method: Adaptive Combat Assistant; Rankedboost: —; Timesaver*: Rune of the Guard Captain"}, {"k": "g", "id": "pt15", "o": "d", "sp": "Tank", "sl": "Zbraň", "n": "Unyielding Maul", "src": "Dire Maul North – tribute", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Unyielding Maul; Method: Unyielding Maul; Rankedboost: Thorium Greatmace; Timesaver*: Blackfury"}, {"k": "g", "id": "pt16", "o": "d", "sp": "Tank", "sl": "Idol", "n": "Idol of Brutality", "src": "Stratholme – Magistrate Barthilas", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Idol of Brutality; Method: Idol of Brutality; Rankedboost: —; Timesaver*: —"}]}, {"h": "Dreamer – Balance", "rows": [{"k": "g", "id": "pb1", "o": "d", "sp": "Balance", "sl": "Hlava", "n": "Feralheart Cowl", "src": "T0.5 Balance verzia; dovtedy Living Crown (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Cowl; Method: Feralheart Cowl; Timesaver: Mask of the Unforgiven; Rankedboost: Living Crown"}, {"k": "g", "id": "pb2", "o": "d", "sp": "Balance", "sl": "Krk", "n": "Nacreous Shell Necklace", "src": "Stratholme – Cannon Master Willey; alt. Orb of the Darkmoon (Darkmoon Faire)", "alt": "zhoda 3/4 zdrojov · ConquestCapped: Nacreous Shell Necklace; Method: Orb of the Darkmoon / Nacreous Shell Necklace; Timesaver: Orb of the Darkmoon; Rankedboost: —"}, {"k": "g", "id": "pb3", "o": "d", "sp": "Balance", "sl": "Plecia", "n": "Feralheart Spaulders", "src": "T0.5 Balance verzia", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Spaulders; Method: Feralheart Spaulders; Timesaver: Ironfeather Shoulders; Rankedboost: Stormshroud Shoulders"}, {"k": "g", "id": "pb4", "o": "d", "sp": "Balance", "sl": "Plášť", "n": "Arcanoweave Cloak", "src": "Pix Xizzix, 75 Real; alt. Cloak of Earth and Sky (Tailoring) – remíza 2:2", "alt": "zhoda 4/4 zdrojov · ConquestCapped: Arcanoweave Cloak; Method: Arcanoweave Cloak; Timesaver: Cloak of Earth and Sky; Rankedboost: Cloak of Earth and Sky"}, {"k": "g", "id": "pb5", "o": "d", "sp": "Balance", "sl": "Hruď", "n": "Feralheart Vest", "src": "T0.5 Balance verzia", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Vest; Method: Feralheart Vest; Timesaver: Chestplate of Tranquility; Rankedboost: Ironfeather Breastplate"}, {"k": "g", "id": "pb6", "o": "d", "sp": "Balance", "sl": "Zápästie", "n": "Feralheart Wraps", "src": "T0.5, 1. krok; zdroje sa nezhodujú", "alt": "zdroje sa nezhodujú · ConquestCapped: Feralheart Wraps; Method: Mighty Armsplints of Magic; Timesaver: Skycaller's Leather Bracers; Rankedboost: —"}, {"k": "g", "id": "pb7", "o": "d", "sp": "Balance", "sl": "Ruky", "n": "Feralheart Hands", "src": "T0.5; dovtedy Grovekeeper Grips (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Hands; Method: Feralheart Hands; Timesaver: Grovekeeper Grips; Rankedboost: Skycaller's Leather Gauntlets"}, {"k": "g", "id": "pb8", "o": "d", "sp": "Balance", "sl": "Pás", "n": "Girdle of Insight", "src": "Leatherworking", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Belt of the Archmage; Method: Feralheart Sash; Timesaver: Girdle of Insight; Rankedboost: Girdle of Insight"}, {"k": "g", "id": "pb9", "o": "d", "sp": "Balance", "sl": "Nohy", "n": "Ironfeather Leggings", "src": "Leatherworking (pattern UBRS)", "alt": "zhoda 4/4 zdrojov · ConquestCapped: Ironfeather Leggings; Method: Ironfeather Leggings; Timesaver: Ironfeather Leggings; Rankedboost: Ironfeather Leggings"}, {"k": "g", "id": "pb10", "o": "d", "sp": "Balance", "sl": "Topánky", "n": "Feralheart Galoshes", "src": "T0.5; dovtedy Grovekeeper Stompers (LW)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Feralheart Galoshes; Method: Feralheart Galoshes; Timesaver: Grovekeeper Stompers; Rankedboost: Bileblister Boots"}, {"k": "g", "id": "pb11", "o": "d", "sp": "Balance", "sl": "Prsteň 1", "n": "Rune Band of Wizardry", "src": "UBRS – Lord Valthalak", "alt": "zhoda 3/4 zdrojov · ConquestCapped: Rune Band of Wizardry; Method: Rune Band of Wizardry; Timesaver: Rune Band of Wizardry; Rankedboost: —"}, {"k": "g", "id": "pb12", "o": "d", "sp": "Balance", "sl": "Prsteň 2", "n": "Channeler's Ring", "src": "Pix Xizzix, 75 Real", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Channeler's Ring; Method: Channeler's Ring / Eye of Orgrimmar; Timesaver: Don Mauricio's Band of Domination; Rankedboost: Dragonslayer's Signet (od 9. 12.)"}, {"k": "g", "id": "pb13", "o": "d", "sp": "Balance", "sl": "Trinket 1", "n": "Eye of the Beast", "src": "Quest For The Horde! (UBRS)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Eye of the Beast; Method: Eye of the Beast; Timesaver: Heart of the Primeval; Rankedboost: —"}, {"k": "g", "id": "pb14", "o": "d", "sp": "Balance", "sl": "Trinket 2", "n": "Weakness Analyzer", "src": "Pix Xizzix, 125 Real; alt. Jewel of the Guard Captain (Hinterlands)", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Weakness Analyzer; Method: Weakness Analyzer; Timesaver: Jewel of the Guard Captain; Rankedboost: —"}, {"k": "g", "id": "pb15", "o": "d", "sp": "Balance", "sl": "Zbraň", "n": "Witchblade + Obsidian Bauble", "src": "Gandling (Scholo) dáva Witchblade aj Headmaster's Charge; Bauble z DM – Pusillin", "alt": "zdroje sa nezhodujú · ConquestCapped: Witchblade + Obsidian Bauble; Method: Headmaster's Charge; Timesaver: Mastersmith's Hammer + Tome of the Lost; Rankedboost: Persuader"}, {"k": "g", "id": "pb16", "o": "d", "sp": "Balance", "sl": "Idol", "n": "Swarming Idol", "src": "Pix Xizzix, 50 Real", "alt": "zhoda 2/4 zdrojov · ConquestCapped: Swarming Idol; Method: Swarming Idol; Timesaver: —; Rankedboost: —"}]}]}, {"id": "lw", "h": "Leatherworking, Skinning a reputácie", "lead": "Obaja máte LW – môžete si vyrábať navzájom. Patterny, ktoré sa oplatí zháňať, a rep, ktorý ich odomyká.", "notes": [["", "Materiály na epické LW kusy (podľa databáz Forever): Pristine Scorpid Leggings = 20 Rugged Leather, 40 Heavy Scorpid Scale, 12 Enchanted Leather, 4 Cured Rugged Hide, 10 Pristine Scale, 2 Rune Thread, 20 Fel Leather. Timbermaw Tunic = 6 Enchanted Leather, 20 Powerful Mojo, 20 Living Essence, 10 Pristine Scale, 4 Cured Rugged Hide, 10 Rune Thread, 20 Fel Leather. Rugged Leather si skinujte a odkladajte už teraz."]], "groups": [{"h": "Patterny", "rows": [{"k": "q", "id": "lw1", "n": "Pattern: Might of the Timbermaw (265)", "lv": "—", "e": false, "w": "Meilosh, Timbermaw Hold (Felwood) · treba Timbermaw rep", "t": "Enh pás, kým nemáte Girdle of The Five Thunders.", "r": ""}, {"k": "q", "id": "lw2", "n": "Pattern: Timbermaw Brawlers (295) · Dire Warbear Harness/Woolies (290)", "lv": "—", "e": false, "w": "Meilosh (Felwood)", "t": "Brawlers = ruky pre tanka (Rankedboost, Timesaver); Dire Warbear hruď a nohy sú tank alternatívy k Feralheart.", "r": ""}, {"k": "q", "id": "lw3", "n": "Pattern: Timbermaw Tunic (300)", "lv": "—", "e": false, "w": "Blackmaw Druid (trash) v Blackmaw Hold", "t": "Enh hruď (ConquestCapped BiS).", "r": ""}, {"k": "q", "id": "lw4", "n": "Pattern: Dawn Armor (300)", "lv": "—", "e": false, "w": "Gordok Ogre-Mage, Feralas (58.8, 45.2) – elitný vonku pri Dire Maul, ~1,2 %", "t": "Enh hruď (Timesaver BiS).", "r": ""}, {"k": "q", "id": "lw5", "n": "Pattern: Pristine Scorpid Leggings (300)", "lv": "—", "e": false, "w": "Spectral Researcher (trash) v Scholomance, ~4 %", "t": "Enh nohy – zhodujú sa Timesaver aj Method.", "r": ""}, {"k": "q", "id": "lw6", "n": "Patterny Spiritcaller a Grovekeeper (300)", "lv": "—", "e": false, "w": "Aisarra Nightmeadow, Mount Hyjal", "t": "Spiritcaller = shaman mail, Grovekeeper = druid leather. Rankedboost z nich skladá väčšinu crafted prebisu.", "r": ""}, {"k": "q", "id": "lw7", "n": "Pattern: Living Crown (300)", "lv": "—", "e": false, "w": "Warpwood Treant, Dire Maul East (podľa ConquestCapped)", "t": "Resto hlava – zhoda troch zdrojov.", "r": ""}, {"k": "q", "id": "lw8", "n": "Hide of the Wild (300)", "lv": "—", "e": false, "w": "Knot Thimblejack's Cache v DM (ConquestCapped) alebo Gordok Warlock (Timesaver)", "t": "Resto plášť – zhoda všetkých štyroch zdrojov.", "r": ""}, {"k": "q", "id": "lw9", "n": "Golden Mantle of the Dawn (295) · Dawn Treaders (265)", "lv": "—", "e": false, "w": "Argent Dawn quartermaster (Hasana v Tirisfal; Miranda Breechlock v EPL)", "t": "Plecia a topánky pre tanka, kým nie je Feralheart.", "r": ""}, {"k": "q", "id": "lw10", "n": "Ironfeather Leggings (300) · Girdle of Insight (290)", "lv": "—", "e": false, "w": "Ironfeather: Firebrand Invoker (UBRS); Girdle of Insight: Gordok Warlock (DM)", "t": "Balance nohy (zhoda 4 zdrojov) a pás (2 zdroje).", "r": ""}, {"k": "q", "id": "lw11", "n": "Mender's Mail patterny (do 250)", "lv": "—", "e": false, "w": "Pawani, Durotar Supply and Logistics (Barrens 49.6, 29.6) – Honored, 90 Merchant's Favor", "t": "Resto alternatívy (Mender's Mail Belt…).", "r": ""}]}, {"h": "Reputácie a meny", "rows": [{"k": "q", "id": "r1", "n": "Durotar Supply and Logistics", "lv": "—", "e": false, "w": "Barrens západne od Crossroads; Dokimi (50.0, 29.2) berie Waylaid Crates", "t": "Prvý naplnený crate dá Shipping Label = 2 000 rep + 50 Merchant's Favor. Craftsman's Writs dávajú rep.", "r": ""}, {"k": "q", "id": "r2", "n": "Timbermaw Hold", "lv": "—", "e": false, "w": "Felwood / Azshara (Blackmaw Hold questy, Blackmaw Pouches)", "t": "Odomyká Meilosh patterny; Ouroboros Ring potrebuje Neutral.", "r": ""}, {"k": "q", "id": "r3", "n": "Argent Dawn – Honored", "lv": "—", "e": false, "w": "Western/Eastern Plaguelands, Scholo, Strat", "t": "Potrebné na Tier 0.5 (Hallowed Brazier) a Dawn patterny.", "r": ""}, {"k": "q", "id": "r4", "n": "Frostwolf Clan – Exalted (voliteľné)", "lv": "—", "e": false, "w": "Alterac Valley", "t": "Don Julio's Band (Enh, CC aj Method), Lei of the Lifegiver (Resto, Method).", "r": ""}, {"k": "q", "id": "r5", "n": "Guardians of Hyjal", "lv": "—", "e": false, "w": "Mount Hyjal", "t": "Work Well Done dáva +150; vyšší rep odomyká crafted tier recepty.", "r": ""}, {"k": "q", "id": "r6", "n": "Dual spec – máte obaja?", "lv": "40+", "e": false, "w": "class trainer, 50 g", "t": "Prepínanie mimo boja; respec v rámci specu stále stojí zlato.", "r": ""}]}]}];
 const CMP=[{"id": "e", "o": "s", "sp": "Enh", "h": "Shaman – Enhancement", "cols": ["Timesaver", "ConquestCapped", "Method", "Rankedboost"], "rows": [["Hlava", "Mask of the Unforgiven", "Black Dragonscale Helm", "Face of The Five Thunders", "Black Dragonscale Helm", ["Black Dragonscale Helm"], "Black Dragonscale Helm", "Leatherworking (BoE); neskôr Face of The Five Thunders z T0.5"], ["Krk", "Beads of Ogre Might", "Mark of Fordring", "Mark of Fordring", "Chains of the Lich", ["Mark of Fordring"], "Mark of Fordring", "Quest In Dreams (WPL)"], ["Plecia", "Truestrike Shoulders", "Darkspear Epaulets", "Spaulders of The Five Thunders", "Spiritcaller Spaulders", ["Spaulders of The Five Thunders"], "Spaulders of The Five Thunders", "T0.5 (aj v reálnom sete CC); dovtedy Spiritcaller Spaulders (LW)"], ["Plášť", "Cape of the Black Baron", "Howler's Furs", "Arcanoweave Cloak", "Fel Cape", [], "Howler's Furs", "Pix Xizzix, 75 Real – istý zdroj; zdroje sa nezhodujú"], ["Hruď", "Dawn Armor", "Timbermaw Tunic", "Chain of The Five Thunders", "Ogre Forged Hauberk", ["Dawn Armor", "Timbermaw Tunic"], "Dawn Armor alebo Timbermaw Tunic", "Leatherworking – Timesaver aj CC majú oba kusy navrchu"], ["Zápästie", "Slashclaw Bracers", "Tranquil Wristguards", "Bands of The Five Thunders", "Tranquil Wristguards", ["Tranquil Wristguards"], "Tranquil Wristguards", "Leatherworking (BoE)"], ["Ruky", "Skyfury Gauntlets", "Bloodmail Gauntlets", "Fists of The Five Thunders", "Spiritcaller Grips", [], "Skyfury Gauntlets", "Shaman quest Material Assistance (60) – najľahšie dostupné"], ["Pás", "Might of the Timbermaw", "Girdle of The Five Thunders", "Girdle of The Five Thunders", "Heavy Timbermaw Belt", ["Girdle of The Five Thunders"], "Girdle of The Five Thunders", "T0.5, 2. krok (Just Compensation); dovtedy Might of the Timbermaw (LW)"], ["Nohy", "Pristine Scorpid Leggings", "Outrider's Chain Leggings", "Pristine Scorpid Leggings", "Spiritcaller Leggings", ["Pristine Scorpid Leggings"], "Pristine Scorpid Leggings", "Leatherworking (pattern Scholomance)"], ["Topánky", "Windreaver Greaves", "Bloodmail Boots", "Bloodmail Boots", "Spiritcaller Treads", ["Bloodmail Boots"], "Bloodmail Boots", "Scholomance trash"], ["Prsteň 1", "Blackstone Ring", "Don Julio's Band", "Channeler's Ring", "Warden's Signet of Ferocity", ["Don Julio's Band", "Channeler's Ring", "Blackstone Ring"], "Blackstone Ring → Don Julio's Band", "Teraz Maraudon; neskôr Frostwolf Clan Exalted (CC aj Method)"], ["Prsteň 2", "Ring of Demonic Guile", "Channeler's Ring", "Don Julio's Band", "Magni's Will (len Alliance)", ["Channeler's Ring", "Don Julio's Band", "Ring of Demonic Guile"], "Channeler's Ring", "Pix Xizzix, 75 Real (CC aj Method); alt. Ring of Demonic Guile (DM East)"], ["Trinket 1", "Smolderweb's Eye", "Behemoth Bones", "Heart of Wyrmthalak", "Counterattack Lodestone", ["Counterattack Lodestone"], "Counterattack Lodestone", "Dire Maul North – tribute (Mizzle the Crafty)"], ["Trinket 2", "Rune of the Guard Captain", "Counterattack Lodestone", "Hand of Justice", "—", ["Counterattack Lodestone", "Rune of the Guard Captain"], "Rune of the Guard Captain", "Hinterlands quest – máš ho skoro hneď; alt. Hand of Justice (BRD)"], ["Zbraň", "Forest Defender's Axe", "Forest Defender's Axe", "The Unstoppable Force", "Forest Defender's Axe", ["Forest Defender's Axe"], "Forest Defender's Axe", "Blacksmithing (kúpiť / objednať)"], ["Totem", "—", "Totem of Rage", "Totem of Rage", "—", ["Totem of Rage"], "Totem of Rage", "BRD – Magmus"]]}, {"id": "r", "o": "s", "sp": "Resto", "h": "Shaman – Restoration", "cols": ["Timesaver", "ConquestCapped", "Method", "Rankedboost"], "rows": [["Hlava", "Living Crown", "Living Crown", "Living Crown", "Black Dragonscale Helm", ["Living Crown"], "Living Crown", "Leatherworking (pattern Warpwood Treant, DM East)"], ["Krk", "Animated Chain Necklace", "Animated Chain Necklace", "Jeweled Amulet of Cainwyn", "Onyxia Tooth Pendant (od 9. 12.)", ["Animated Chain Necklace"], "Animated Chain Necklace", "Stratholme – Ramstein the Gorger"], ["Plecia", "Eternity Pauldrons", "Mantle of The Five Thunders", "Mantle of The Five Thunders", "Spiritcaller Mantle", ["Mantle of The Five Thunders"], "Mantle of The Five Thunders", "T0.5 Resto verzia"], ["Plášť", "Hide of the Wild", "Hide of the Wild", "Hide of the Wild", "Hide of the Wild", ["Hide of the Wild"], "Hide of the Wild", "Leatherworking (pattern z Dire Maul)"], ["Hruď", "Red Dragonscale Breastplate", "Tunic of The Five Thunders", "Tunic of The Five Thunders", "Red Dragonscale Breastplate", ["Red Dragonscale Breastplate", "Tunic of The Five Thunders"], "Red Dragonscale Breastplate → Tunic of The Five Thunders", "LW (pattern Drakkisath, UBRS), potom T0.5 – remíza 2:2"], ["Zápästie", "Loomguard Armbraces", "Bracers of The Five Thunders", "Bracers of The Five Thunders", "Spitfire Bracers", ["Bracers of The Five Thunders"], "Bracers of The Five Thunders", "T0.5; dovtedy Loomguard Armbraces (Scholo)"], ["Ruky", "Harmonious Gauntlets", "Grasp of The Five Thunders", "Grasp of The Five Thunders", "Green Dragonscale Gauntlets", ["Grasp of The Five Thunders"], "Grasp of The Five Thunders", "T0.5; dovtedy Harmonious Gauntlets (DM – King Gordok)"], ["Pás", "Eyestalk Cord", "Sash of Mercy", "Sash of The Five Thunders", "Mender's Mail Belt", [], "Eyestalk Cord", "DM – Immol'thar; zdroje sa nezhodujú"], ["Nohy", "Legplates of the Chromatic Defier", "Leggings of The Five Thunders", "Legplates of the Chromatic Defier", "Red Dragonscale Leggings", ["Legplates of the Chromatic Defier"], "Legplates of the Chromatic Defier", "Quest, Western Plaguelands"], ["Topánky", "Spiritcaller Greaves", "Greaves of The Five Thunders", "Greaves of The Five Thunders", "Broodwatcher's Treaders", ["Greaves of The Five Thunders"], "Greaves of The Five Thunders", "T0.5; dovtedy Spiritcaller Greaves (LW)"], ["Prsteň 1", "Fordring's Seal", "Fordring's Seal", "Band of Mending", "—", ["Fordring's Seal", "Band of Mending"], "Fordring's Seal", "Quest In Dreams (WPL) – nedá sa spolu s Mark of Fordring"], ["Prsteň 2", "Royal Seal of Alexis (Horde)", "Band of Mending", "Fordring's Seal", "—", ["Fordring's Seal", "Band of Mending"], "Band of Mending", "Stratholme – Grand Crusader Dathrohan"], ["Trinket 1", "Heart of the Primeval", "Serenity Field", "Burst of Knowledge", "—", ["Serenity Field", "Burst of Knowledge"], "Serenity Field", "Pix Xizzix, 125 Real (CC aj Method)"], ["Trinket 2", "Second Wind", "Royal Seal of Eldre'Thalas", "Serenity Field", "—", ["Serenity Field", "Burst of Knowledge"], "Burst of Knowledge", "BRD – Ambassador Flamelash (Method + reálny set CC)"], ["Zbraň", "Hammer of Revitalization", "Hammer of the Grand Crusader (2H)", "Gift of the Elven Magi", "Persuader / Stormcarver", ["Gift of the Elven Magi"], "Gift of the Elven Magi", "Stratholme – Balnazzar / Dathrohan (Method + reálny set CC)"], ["Off-hand", "Evergreen Shield", "—", "Lei of the Lifegiver", "Evergreen Shield", ["Evergreen Shield"], "Evergreen Shield", "Blacksmithing"], ["Totem", "—", "Totem of Sustaining", "Totem of Tides", "—", [], "Totem of Sustaining", "Scholomance; alt. Totem of Tides (DM East – Isalien)"]]}, {"id": "t", "o": "d", "sp": "Tank", "h": "Dreamer – Feral tank", "cols": ["ConquestCapped", "Method", "Rankedboost", "Timesaver*"], "note": "* Timesaver nemá zoznam pre tanka, len pre cat DPS – stĺpec je len orientačný.", "rows": [["Hlava", "Feralheart Faceguard", "Feralheart Faceguard", "Outlaw's Collar", "Mask of the Unforgiven", ["Feralheart Faceguard"], "Feralheart Faceguard", "T0.5 tank verzia; dovtedy Outlaw's Collar (LW)"], ["Krk", "Horn of Ve'han", "Horn of Ve'han", "Onyxia Tooth Pendant (od 9. 12.)", "Beads of Ogre Might", ["Horn of Ve'han"], "Horn of Ve'han", "Quest Work Well Done (Mount Hyjal)"], ["Plecia", "Feralheart Pauldrons", "Feralheart Pauldrons", "Golden Mantle of the Dawn", "Truestrike Shoulders", ["Feralheart Pauldrons"], "Feralheart Pauldrons", "T0.5; dovtedy Golden Mantle of the Dawn (LW)"], ["Plášť", "Stalwart Cloak", "Stalwart Cloak", "Fel Cape", "Cape of the Black Baron", ["Stalwart Cloak"], "Stalwart Cloak", "Pix Xizzix, 75 Real"], ["Hruď", "Feralheart Armor", "Feralheart Armor", "Warbear Harness", "Dawn Armor", ["Feralheart Armor"], "Feralheart Armor", "T0.5; dovtedy Dire Warbear Harness (LW)"], ["Zápästie", "Feralheart Wristguards", "Feralheart Wristguards", "—", "Blackmist Armguards", ["Feralheart Wristguards"], "Feralheart Wristguards", "T0.5, 1. krok"], ["Ruky", "Goo-Covered Demonic Gauntlet", "Slaghide Gauntlets of the Bear", "Timbermaw Brawlers", "Timbermaw Brawlers", ["Timbermaw Brawlers"], "Timbermaw Brawlers", "LW (Meilosh); alt. Slaghide Gauntlets of the Bear (LBRS – Urok Doomhowl)"], ["Pás", "Feralheart Waistguard", "Dinosaur Hide Belt", "Hivethrasher's Girdle", "Might of the Timbermaw", [], "Dinosaur Hide Belt", "Shaper's Terrace trash / AH; zdroje sa nezhodujú (CC má aj ako alt)"], ["Nohy", "Feralheart Legguards", "Feralheart Legguards", "Elderwild Pants", "Plaguehound Leggings", ["Feralheart Legguards"], "Feralheart Legguards", "T0.5; dovtedy Dire Warbear Woolies (LW)"], ["Topánky", "Feralheart Treads", "Feralheart Treads", "Dawn Treaders", "Grovekeeper Sandals", ["Feralheart Treads"], "Feralheart Treads", "T0.5; dovtedy Dawn Treaders (LW)"], ["Prsteň 1", "Ouroboros Ring", "Ouroboros Ring", "—", "Blackstone Ring", ["Ouroboros Ring"], "Ouroboros Ring", "Quest Blackmaw Reclamation"], ["Prsteň 2", "Ring of Protection", "Ring of Protection", "Dragonslayer's Signet (od 9. 12.)", "Venomvessel Ring", ["Ring of Protection"], "Ring of Protection", "Quest Hidden Treasures (EPL)"], ["Trinket 1", "Mark of the Chosen", "Glimmering Mithril Insignia", "—", "Smolderweb's Eye", [], "Mark of the Chosen", "Quest The Pariah's Instructions – máš ho z Maraudonu"], ["Trinket 2", "Adaptive Combat Assistant", "Adaptive Combat Assistant", "—", "Rune of the Guard Captain", ["Adaptive Combat Assistant"], "Adaptive Combat Assistant", "Pix Xizzix, 125 Real"], ["Zbraň", "Unyielding Maul", "Unyielding Maul", "Thorium Greatmace", "Blackfury", ["Unyielding Maul"], "Unyielding Maul", "Dire Maul North – tribute"], ["Idol", "Idol of Brutality", "Idol of Brutality", "—", "—", ["Idol of Brutality"], "Idol of Brutality", "Stratholme – Magistrate Barthilas"]]}, {"id": "b", "o": "d", "sp": "Balance", "h": "Dreamer – Balance", "cols": ["ConquestCapped", "Method", "Timesaver", "Rankedboost"], "rows": [["Hlava", "Feralheart Cowl", "Feralheart Cowl", "Mask of the Unforgiven", "Living Crown", ["Feralheart Cowl"], "Feralheart Cowl", "T0.5 Balance verzia; dovtedy Living Crown (LW)"], ["Krk", "Nacreous Shell Necklace", "Orb of the Darkmoon / Nacreous Shell Necklace", "Orb of the Darkmoon", "—", ["Nacreous Shell Necklace", "Orb of the Darkmoon"], "Nacreous Shell Necklace", "Stratholme – Cannon Master Willey; alt. Orb of the Darkmoon (Darkmoon Faire)"], ["Plecia", "Feralheart Spaulders", "Feralheart Spaulders", "Ironfeather Shoulders", "Stormshroud Shoulders", ["Feralheart Spaulders"], "Feralheart Spaulders", "T0.5 Balance verzia"], ["Plášť", "Arcanoweave Cloak", "Arcanoweave Cloak", "Cloak of Earth and Sky", "Cloak of Earth and Sky", ["Arcanoweave Cloak", "Cloak of Earth and Sky"], "Arcanoweave Cloak", "Pix Xizzix, 75 Real; alt. Cloak of Earth and Sky (Tailoring) – remíza 2:2"], ["Hruď", "Feralheart Vest", "Feralheart Vest", "Chestplate of Tranquility", "Ironfeather Breastplate", ["Feralheart Vest"], "Feralheart Vest", "T0.5 Balance verzia"], ["Zápästie", "Feralheart Wraps", "Mighty Armsplints of Magic", "Skycaller's Leather Bracers", "—", [], "Feralheart Wraps", "T0.5, 1. krok; zdroje sa nezhodujú"], ["Ruky", "Feralheart Hands", "Feralheart Hands", "Grovekeeper Grips", "Skycaller's Leather Gauntlets", ["Feralheart Hands"], "Feralheart Hands", "T0.5; dovtedy Grovekeeper Grips (LW)"], ["Pás", "Belt of the Archmage", "Feralheart Sash", "Girdle of Insight", "Girdle of Insight", ["Girdle of Insight"], "Girdle of Insight", "Leatherworking"], ["Nohy", "Ironfeather Leggings", "Ironfeather Leggings", "Ironfeather Leggings", "Ironfeather Leggings", ["Ironfeather Leggings"], "Ironfeather Leggings", "Leatherworking (pattern UBRS)"], ["Topánky", "Feralheart Galoshes", "Feralheart Galoshes", "Grovekeeper Stompers", "Bileblister Boots", ["Feralheart Galoshes"], "Feralheart Galoshes", "T0.5; dovtedy Grovekeeper Stompers (LW)"], ["Prsteň 1", "Rune Band of Wizardry", "Rune Band of Wizardry", "Rune Band of Wizardry", "—", ["Rune Band of Wizardry"], "Rune Band of Wizardry", "UBRS – Lord Valthalak"], ["Prsteň 2", "Channeler's Ring", "Channeler's Ring / Eye of Orgrimmar", "Don Mauricio's Band of Domination", "Dragonslayer's Signet (od 9. 12.)", ["Channeler's Ring"], "Channeler's Ring", "Pix Xizzix, 75 Real"], ["Trinket 1", "Eye of the Beast", "Eye of the Beast", "Heart of the Primeval", "—", ["Eye of the Beast"], "Eye of the Beast", "Quest For The Horde! (UBRS)"], ["Trinket 2", "Weakness Analyzer", "Weakness Analyzer", "Jewel of the Guard Captain", "—", ["Weakness Analyzer"], "Weakness Analyzer", "Pix Xizzix, 125 Real; alt. Jewel of the Guard Captain (Hinterlands)"], ["Zbraň", "Witchblade + Obsidian Bauble", "Headmaster's Charge", "Mastersmith's Hammer + Tome of the Lost", "Persuader", [], "Witchblade + Obsidian Bauble", "Gandling (Scholo) dáva Witchblade aj Headmaster's Charge; Bauble z DM – Pusillin"], ["Idol", "Swarming Idol", "Swarming Idol", "—", "—", ["Swarming Idol"], "Swarming Idol", "Pix Xizzix, 50 Real"]]}];
-const TABS={teraz:'Maraudon',hinterlands:'Hinterlands',dalej:'50–60',leveling:'Leveling gear',prebis:'Prebis 60',lw:'LW + rep'};
-const PATH=['teraz','hinterlands','dalej']; // poradie questov pre „Na rade“
 
-/* ---------- STATE ---------- */
+/* ---------- ZOZNAMY ---------- */
+const LABEL={'teraz-0':'Maraudon','hinterlands-0':'Hinterlands – pred cestou','hinterlands-1':'Revantusk Village','hinterlands-2':"Jintha'Alor (elity)",'dalej-0':'Alcaz Prison','dalej-1':"Zul'Farrak a Sunken Temple",'dalej-2':'Triedne questy','dalej-3':'Blackmaw Hold + Timbermaw','dalej-4':'Ostatné 52–60','prebis-0':'Prebis – Enhancement','prebis-1':'Prebis – Restoration','prebis-2':'Prebis – Feral tank','prebis-3':'Prebis – Balance','lw-0':'Leatherworking patterny','lw-1':'Reputácie a meny'};
+const NAV=[['Questy 48–60',['teraz','hinterlands','dalej']],['Gear',['leveling','prebis']],['Profesie a reputácie',['lw']]];
+const PATH=['teraz','hinterlands','dalej'];
+const LISTS=[];const LIST_OF={};
+for(const s of S)s.groups.forEach((g,gi)=>{const L={id:`${s.id}-${gi}`,sec:s,g,rows:g.rows,owner:g.rows.every(r=>r.k==='g')?g.rows[0].o:null};LISTS.push(L);for(const r of g.rows)LIST_OF[r.id]=L});
+const ROWS=LISTS.flatMap(L=>L.rows);
+const owners=r=>r.k==='q'?['s','d']:[r.o];
+const PAIRS=[];for(const r of ROWS)for(const p of owners(r))PAIRS.push([r.id,p]);
+
+/* ---------- STAV ---------- */
 const KEY='wowduo-v1';
-let st={checks:{},names:{s:'Deveol',d:'Dreamer'},me:'',lvl:{s:'',d:''},view:'all',hideDone:false,closed:{},asked:false,cmpOpen:false};
-try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st=Object.assign(st,j);if(!st.names||st.names.d==='Druid')st.names={s:(st.names&&st.names.s)||'Deveol',d:'Dreamer'};st.lvl=st.lvl||{s:'',d:''};st.closed=st.closed||{};if(j.me)st.asked=true}}catch(e){}
-let docRef=null,writing=false,pending=false,timer=null;
+let st={checks:{},names:{s:'Deveol',d:'Dreamer'},me:'',lvl:{s:'',d:''},list:'next',asked:false};
+try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st=Object.assign(st,j);st.names=Object.assign({s:'Deveol',d:'Dreamer'},st.names||{});if(st.names.d==='Druid')st.names.d='Dreamer';st.lvl=st.lvl||{s:'',d:''};if(j.me)st.asked=true}}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const isOn=(id,p)=>!!(st.checks[id]&&st.checks[id][p]);
-const owners=r=>r.k==='q'?['s','d']:[r.o];
+const setOn=(id,p,v)=>{st.checks[id]=st.checks[id]||{};st.checks[id][p]=!!v};
 const other=p=>p==='s'?'d':'s';
-const view=()=>st.view||'all';
-const rowDone=r=>owners(r).filter(p=>view()==='all'||p===view()).every(p=>isOn(r.id,p));
-const visible=r=>view()==='all'||owners(r).includes(view());
+const ME=()=>st.me==='s'||st.me==='d'?st.me:null;
+const ini=p=>esc((st.names[p]||'?').slice(0,2));
 const minLv=r=>{const m=/\d+/.exec(r.lv||'');return m?+m[0]:null};
 const lvlOf=p=>{const v=parseInt(st.lvl&&st.lvl[p],10);return v>0?v:null};
-const tooLow=(r,p)=>{const m=minLv(r),l=lvlOf(p);return r.k==='q'&&m&&l&&m>l};
-const ROWS=[],SEC_OF={};for(const s of S)for(const gr of s.groups)for(const r of gr.rows){ROWS.push(r);SEC_OF[r.id]=s.id}
-const PAIRS=[];for(const r of ROWS)for(const p of owners(r))PAIRS.push([r.id,p]);
-const isGearSec=s=>s.groups.every(g=>g.rows.every(r=>r.k==='g'));
-const cntFor=(s,who)=>{let tot=0,dn=0;for(const gr of s.groups)for(const r of gr.rows)for(const p of owners(r)){if(who&&p!==who)continue;tot++;if(isOn(r.id,p))dn++}return [dn,tot]};
-const counterWho=()=>view()!=='all'?view():(st.me==='s'||st.me==='d'?st.me:null);
+const tooLow=(r,p)=>{const m=minLv(r),l=lvlOf(p);return r.k==='q'&&!!m&&!!l&&m>l};
+const prim=r=>r.k==='g'?r.o:ME();               // čie je veľké políčko
+const done=r=>{const p=prim(r);return p?isOn(r.id,p):isOn(r.id,'s')&&isOn(r.id,'d')};
+const later=r=>{if(r.k!=='q'||done(r))return false;const p=prim(r);return p?tooLow(r,p):tooLow(r,'s')&&tooLow(r,'d')};
+const label=L=>L.id.startsWith('leveling')?`Leveling – ${st.names[L.owner]}`:(LABEL[L.id]||L.g.h);
+const openCount=L=>L.rows.filter(r=>!done(r)).length;
+const openRows=new Set(),openFolds=new Set();
 
-function tick(id,p,r){const on=isOn(id,p);const low=r&&tooLow(r,p);
- const cls=`tk ${p}${st.me===p?' mine':''}${low&&!on?' lock':''}`;
- const lab=`${esc(st.names[p])}: ${on?'hotovo':'nehotovo'}${low?` (potrebuje lvl ${minLv(r)})`:''}`;
- return `<button class="${cls}" data-id="${id}" data-p="${p}" aria-pressed="${on}" aria-label="${lab}" title="${lab}">${on?'✓':(p==='s'?'Š':'D')}</button>`}
-function chips(r){
+/* ---------- RIADOK ÚLOHY ---------- */
+const CHECK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function ck(r,p){const on=isOn(r.id,p),low=tooLow(r,p)&&!on;const lab=`${esc(st.names[p])}: ${on?'hotovo':'nehotovo'}${low?` (od lvl ${minLv(r)})`:''}`;
+ const inner=on||ME()||r.k==='g'?CHECK:ini(p);
+ return `<button class="ck ${p}${low?' low':''}" data-id="${r.id}" data-p="${p}" aria-pressed="${on}" aria-label="${lab}" title="${lab}">${inner}</button>`}
+function chips(r,ctx){
  let h='';
- if(r.k!=='q')return h;
- if(r.lv&&r.lv!=='—')h+=`<span class="tg2">lvl ${esc(r.lv)}</span>`;
- if(r.e)h+='<span class="tg2 el">elite</span>';
- if(/nezdieľateľn/i.test(r.w||''))h+='<span class="tg2 ns">nezdieľateľný</span>';
+ if(ctx)h+=`<span class="c lst">${esc(label(LIST_OF[r.id]))}</span>`;
+ if(r.k==='g'){h+=`<span class="c">${esc(r.sl)}</span>`;if(LIST_OF[r.id].sec.id==='leveling')h+=`<span class="c ${r.o}">${esc(r.sp)}</span>`;return h}
+ if(r.lv&&r.lv!=='—')h+=`<span class="c">lvl ${esc(r.lv)}</span>`;
+ if(r.e)h+='<span class="c el">elite</span>';
+ if(/nezdieľateľn/i.test(r.w||''))h+='<span class="c ns">nezdieľateľný</span>';
  const lows=['s','d'].filter(p=>tooLow(r,p)&&!isOn(r.id,p));
- if(lows.length)h+=`<span class="tg2 lowl">${lows.map(p=>esc(st.names[p])).join(' a ')}: od lvl ${minLv(r)}</span>`;
- const ds=isOn(r.id,'s'),dd=isOn(r.id,'d');
- if(ds!==dd)h+=`<span class="tg2 wait">čaká na ${esc(st.names[ds?'d':'s'])}</span>`;
+ if(lows.length)h+=`<span class="c low">${lows.map(p=>esc(st.names[p])).join(' a ')} od lvl ${minLv(r)}</span>`;
  return h}
-function rowHTML(r){
- if(!visible(r))return'';
- const done=rowDone(r);if(st.hideDone&&done)return'';
- const ticks=owners(r).filter(p=>view()==='all'||p===view()).map(p=>tick(r.id,p,r)).join('');
- if(r.k==='q')return `<div class="row${done?' done':''}" id="r-${r.id}"><div class="ticks">${ticks}</div><div><div class="tt">${esc(r.n)}${chips(r)}</div><div class="wh">${esc(r.w)}</div>${r.t?`<div class="tx">${esc(r.t)}</div>`:''}${r.r?`<div class="rew"><b>Odmena:</b> ${esc(r.r)}</div>`:''}</div></div>`;
- return `<div class="row${done?' done':''}" id="r-${r.id}"><div class="ticks">${ticks}</div><div><div class="tt">${view()==='all'?'':`<span class="sp ${r.o}">${esc(r.sp)}</span>`}${esc(r.n)} <span class="slot">· ${esc(r.sl)}</span></div><div class="wh">${esc(r.src)}</div>${r.alt?`<div class="alt">${esc(r.alt)}</div>`:''}</div></div>`;
-}
-function groupsHTML(groups,noHead){return groups.map(gr=>{const body=gr.rows.map(rowHTML).join('');return body?`${noHead?'':`<h3>${esc(gr.h)}</h3>`}<div class="list">${body}</div>`:''}).join('')}
-function cmpHTML(){
- const tabs=CMP.filter(c=>view()==='all'||c.o===view()).map(c=>{
-  const head=`<tr><th>Slot</th>${c.cols.map(x=>`<th>${esc(x)}</th>`).join('')}<th>Odporúčanie</th></tr>`;
-  const body=c.rows.map(r=>{const rec=new Set(r[5]);
-   const cells=r.slice(1,5).map(v=>{const hit=v.split(' / ').some(i=>rec.has(i.trim()));return `<td class="${hit?'hit':''}">${esc(v)}</td>`}).join('');
-   return `<tr><td class="slot">${esc(r[0])}</td>${cells}<td class="rec"><b>${esc(r[6])}</b><span>${esc(r[7])}</span></td></tr>`}).join('');
-  return `<h3>${esc(c.h)}</h3>${c.note?`<p class="legend">${esc(c.note)}</p>`:''}<div class="tw scroll"><table class="cmp">${head}${body}</table></div>`}).join('');
- return `<details class="cmpw" id="porovnanie"${st.cmpOpen?' open':''}><summary>Porovnanie zdrojov – čo radí každý web pre každý slot</summary><p class="lead">Zvýraznené bunky sa zhodujú s odporúčaním. Kde sa zdroje rozchádzajú, vybral som kus, ktorý sa dá reálne získať (quest, Pix Xizzix, vlastný Leatherworking).</p><p class="legend">Timesaver počíta skóre zo stat weights; ConquestCapped overuje kusy proti tooltipom Forever; Method (9. 11.) a Rankedboost (preferuje craftované kusy) sú staršie alebo neúplné.</p>${tabs}</details>`;
-}
-function secBody(s){
- if(isGearSec(s)&&view()==='all'){
-  const col=p=>{const gs=s.groups.filter(gr=>gr.rows[0]&&gr.rows[0].o===p);const g=groupsHTML(gs,gs.length===1);return `<div class="gcol ${p}"><h3 class="who">${esc(st.names[p])}</h3>${g||'<p class="empty">Všetko hotové.</p>'}</div>`};
-  return `<div class="gcols">${col('s')}${col('d')}</div>`}
- return groupsHTML(s.groups)||'<p class="lead">Všetko hotové v tomto filtri.</p>';
-}
-function nextHTML(){
- const me=(st.me==='s'||st.me==='d')?st.me:null;
- const who=me?[me]:['s','d'];
- const items=[],pairsOpen=[];
- for(const sid of PATH){const s=S.find(x=>x.id===sid);for(const gr of s.groups)for(const r of gr.rows){
-  const open=who.filter(p=>!isOn(r.id,p)&&!tooLow(r,p));
-  if(open.length&&items.length<6)items.push([r,s,open]);
-  const ds=isOn(r.id,'s'),dd=isOn(r.id,'d');if(ds!==dd)pairsOpen.push([r,s,ds?'d':'s'])}}
- const ni=([r,s,ps])=>`<div class="ni"><div class="ticks">${ps.map(p=>tick(r.id,p,r)).join('')}</div><div><a href="#r-${r.id}" data-sec="${s.id}">${esc(r.n)}</a>${r.e?'<span class="tg2 el">elite</span>':''}<div class="wh">${esc(TABS[s.id]||s.h)} · ${esc(r.w)}</div></div></div>`;
- const wi=([r,s,p])=>`<div class="ni"><div class="ticks">${tick(r.id,p,r)}</div><div><a href="#r-${r.id}" data-sec="${s.id}">${esc(r.n)}</a><div class="wh">chýba ${esc(st.names[p])} · ${esc(TABS[s.id]||s.h)}</div></div></div>`;
- const title=me?`Na rade pre ${esc(st.names[me])}`:'Na rade';
- const sub=me&&!lvlOf(me)?' <span class="sync">– zadaj hore svoj level a skryjú sa questy, na ktoré ešte nemáš.</span>':'';
- return `<h2>${title}</h2>${sub}<div class="ncols"><div><h3>Ďalšie questy v poradí</h3>${items.map(ni).join('')||'<p class="empty">Questy v pláne sú hotové 🎉 – pokračujte gearom a LW.</p>'}</div><div><h3>Rozbehnuté – má len jeden (${pairsOpen.length})</h3>${pairsOpen.slice(0,6).map(wi).join('')||'<p class="empty">Nič – idete spolu.</p>'}</div></div>`;
-}
-function navHTML(){
- const who=counterWho();
- return S.map(s=>{const [dn,tot]=cntFor(s,who);return `<a href="#${s.id}" data-sec="${s.id}" class="${dn===tot?'full':''}">${esc(TABS[s.id]||s.h)}<b>${dn}/${tot}</b></a>`}).join('');
-}
+function details(r){
+ if(r.k==='q')return `<div class="det">${r.t?`<p>${esc(r.t)}</p>`:''}<p><span class="k">Kde</span>${esc(r.w)}</p>${r.r?`<p><span class="k">Odmena</span>${esc(r.r)}</p>`:''}</div>`;
+ return `<div class="det"><p><span class="k">Zdroj</span>${esc(r.src)}</p>${r.alt?`<p><span class="k">Poznámka</span>${esc(r.alt)}</p>`:''}</div>`}
+function taskHTML(r,ctx){
+ const p=prim(r),exp=openRows.has(r.id);
+ const cks=p?ck(r,p):ck(r,'s')+ck(r,'d');
+ const o=p&&r.k==='q'?other(p):null;
+ const mate=o?`<button class="mate ${o}" data-id="${r.id}" data-p="${o}" aria-pressed="${isOn(r.id,o)}" aria-label="${esc(st.names[o])}: ${isOn(r.id,o)?'hotovo':'ešte nie'}" title="${esc(st.names[o])}: ${isOn(r.id,o)?'hotovo':'ešte nie'} (klik prepne)">${isOn(r.id,o)?'✓ ':''}${ini(o)}</button>`:'';
+ const meta=r.k==='q'?r.w:r.src;
+ return `<li class="task${done(r)?' done':''}${exp?' open':''}" data-row="${r.id}"><div class="cks">${cks}</div><button class="tb" data-exp="${r.id}" aria-expanded="${exp}"><span class="tt">${esc(r.n)}</span><span class="chips">${chips(r,ctx)}</span><span class="meta">${esc(meta)}</span></button><div class="side2">${mate}<span class="exp" aria-hidden="true">▾</span></div>${exp?details(r):''}</li>`}
+const ul=(rows,ctx)=>`<ul class="tasks">${rows.map(r=>taskHTML(r,ctx)).join('')}</ul>`;
+function fold(key,title,rows,ctx){if(!rows.length)return'';return `<details class="fold" data-fold="${key}"${openFolds.has(key)?' open':''}><summary>${title} (${rows.length})</summary>${ul(rows,ctx)}</details>`}
+
+/* ---------- POHĽADY ---------- */
+function progHTML(dn,tot,cls){const pc=tot?Math.round(dn/tot*100):0;return `<div class="lprog"><div class="bar ${cls}"><i style="width:${pc}%"></i></div><span>${dn} / ${tot} hotové</span></div>`}
+function nextQuests(){const out=[];for(const L of LISTS){if(!PATH.includes(L.sec.id))continue;for(const r of L.rows)if(!done(r)&&!later(r))out.push(r)}return out}
+function splitRows(){return ROWS.filter(r=>r.k==='q'&&isOn(r.id,'s')!==isOn(r.id,'d'))}
+function viewNext(){
+ const me=ME(),items=nextQuests(),cur=items[0]?LIST_OF[items[0].id]:null;
+ let h=`<div class="lh"><div class="crumb">Prehľad</div><h1>Na rade${me?` pre ${esc(st.names[me])}`:''}</h1>`;
+ if(me)h+=`<p class="lead">Veľký krúžok = tvoje odškrtnutie. Bublina <b>${ini(other(me))}</b> vpravo = ${esc(st.names[other(me)])} – klikni, ak to má hotové.${lvlOf(me)?'':' Zadaj hore svoj level a úlohy, na ktoré ešte nemáš, sa odložia do „Neskôr“.'}</p>`;
+ h+='</div>';
+ if(!items.length)return h+`<div class="empty"><b>Questy v pláne sú hotové</b>Pokračujte gearom a Leatherworkingom v zoznamoch vľavo.</div>`;
+ const curRows=cur.rows.filter(r=>!done(r)&&!later(r));const dn=cur.rows.filter(done).length;
+ h+=`<div class="cur"><div class="crumb">Aktuálny krok</div><h2>${esc(label(cur))}</h2>${progHTML(dn,cur.rows.length,'q')}</div>`;
+ h+=ul(curRows.slice(0,8));
+ if(curRows.length>8)h+=`<button class="nextl" data-go="${cur.id}"><div><span>Celý krok</span><b>${esc(label(cur))}</b></div><span>ešte ${curRows.length-8} →</span></button>`;
+ const after=items.filter(r=>LIST_OF[r.id]!==cur).slice(0,5);
+ if(after.length)h+=`<div class="sub"><span>Potom</span></div>`+ul(after,true);
+ const split=splitRows();
+ if(split.length)h+=`<div class="sub"><span>Rozbehnuté – má len jeden</span><button class="btn ghost small" data-go="split">Všetky (${split.length})</button></div>`+ul(split.slice(0,3),true);
+ return h}
+function viewSplit(){
+ const rows=splitRows();
+ const h=`<div class="lh"><div class="crumb">Prehľad</div><h1>Rozbehnuté</h1><p class="lead">Questy, ktoré má hotové len jeden z vás – oplatí sa ich dobehnúť spolu.</p></div>`;
+ return h+(rows.length?ul(rows,true):`<div class="tasks"><div class="empty"><b>Idete spolu</b>Nič rozbehnuté.</div></div>`)}
+function viewList(L){
+ const s=L.sec,rows=L.rows;
+ const open=rows.filter(r=>!done(r)&&!later(r)),lat=rows.filter(later),dn=rows.filter(done);
+ const notes=(s.notes||[]);
+ const cmp=s.id==='prebis'?CMP.find(c=>c.h===L.g.h):null;
+ let h=`<div class="lh"><div class="crumb">${esc(s.h)}</div><h1>${esc(label(L))}</h1>${progHTML(dn.length,rows.length,L.owner||'q')}${s.lead?`<p class="lead">${esc(s.lead)}</p>`:''}`;
+ if(notes.length)h+=`<details class="tips"><summary>Tipy k tejto časti (${notes.length})</summary>${notes.map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('')}</details>`;
+ if(cmp)h+=`<div class="hrow"><button class="btn ghost small" data-cmp="${esc(cmp.id)}">Porovnať 4 zdroje pre tento spec</button></div>`;
+ h+='</div>';
+ h+=open.length?ul(open):`<div class="tasks"><div class="empty"><b>Hotovo ✓</b>${lat.length?'Zvyšok čaká na vyšší level.':'Celý zoznam je odškrtnutý.'}</div></div>`;
+ h+=fold(L.id+':later','Neskôr – na vyšší level',lat);
+ h+=fold(L.id+':done','Hotové',dn);
+ const i=LISTS.indexOf(L);const nx=LISTS.slice(i+1).find(x=>openCount(x)>0);
+ if(nx)h+=`<button class="nextl" data-go="${nx.id}"><div><span>Ďalší zoznam</span><b>${esc(label(nx))}</b></div><span>${openCount(nx)} úloh →</span></button>`;
+ return h}
+
+function sideHTML(){
+ const cur=st.list;const nq=nextQuests().length,sp=splitRows().length;
+ const item=(id,ic,name,ct,extra='')=>`<button class="li${extra}" data-go="${id}" aria-current="${cur===id}"><span class="ic">${ic}</span><span class="nm">${esc(name)}</span>${ct}</button>`;
+ let h=item('next','⚑','Na rade',nq?`<span class="ct hot">${nq}</span>`:'<span class="ct ok">✓</span>')+item('split','⇄','Rozbehnuté',sp?`<span class="ct">${sp}</span>`:'');
+ for(const [title,secs] of NAV){h+=`<h3>${title}</h3>`;
+  for(const L of LISTS.filter(x=>secs.includes(x.sec.id))){const n=openCount(L);
+   h+=item(L.id,`<span class="dot ${L.owner||''}"></span>`,label(L),n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>',n?'':' isdone')}}
+ return h}
+function partyHTML(){
+ return ['s','d'].map(p=>{let tot=0,dn=0;for(const [id,pp] of PAIRS)if(pp===p){tot++;if(isOn(id,p))dn++}const pc=tot?Math.round(dn/tot*100):0;
+  return `<div class="pc ${p}${ME()===p?' me':''}"><span class="av">${ini(p)}</span><span class="nm">${esc(st.names[p])}<em>${p==='s'?'shaman':'druid'}</em></span><label class="lv"><span>lvl</span><input type="number" min="1" max="60" inputmode="numeric" data-lvl="${p}" placeholder="?" value="${esc(st.lvl[p]||'')}" aria-label="Level ${esc(st.names[p])}"></label><div class="pb"><div class="bar"><i style="width:${pc}%"></i></div>${dn}/${tot}</div></div>`}).join('')}
+
 function render(){
- const who=counterWho();
- $('app').innerHTML=S.map(s=>{
-  const open=!st.closed[s.id];
-  const [dn,tot]=cntFor(s,who);
-  const notes=(s.notes||[]).map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('');
-  const body=open?`<p class="lead">${esc(s.lead)}</p>${notes}${secBody(s)}${s.id==='prebis'?cmpHTML():''}`:'';
-  return `<section id="${s.id}"><button class="sh" aria-expanded="${open}" data-tog="${s.id}"><h2>${esc(s.h)}</h2><span class="cnt${dn===tot?' full':''}" title="${who?esc(st.names[who]):'obaja spolu'}">${dn}/${tot}</span><span class="chev" aria-hidden="true">▾</span></button>${body}</section>`}).join('');
- $('next').innerHTML=nextHTML();
- const act=document.querySelector('.nav a.on');const actId=act&&act.dataset.sec;
- $('nav').innerHTML=navHTML();
- if(actId){const a=document.querySelector(`.nav a[data-sec="${actId}"]`);if(a)a.classList.add('on')}
- for(const p of ['s','d']){let tot=0,dn=0;for(const [id,pp] of PAIRS)if(pp===p){tot++;if(isOn(id,p))dn++}
-  const pc=tot?Math.round(dn/tot*100):0;$('bar-'+p).style.width=pc+'%';$('pct-'+p).textContent=`${pc} % · ${dn} z ${tot}`;
-  if(document.activeElement!==$('nm-'+p))$('nm-'+p).value=st.names[p];
-  if(document.activeElement!==$('lv-'+p))$('lv-'+p).value=st.lvl[p]||'';
-  $('fr-'+p).classList.toggle('me',st.me===p);
-  $('seg-'+p).textContent=st.names[p];$('who-'+p).textContent=st.names[p];
-  $('me').querySelector(`option[value="${p}"]`).textContent=st.names[p]}
- $('me').value=(st.me==='s'||st.me==='d')?st.me:'';
- $('hideDone').checked=!!st.hideDone;
- document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===view()));
- observe();
-}
-function save(){
- try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}
- if(!docRef)return;clearTimeout(timer);timer=setTimeout(push,700);
-}
-async function push(){
- if(writing){pending=true;return}writing=true;
- try{await docRef.set({checks:st.checks,names:st.names,lvl:st.lvl,at:Date.now()});$('sync').textContent='Uložené aj do zdieľaného zoznamu.'}
- catch(e){$('sync').textContent='Ukladá sa v tomto prehliadači – postup posielaj kódom.'}
- writing=false;if(pending){pending=false;push()}
+ if(st.list!=='next'&&st.list!=='split'&&!LISTS.find(L=>L.id===st.list))st.list='next';
+ const L=LISTS.find(x=>x.id===st.list);
+ $('view').innerHTML=st.list==='next'?viewNext():st.list==='split'?viewSplit():viewList(L);
+ $('side').innerHTML=sideHTML();
+ const fa=document.activeElement;
+ if(!(fa&&fa.dataset&&fa.dataset.lvl))$('party').innerHTML=partyHTML();
+ else{const tmp=document.createElement('div');tmp.innerHTML=partyHTML();$('party').querySelectorAll('.pb').forEach((x,i)=>x.innerHTML=tmp.querySelectorAll('.pb')[i].innerHTML)}
+ document.querySelectorAll('.who-s').forEach(x=>x.textContent=st.names.s);document.querySelectorAll('.who-d').forEach(x=>x.textContent=st.names.d);
+ for(const p of ['s','d']){$('me').querySelector(`option[value="${p}"]`).textContent=st.names[p];if(document.activeElement!==$('nm-'+p))$('nm-'+p).value=st.names[p]}
+ $('me').value=ME()||'';
+ document.title=`${L?label(L):(st.list==='next'?'Na rade':'Rozbehnuté')} · Duo plán`;
 }
 
-/* ---------- výška lepiacej lišty + zvýraznenie aktuálnej sekcie ---------- */
-function stickH(){document.documentElement.style.setProperty('--stick',$('stick').offsetHeight+'px')}
-let io=null;
-function observe(){
- if(!('IntersectionObserver' in window))return;
- if(io)io.disconnect();
- io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){
-  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('on',a.dataset.sec===e.target.id));
-  const a=document.querySelector(`.nav a[data-sec="${e.target.id}"]`);if(a&&a.scrollIntoView&&$('nav').scrollWidth>$('nav').clientWidth)$('nav').scrollLeft=a.offsetLeft-40}},
-  {rootMargin:`-${$('stick').offsetHeight+10}px 0px -65% 0px`});
- document.querySelectorAll('main section').forEach(s=>io.observe(s));
+/* ---------- AKCIE ---------- */
+let undo=null,toastT=null;
+function toast(msg,undoFn){$('toastTxt').textContent=msg;undo=undoFn||null;$('toastUndo').hidden=!undoFn;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),4200)}
+$('toastUndo').addEventListener('click',()=>{if(undo){undo();undo=null}$('toast').classList.remove('on')});
+const reduce=matchMedia('(prefers-reduced-motion:reduce)');
+function refocus(id,p){const b=document.querySelector(`#view [data-id="${id}"][data-p="${p}"]`);if(b)b.focus({preventScroll:true})}
+function toggle(id,p,btn){
+ const r=ROWS.find(x=>x.id===id),was=isOn(id,p);
+ setOn(id,p,!was);save();
+ const li=btn&&btn.closest('.task');
+ const leaving=!was&&btn.classList.contains('ck')&&done(r)&&!reduce.matches&&li&&!li.closest('details.fold');
+ if(leaving){li.classList.add('leaving');setTimeout(()=>{render();refocus(id,p)},230)}else{render();refocus(id,p)}
+ const whose=prim(r)&&p!==prim(r)?` (${st.names[p]})`:'';
+ toast(`${was?'Zrušené':'✓ Hotové'}: ${r.n}${whose}`,()=>{setOn(id,p,was);save();render()});
 }
+function go(id){st.list=id;save();render();closeDrawer();window.scrollTo({top:0});const h=$('view').querySelector('h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+$('view').addEventListener('click',e=>{
+ const t=e.target.closest('.ck,.mate');if(t){toggle(t.dataset.id,t.dataset.p,t);return}
+ const x=e.target.closest('[data-exp]');if(x){const id=x.dataset.exp;openRows.has(id)?openRows.delete(id):openRows.add(id);render();const b=document.querySelector(`#view [data-exp="${id}"]`);if(b)b.focus({preventScroll:true});return}
+ const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
+ const c=e.target.closest('[data-cmp]');if(c)openCmp(c.dataset.cmp);
+});
+$('view').addEventListener('toggle',e=>{const f=e.target.dataset&&e.target.dataset.fold;if(f){e.target.open?openFolds.add(f):openFolds.delete(f)}},true);
+$('side').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
+$('party').addEventListener('change',e=>{const p=e.target.dataset.lvl;if(!p)return;const v=parseInt(e.target.value,10);st.lvl[p]=v>=1&&v<=60?v:'';save();e.target.blur();render()});
+/* mobil: vysúvacie menu */
+function openDrawer(){$('side').classList.add('open');$('scrim').classList.add('on');$('drawerBtn').setAttribute('aria-expanded','true');const a=$('side').querySelector('[aria-current=true]');if(a)a.focus()}
+function closeDrawer(){$('side').classList.remove('open');$('scrim').classList.remove('on');$('drawerBtn').setAttribute('aria-expanded','false')}
+$('drawerBtn').addEventListener('click',openDrawer);$('scrim').addEventListener('click',closeDrawer);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('side').classList.contains('open'))closeDrawer()});
+/* dialógy */
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&d.id!=='whoDlg')d.close()}));
+$('moreBtn').addEventListener('click',()=>$('moreDlg').showModal());
+$('me').addEventListener('change',e=>{st.me=e.target.value;st.asked=true;save();render()});
+for(const p of ['s','d'])$('nm-'+p).addEventListener('change',e=>{st.names[p]=e.target.value.trim().slice(0,24)||(p==='s'?'Deveol':'Dreamer');save();render()});
+document.querySelectorAll('[data-who]').forEach(b=>b.addEventListener('click',()=>{st.me=b.dataset.who;st.asked=true;$('whoDlg').close();save();render();setTimeout(handleIncoming,0)}));
+function openCmp(cid){const c=CMP.find(x=>x.id===cid);if(!c)return;
+ const head=`<tr><th>Slot</th>${c.cols.map(x=>`<th>${esc(x)}</th>`).join('')}<th>Odporúčanie</th></tr>`;
+ const body=c.rows.map(r=>{const rec=new Set(r[5]);const cells=r.slice(1,5).map(v=>{const hit=v.split(' / ').some(i=>rec.has(i.trim()));return `<td class="${hit?'hit':''}">${esc(v)}</td>`}).join('');
+  return `<tr><td class="slot">${esc(r[0])}</td>${cells}<td class="rec"><b>${esc(r[6])}</b><span>${esc(r[7])}</span></td></tr>`}).join('');
+ $('cmpTitle').textContent=c.h;$('cmpBody').innerHTML=`${c.note?`<p class="hint">${esc(c.note)}</p>`:''}<div class="scroll"><table class="cmp">${head}${body}</table></div>`;$('cmpDlg').showModal()}
 
-/* ---------- PROGRESS CODE (rovnaký formát ako addon) ---------- */
+/* ---------- KÓD POSTUPU (rovnaký formát ako addon) ---------- */
 const AL='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
 const VER=(()=>{let h=0;for(const [id,p] of PAIRS){const s=id+p+',';for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%2147483647}return h.toString(36)})();
-function bitsStr(){let out='';for(let i=0;i<PAIRS.length;i+=6){let v=0;for(let j=0;j<6;j++){const pr=PAIRS[i+j];v=v*2+(pr&&isOn(pr[0],pr[1])?1:0)}out+=AL[v]}return out}
-function makeCode(){return `DUO2.${VER}.${bitsStr()}`}
+function makeCode(){let out='';for(let i=0;i<PAIRS.length;i+=6){let v=0;for(let j=0;j<6;j++){const pr=PAIRS[i+j];v=v*2+(pr&&isOn(pr[0],pr[1])?1:0)}out+=AL[v]}return `DUO2.${VER}.${out}`}
 function readCode(c){const m=/^DUO([12])\.([0-9a-z]+)\.([A-Za-z0-9_-]+)$/.exec(c.replace(/\s/g,''));if(!m)return null;
  if((m[1]==='2'&&m[2]!==VER)||(m[1]==='1'&&parseInt(m[2],36)!==PAIRS.length))return 'ver';const bits=[];
  for(const ch of m[3]){const v=AL.indexOf(ch);for(let j=5;j>=0;j--)bits.push((v>>j)&1)}return bits}
 function applyCode(all){const b=readCode($('inCode').value);
  if(!b){$('codeMsg').textContent='Toto nie je platný kód (má začínať DUO2. alebo DUO1.).';return}
  if(b==='ver'){$('codeMsg').textContent='Kód je z inej verzie zoznamu – obaja potrebujete rovnakú verziu stránky aj addonu.';return}
- if(!all&&!(st.me==='s'||st.me==='d')){$('codeMsg').textContent='Najprv vyber hore „Som“, aby som vedel, ktorý stĺpec je kamošov.';return}
- PAIRS.forEach(([id,p],i)=>{if(all||p!==st.me){st.checks[id]=st.checks[id]||{};st.checks[id][p]=!!b[i]}});
- render();save();$('codeMsg').textContent='Načítané.';$('myCode').value=makeCode();
-}
-
-/* ---------- EVENTS ---------- */
-function onTick(e){const b=e.target.closest('.tk');if(!b)return false;const {id,p}=b.dataset;
- st.checks[id]=st.checks[id]||{};st.checks[id][p]=!isOn(id,p);render();save();
- const again=document.querySelector(`#${b.closest('#next')?'next':'app'} .tk[data-id="${id}"][data-p="${p}"]`);if(again)again.focus({preventScroll:true});return true}
-function openSec(id){if(st.closed[id]){delete st.closed[id];save();render()}}
-function jump(e){const a=e.target.closest('a[data-sec]');if(!a)return;e.preventDefault();
- openSec(a.dataset.sec);const t=document.querySelector(a.getAttribute('href'))||$(a.dataset.sec);
- if(t){t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:t.tagName==='SECTION'?'start':'center'});history.replaceState(null,'',a.getAttribute('href'))}}
-$('app').addEventListener('click',e=>{if(onTick(e))return;const t=e.target.closest('[data-tog]');if(t){const id=t.dataset.tog;st.closed[id]=!st.closed[id]||undefined;if(!st.closed[id])delete st.closed[id];render();save();const nb=document.querySelector(`[data-tog="${id}"]`);if(nb)nb.focus({preventScroll:true})}});
-$('app').addEventListener('toggle',e=>{if(e.target.id==='porovnanie'){st.cmpOpen=e.target.open;save()}},true);
-$('next').addEventListener('click',e=>{if(onTick(e))return;jump(e)});
-$('nav').addEventListener('click',jump);
-document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{st.view=b.dataset.v;render();save()}));
-$('hideDone').addEventListener('change',e=>{st.hideDone=e.target.checked;render();save()});
-$('me').addEventListener('change',e=>{st.me=e.target.value;st.asked=true;render();save()});
-for(const p of ['s','d']){
- $('nm-'+p).addEventListener('change',e=>{st.names[p]=e.target.value.trim().slice(0,24)||(p==='s'?'Deveol':'Dreamer');render();save()});
- $('lv-'+p).addEventListener('change',e=>{const v=parseInt(e.target.value,10);st.lvl[p]=v>=1&&v<=60?v:'';render();save()});
-}
-document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
-document.querySelectorAll('[data-who]').forEach(b=>b.addEventListener('click',()=>{st.me=b.dataset.who;st.asked=true;if(st.me)st.view='all';$('whoDlg').close();render();save()}));
+ if(!all&&!ME()){$('codeMsg').textContent='Najprv vyber v menu ⋯ „Som“, aby som vedel, ktorý stĺpec je kamošov.';return}
+ PAIRS.forEach(([id,p],i)=>{if(all||p!==st.me)setOn(id,p,b[i])});
+ save();render();$('codeMsg').textContent='Načítané.';$('myCode').value=makeCode();
+ toast(all?'Postup prepísaný':`Načítaný postup – ${st.names[other(st.me)]}`)}
 async function copy(text,btn,fallbackEl){try{await navigator.clipboard.writeText(text);btn.textContent='Skopírované'}catch(err){fallbackEl.select();btn.textContent='Označené – Ctrl+C'}}
-$('codeBtn').addEventListener('click',()=>{$('myCode').value=makeCode();$('copyCode').textContent='Kopírovať kód';$('codeDlg').showModal()});
+$('codeBtn').addEventListener('click',()=>{$('moreDlg').close();$('myCode').value=makeCode();$('copyCode').textContent='Kopírovať kód';$('codeDlg').showModal()});
 $('copyCode').addEventListener('click',e=>copy($('myCode').value,e.target,$('myCode')));
 $('impOther').addEventListener('click',()=>applyCode(false));
 $('impAll').addEventListener('click',()=>applyCode(true));
 
 function exportText(){
- const out=[];
- for(const s of S){const lines=[];
-  for(const gr of s.groups)for(const r of gr.rows){if(!visible(r))continue;
-   const open=owners(r).filter(p=>(view()==='all'||p===view())&&!isOn(r.id,p));if(!open.length)continue;
-   const who=open.length===2?'':` (${st.names[open[0]]})`;
-   lines.push(r.k==='q'?`⬜ ${r.n}${r.lv&&r.lv!=='—'?' ['+r.lv+']':''}${r.e?' ELITE':''} – ${r.w}${who}`:`⬜ ${r.n} · ${r.sl} – ${r.src} (${st.names[r.o]}, ${r.sp})`)}
-  if(lines.length)out.push(`**${s.h}**\n`+lines.join('\n'))}
+ const me=ME(),out=[];
+ for(const L of LISTS){const lines=[];
+  for(const r of L.rows){const open=owners(r).filter(p=>(!me||r.k==='g'||p===me)&&!isOn(r.id,p));if(!open.length)continue;
+   const who=r.k==='g'?` (${st.names[r.o]}, ${r.sp})`:(open.length===2?'':` (${st.names[open[0]]})`);
+   lines.push(r.k==='q'?`⬜ ${r.n}${r.lv&&r.lv!=='—'?' ['+r.lv+']':''}${r.e?' ELITE':''} – ${r.w}${who}`:`⬜ ${r.n} · ${r.sl} – ${r.src}${who}`)}
+  if(lines.length)out.push(`**${label(L)}**\n`+lines.join('\n'))}
  out.push('Kód postupu: '+makeCode());
  const chunks=[];let cur='';
  for(const block of out){for(const ln of block.split('\n')){if((cur+'\n'+ln).length>1900){chunks.push(cur);cur=ln}else cur=cur?cur+'\n'+ln:ln}cur+='\n'}
  if(cur.trim())chunks.push(cur.trim());
- $('chunks').innerHTML=chunks.map((c,i)=>`<div class="chunk"><div class="h"><span>Správa ${i+1} z ${chunks.length} · ${c.length} znakov</span><button class="btn ghost" data-c="${i}">Kopírovať</button></div><textarea readonly id="ch${i}">${esc(c)}</textarea></div>`).join('');
- $('dlg').showModal();
-}
+ $('chunks').innerHTML=chunks.map((c,i)=>`<div class="chunk"><div class="h"><span>Správa ${i+1} z ${chunks.length} · ${c.length} znakov</span><button class="btn ghost small" data-c="${i}">Kopírovať</button></div><textarea readonly id="ch${i}">${esc(c)}</textarea></div>`).join('');
+ $('moreDlg').close();$('dlg').showModal()}
 $('exportBtn').addEventListener('click',exportText);
 $('chunks').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const ta=$('ch'+b.dataset.c);copy(ta.value,b,ta)});
 
 /* ---------- ODKAZ S POSTUPOM ---------- */
 const ONLINE='https://kostaltomas1-lgtm.github.io/duo-plan/';
 const base=()=>location.protocol.startsWith('http')?location.origin+location.pathname:ONLINE;
-if(!location.protocol.startsWith('http')){$('dlAddon').href=ONLINE+'DuoPlan.zip';$('dlAddon2').href=ONLINE+'DuoPlan.zip'}
-$('shareBtn').addEventListener('click',async e=>{
- const btn=e.currentTarget;const me=(st.me==='s'||st.me==='d')?st.names[st.me]:'';
- const url=base()+'#kod='+makeCode();
+if(!location.protocol.startsWith('http'))$('dlAddon').href=ONLINE+'DuoPlan.zip';
+$('shareBtn').addEventListener('click',async()=>{
+ const me=ME()?st.names[st.me]:'';const url=base()+'#kod='+makeCode();
  if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:'Duo plán 48–60',text:(me?me+' – ':'')+'môj postup v duo pláne (klikni a načítaj si ho):',url});return}catch(err){if(err&&err.name==='AbortError')return}}
- try{await navigator.clipboard.writeText(url);btn.textContent='Odkaz skopírovaný ✓';$('sync').textContent='Pošli ho kamošovi kamkoľvek – po kliknutí sa mu tvoj postup načíta.'}
- catch(err){prompt('Skopíruj odkaz:',url)}
- setTimeout(()=>{btn.textContent='Poslať odkaz s postupom'},2500);
-});
+ try{await navigator.clipboard.writeText(url);toast('Odkaz skopírovaný – pošli ho kamošovi')}catch(err){prompt('Skopíruj odkaz:',url)}});
 let incoming=(/^#kod=(DUO[12]\.[0-9a-z]+\.[A-Za-z0-9_-]+)/.exec(location.hash)||[])[1]||null;
 function handleIncoming(){
  if(!incoming)return;
  $('inCode').value=incoming;$('myCode').value=makeCode();$('copyCode').textContent='Kopírovať kód';
- const known=st.me==='s'||st.me==='d';
- $('codeMsg').textContent=known?`Prišiel ti postup od kamoša. „Načítať jeho postup“ prepíše len stĺpec ${st.names[other(st.me)]}, tvoje odškrtnutia ostanú.`:'Prišiel ti postup od kamoša. Najprv vyber hore „Som“, potom klikni „Načítať jeho postup“.';
+ $('codeMsg').textContent=ME()?`Prišiel ti postup od kamoša. „Načítať jeho postup“ prepíše len stĺpec ${st.names[other(st.me)]}, tvoje odškrtnutia ostanú.`:'Prišiel ti postup od kamoša. Najprv vyber v menu ⋯ „Som“, potom klikni „Načítať jeho postup“.';
  incoming=null;history.replaceState(null,'',location.pathname+location.search);
- $('codeDlg').showModal();
-}
-document.querySelectorAll('[data-who]').forEach(b=>b.addEventListener('click',()=>setTimeout(handleIncoming,0)));
+ $('codeDlg').showModal()}
 window.addEventListener('hashchange',()=>{const m=/^#kod=(DUO[12]\.[0-9a-z]+\.[A-Za-z0-9_-]+)/.exec(location.hash);if(m){incoming=m[1];if($('whoDlg').open)return;if($('codeDlg').open)$('codeDlg').close();handleIncoming()}});
 
-window.addEventListener('resize',()=>{stickH();observe()});
-render();stickH();
+render();
 if(!st.asked&&!st.me)$('whoDlg').showModal();else handleIncoming();
-if(location.hash){const id=location.hash.slice(1);if(st.closed[id])openSec(id)}
-
-/* ---------- SHARED SYNC (len s Claude účtom) ---------- */
-(async()=>{try{
- const c=window.claude;if(!c||!c.use)return;
- const db=await c.use('db');if(!db)return;
- docRef=db.doc('progress/main');
- const t=setTimeout(()=>{$('sync').textContent='Ukladá sa v tomto prehliadači – postup posielaj kódom.'},10000);
- let first=true;
- docRef.onSnapshot(snap=>{clearTimeout(t);
-  const d=snap&&(typeof snap.data==='function'?snap.data():snap);
-  if(d&&d.checks){st.checks=d.checks;if(d.names)st.names=d.names;if(d.lvl)st.lvl=d.lvl;if(st.names.d==='Druid')st.names.d='Dreamer';try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}render();$('sync').textContent='Zdieľaný zoznam – zmeny vidíte obaja.'}
-  else if(first){$('sync').textContent='Zdieľaný zoznam pripravený.';if(Object.keys(st.checks).length)push()}
-  first=false},()=>{clearTimeout(t)});
-}catch(e){}})();
 }
 </script>
 </body>
