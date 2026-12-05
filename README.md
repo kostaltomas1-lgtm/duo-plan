@@ -47,7 +47,8 @@ odmietne a obaja potrebujete novú verziu stránky aj addonu.
 ## Patch novinky (buff / nerf)
 
 Na úvodnej stránke „Na rade“ sa zobrazujú buffy a nerfy pre Druida a Shamana
-z oficiálnych WoW: Forever hotfixov od Blizzardu. Buff = šťastná tvár, nerf = uplakaná.
+z oficiálnych WoW: Forever hotfixov od Blizzardu. Každá novinka má erb povolania
+(shaman blesk, druid pazúry) so zelenou šípkou hore pri buffe a červenou dole pri nerfe.
 Údaje sú v `data/news.json`, stránka ich načíta pri otvorení, rebuild netreba.
 
 Denný check v Claude Code spustí `python3 build/patch_check.py data/news.json`,

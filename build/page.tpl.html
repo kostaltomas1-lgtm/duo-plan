@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#140b09">
 <title>Duo plán 48–60 · WoW Forever</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* Duo plán v2 – to-do aplikácia namiesto dlhej stránky.
    Vľavo zoznamy (ako projekty v to-do appke), vpravo jeden zoznam úloh.
@@ -16,11 +16,11 @@
 :root{color-scheme:dark;
  --bg:light-dark(#f3f1ee,#111214);--side:light-dark(#ebe7e1,#17181b);--card:light-dark(#ffffff,#1d1f23);--card2:light-dark(#f7f5f2,#23262b);
  --ink:light-dark(#1d1b19,#ecebe8);--mute:light-dark(#6b6660,#9d9a94);--line:light-dark(#e2ddd5,#2b2e33);
- --red:#9b1c1c;--red2:light-dark(#9b1c1c,#e0605a);--teal:light-dark(#127272,#4fc6c0);--green:light-dark(#2f6b2f,#7cc47c);
+ --red:#9b1c1c;--red2:light-dark(#9b1c1c,#e0605a);--teal:light-dark(#0b62c4,#4ea2f2);--green:light-dark(#b25200,#ff8f2e);--ok:light-dark(#2f6b2f,#7cc47c);
  --gold:light-dark(#8a5a00,#e3b341);--chip:light-dark(#ece7e0,#272a30);--r:12px}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Alegreya Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 h1,h2{font-family:Cinzel,Georgia,serif;margin:0;line-height:1.1;text-wrap:balance}
@@ -40,7 +40,7 @@ a{color:var(--teal)}
 .party{display:flex;gap:10px;justify-content:center}
 .pc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 10px;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:6px 10px;min-width:220px}
 .pc.me{border-color:color-mix(in srgb,var(--ink) 40%,transparent)}
-.pc .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 12px Inter,sans-serif;color:#fff;grid-row:span 2}
+.pc .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 12px "Alegreya Sans",sans-serif;color:#fff;grid-row:span 2}
 .pc.s .av{background:var(--teal)}.pc.d .av{background:var(--green)}
 .pc .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pc .nm em{font-style:normal;font-weight:500;color:var(--mute);font-size:12px;margin-left:4px}
@@ -58,7 +58,7 @@ a{color:var(--teal)}
 /* ---------- rozloženie ---------- */
 .shell{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:calc(100vh - 61px)}
 .side{background:var(--side);border-right:1px solid var(--line);padding:14px 10px 40px;position:sticky;top:61px;height:calc(100vh - 61px);overflow-y:auto}
-.side h3{font:700 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:18px 10px 6px}
+.side h3{font:700 11px "Alegreya Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:18px 10px 6px}
 .li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;border:0;background:transparent;text-align:left;padding:8px 10px;border-radius:9px;font-size:14px}
 .li:hover{background:color-mix(in srgb,var(--chip) 70%,transparent)}
 .li[aria-current=true]{background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.12);font-weight:600}
@@ -66,7 +66,7 @@ a{color:var(--teal)}
 .li .dot{width:9px;height:9px;border-radius:50%;background:var(--red2)}
 .li .dot.s{background:var(--teal)}.li .dot.d{background:var(--green)}
 .li .ct{font-size:12px;font-weight:600;color:var(--mute);background:var(--chip);border-radius:999px;padding:1px 8px}
-.li .ct.ok{background:transparent;color:var(--green);font-size:14px}
+.li .ct.ok{background:transparent;color:var(--ok);font-size:14px}
 .li .ct.hot{background:color-mix(in srgb,var(--red2) 22%,transparent);color:var(--red2)}
 .li.isdone .nm{color:var(--mute)}
 .main{padding:26px max(20px,4vw) 120px}
@@ -94,7 +94,7 @@ details.tips summary::-webkit-details-marker{display:none}
 .task:first-child{border-top:0}
 .task.leaving{opacity:0;transform:translateX(16px)}
 .cks{display:flex;gap:6px}
-.ck{width:30px;height:30px;margin-top:1px;border-radius:50%;border:2px solid color-mix(in srgb,var(--mute) 70%,transparent);background:transparent;display:grid;place-items:center;padding:0;font:700 10px Inter,sans-serif;color:var(--mute);position:relative}
+.ck{width:30px;height:30px;margin-top:1px;border-radius:50%;border:2px solid color-mix(in srgb,var(--mute) 70%,transparent);background:transparent;display:grid;place-items:center;padding:0;font:700 10px "Alegreya Sans",sans-serif;color:var(--mute);position:relative}
 .ck::after{content:"";position:absolute;inset:-7px}
 .ck svg{width:16px;height:16px;opacity:0}
 .ck.s:hover{border-color:var(--teal)}.ck.d:hover{border-color:var(--green)}
@@ -115,7 +115,7 @@ details.tips summary::-webkit-details-marker{display:none}
 .c.d{color:var(--green);background:color-mix(in srgb,var(--green) 14%,transparent)}
 .c.lst{background:transparent;border:1px solid var(--line)}
 .side2{display:flex;align-items:center;gap:6px;padding-top:4px}
-.mate{min-width:34px;height:24px;border-radius:999px;border:1.5px dashed color-mix(in srgb,var(--mute) 60%,transparent);background:transparent;font:700 11px Inter,sans-serif;color:var(--mute);padding:0 7px}
+.mate{min-width:34px;height:24px;border-radius:999px;border:1.5px dashed color-mix(in srgb,var(--mute) 60%,transparent);background:transparent;font:700 11px "Alegreya Sans",sans-serif;color:var(--mute);padding:0 7px}
 .mate.s[aria-pressed=true]{background:color-mix(in srgb,var(--teal) 20%,transparent);border:1.5px solid var(--teal);color:var(--teal)}
 .mate.d[aria-pressed=true]{background:color-mix(in srgb,var(--green) 20%,transparent);border:1.5px solid var(--green);color:var(--green)}
 .exp{color:var(--mute);font-size:13px;transition:transform .2s;padding:4px}
@@ -123,7 +123,7 @@ details.tips summary::-webkit-details-marker{display:none}
 .det{grid-column:2/4;margin:6px 0 4px;padding:10px 12px;background:var(--card2);border-radius:10px;font-size:14px}
 .det p{margin:0 0 6px}.det p:last-child{margin:0}
 .det .k{color:var(--mute);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;display:block}
-.sub{margin:22px 0 0;font:700 12px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sub{margin:22px 0 0;font:700 12px "Alegreya Sans",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between;align-items:center;gap:8px}
 details.fold{margin-top:14px}
 details.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:8px 4px;font-weight:600;color:var(--mute);font-size:14px}
 details.fold>summary::-webkit-details-marker{display:none}
@@ -164,9 +164,9 @@ details.fold .tasks{margin-top:4px}
 .sl:not(.have):not(.empty) .ico img{filter:grayscale(.65) brightness(.75)}
 .sl.empty .ico{border-color:color-mix(in srgb,var(--mute) 40%,transparent);box-shadow:none}
 .sl.empty .ico img{opacity:.55}
-.chk{position:absolute;right:-7px;bottom:-7px;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font:700 11px/16px Inter,sans-serif;text-align:center;border:2px solid var(--card);display:none}
+.chk{position:absolute;right:-7px;bottom:-7px;width:20px;height:20px;border-radius:50%;background:var(--ok);color:#fff;font:700 11px/16px "Alegreya Sans",sans-serif;text-align:center;border:2px solid var(--card);display:none}
 .have .chk{display:block}
-.more{position:absolute;left:-7px;top:-7px;background:var(--ink);color:var(--bg);font:700 10px/16px Inter,sans-serif;border-radius:8px;padding:0 5px}
+.more{position:absolute;left:-7px;top:-7px;background:var(--ink);color:var(--bg);font:700 10px/16px "Alegreya Sans",sans-serif;border-radius:8px;padding:0 5px}
 .slab{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);font-weight:700}
 .inm{display:block;font-weight:600;font-size:14px;color:var(--qc,var(--ink));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .isrc{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -207,14 +207,7 @@ details.fold .tasks{margin-top:4px}
 .nw.buff{border-color:color-mix(in srgb,#f5c400 55%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,#ffd34d 16%,var(--card)),var(--card) 60%)}
 .nw.nerf{border-color:color-mix(in srgb,#4a90ff 55%,var(--line));background:linear-gradient(135deg,color-mix(in srgb,#6aa8ff 16%,var(--card)),var(--card) 60%)}
 .face{width:64px;height:64px;flex:none;overflow:visible}
-.face.happy{animation:hop 1.6s ease-in-out infinite}
-@keyframes hop{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-6px) rotate(-6deg)}60%{transform:translateY(0) rotate(5deg)}}
-.face .tear{animation:tear 1.4s ease-in infinite;transform-box:fill-box}
-.face .tear.b{animation-delay:.7s}
-@keyframes tear{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(18px);opacity:0}}
-.face.sad{animation:sob 2.2s ease-in-out infinite}
-@keyframes sob{0%,100%{transform:translateY(0)}50%{transform:translateY(2px) scale(.98)}}
-@media (prefers-reduced-motion:reduce){.face,.face .tear{animation:none}}
+.face{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
 .nw .say{font:700 13px Cinzel,serif;letter-spacing:.03em}
 .nw.buff .say{color:light-dark(#9a6b00,#ffd34d)}.nw.nerf .say{color:light-dark(#1f5fbf,#8fbfff)}
 .nw b.t{display:block;font-size:16px;margin:2px 0 4px}
@@ -243,7 +236,7 @@ dialog::backdrop{background:rgba(0,0,0,.55)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .whob{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}
 .whob button{border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:14px;text-align:left;font:600 17px Cinzel,serif}
-.whob button span{display:block;font:400 13px Inter,sans-serif;color:var(--mute);margin-top:2px}
+.whob button span{display:block;font:400 13px "Alegreya Sans",sans-serif;color:var(--mute);margin-top:2px}
 .whob button.s:hover,.whob button.s:focus-visible{border-color:var(--teal)}.whob button.d:hover,.whob button.d:focus-visible{border-color:var(--green)}
 .menu{display:grid;gap:6px;margin-top:14px}
 .menu .btn{justify-content:flex-start}
@@ -569,35 +562,16 @@ function slotDialog(){
   <div class="btns"><button class="btn${hv?'':' ghost'}" data-have="${r.id}" aria-pressed="${hv}">${hv?'✓ Mám':'Označiť: mám'}</button>${it.real&&it.id?`<a class="btn ghost" href="https://www.wowhead.com/classic/item=${it.id}" target="_blank" rel="noopener">Wowhead ↗</a>`:''}</div></div></div>`}).join('');
 }
 /* ---------- PATCH NOVINKY ---------- */
-/* tváre do noviniek: ork shaman (Deveol) a tauren druid (Dreamer), šťastný pri buffe, uplakaný pri nerfe */
+/* erby do noviniek: štít vo farbe povolania (shaman blesk, druid stopy pazúrov) a malá značka buff ▲ / nerf ▼ */
 function face(cls,mood){
- const sad=mood==='nerf',ink=cls==='s'?'#13200b':'#1c0f06';
- const eyes=sad
-  ?`<path d="M19 26l9-3M45 26l-9-3" stroke="${ink}" stroke-width="2.6" stroke-linecap="round"/><path d="M20 31q4 3 8 0M36 31q4 3 8 0" stroke="${ink}" stroke-width="2.8" fill="none" stroke-linecap="round"/>`
-  :`<path d="M20 31q4-5.5 8 0M36 31q4-5.5 8 0" stroke="${ink}" stroke-width="3" fill="none" stroke-linecap="round"/>`;
- const tears=sad?`<path d="M22 33q-2.4 5 0 7q2.4-2 0-7zM42 33q-2.4 5 0 7q2.4-2 0-7z" fill="#5fb0ff"/><path class="tear" d="M22 39q-3 7 0 9q3-2 0-9z" fill="#5fb0ff"/><path class="tear b" d="M42 39q-3 7 0 9q3-2 0-9z" fill="#5fb0ff"/>`:'';
- const blush=sad?'':`<ellipse cx="16" cy="38" rx="4" ry="2.6" fill="#ff6b6b" opacity=".35"/><ellipse cx="48" cy="38" rx="4" ry="2.6" fill="#ff6b6b" opacity=".35"/>`;
- let body;
- if(cls==='s'){ // ork shaman: zelená koža, špicaté uši, tesáky, čierny cop, modré bojové farby, pierko
-  body=`<path d="M14 31L5 24l2.5 11.5zM50 31l9-7-2.5 11.5z" fill="#5d9a38" stroke="#2c4a18" stroke-width="1.5" stroke-linejoin="round"/>
-  <path d="M12 30q0-18 20-18t20 18q0 8-2 14-4 12-18 12t-18-12q-2-6-2-14z" fill="#6aa842" stroke="#2c4a18" stroke-width="2"/>
-  <path d="M14 26q4-14 18-14t18 14q-6-7-18-7t-18 7z" fill="#2a1f18" stroke="#000" stroke-width="1"/><path d="M28 13q4-9 8 0z" fill="#2a1f18" stroke="#000" stroke-width="1"/><circle cx="32" cy="6" r="4" fill="#2a1f18" stroke="#000" stroke-width="1"/><path d="M29 5q2-2 4-1" stroke="#5a4a3c" stroke-width="1" fill="none"/><rect x="28.5" y="8.6" width="7" height="2.6" rx="1" fill="#c8963e"/>
-  <path d="M49 22q5-15 13-17q-1 10-11 18z" fill="#3d93ff" stroke="#163f7a" stroke-width="1.2"/><path d="M50 22L60 7" stroke="#cfe3ff" stroke-width="1"/><path d="M47.5 22.5l4 1.5" stroke="#e2d6b8" stroke-width="3" stroke-linecap="round"/>
-  <path d="M15 36l7 1M15 40l6 0M49 36l-7 1M49 40l-6 0" stroke="#2f7fe0" stroke-width="2.2" stroke-linecap="round"/>
-  ${sad?'':`<path d="M16 28q8-4 13-1M48 28q-8-4-13-1" stroke="#3e6b24" stroke-width="2.4" fill="none" stroke-linecap="round"/>`}
-  ${sad?`<path d="M23 50q9-8 18 0" stroke="#3a1a10" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24.5 49l-.5-6 3.5 4.5zM39.5 49l.5-6-3.5 4.5z" fill="#f3ead2" stroke="#8a7a5a" stroke-width=".8"/>`
-       :`<path d="M21 42q11 12 22 0z" fill="#3a1a10"/><path d="M23.5 42.5l-1-7 4 6.5zM40.5 42.5l1-7-4 6.5z" fill="#f3ead2" stroke="#8a7a5a" stroke-width=".8"/>`}`;
- }else{ // tauren druid: hnedá srsť, rohy, ovisnuté uši, svetlý ňufák s krúžkom, lístok na čele
-  body=`<path d="M17 21Q3 20 4 5q4 10 15 11zM47 21q14-1 13-16-4 10-15 11z" fill="#efe3c2" stroke="#8a7a5a" stroke-width="1.5" stroke-linejoin="round"/>
-  <ellipse cx="11" cy="30" rx="7" ry="3.4" transform="rotate(-18 11 30)" fill="#7a4a2a" stroke="#3a2210" stroke-width="1.5"/><ellipse cx="53" cy="30" rx="7" ry="3.4" transform="rotate(18 53 30)" fill="#7a4a2a" stroke="#3a2210" stroke-width="1.5"/>
-  <path d="M14 30q0-17 18-17t18 17q0 9-4 15-5 9-14 9t-14-9q-4-6-4-15z" fill="#8a5632" stroke="#3a2210" stroke-width="2"/>
-  <path d="M24 16q8-8 16 0q-8 4-16 0z" fill="#4a2c18"/><path d="M32 17q-6-6 0-12q6 6 0 12z" fill="#6cc04a" stroke="#2f6b2f" stroke-width="1"/><path d="M32 16V7" stroke="#2f6b2f" stroke-width=".9"/>
-  <ellipse cx="32" cy="44" rx="13" ry="9" fill="#d2ae84" stroke="#3a2210" stroke-width="1.5"/>
-  <ellipse cx="27" cy="42" rx="2.2" ry="1.6" fill="#3a2210"/><ellipse cx="37" cy="42" rx="2.2" ry="1.6" fill="#3a2210"/>
-  <circle cx="32" cy="46" r="2.8" fill="none" stroke="#e2b55a" stroke-width="1.6"/>
-  ${sad?`<path d="M26 52q6-4.5 12 0" stroke="#3a2210" stroke-width="2.4" fill="none" stroke-linecap="round"/>`:`<path d="M25 49q7 6 14 0" stroke="#3a2210" stroke-width="2.4" fill="none" stroke-linecap="round"/>`}`;
- }
- return `<svg class="face ${sad?'sad':'happy'} ${cls==='s'?'orc':'tauren'}" viewBox="0 0 64 64" aria-hidden="true">${body}${eyes}${blush}${tears}</svg>`}
+ const nerf=mood==='nerf',s=cls==='s';
+ const c=s?'#4ea2f2':'#ff8f2e',g1=s?'#16324f':'#40220a',g2=s?'#081626':'#1c0e03',gid='g'+cls;
+ const glyph=s
+  ?`<path d="M36 14 23 34h8l-4 15 14-21h-8l3-14z" fill="#d6e9ff" stroke="${c}" stroke-width="1" stroke-linejoin="round"/>`
+  :`<g fill="#ffd9b0"><path d="M29 15c1.6 0 2 1 1.6 2.4L24 45c-.5 1.4-2.4 1-2.2-.4L26.6 17c.3-1.3 1.2-2 2.4-2z"/><path d="M37 16c1.6 0 2 1 1.6 2.4L31.4 48c-.5 1.4-2.4 1-2.2-.4L34.6 18c.3-1.3 1.2-2 2.4-2z"/><path d="M45 18c1.6 0 2 1 1.6 2.4L39.6 46c-.5 1.4-2.4 1-2.2-.4L42.6 20c.3-1.3 1.2-2 2.4-2z"/></g>`;
+ const bc=nerf?'#e0413a':'#7fbf3f';
+ const badge=`<circle cx="52" cy="52" r="10" fill="#140c09" stroke="${bc}" stroke-width="2"/><path d="${nerf?'M47 49h10l-5 7z':'M47 55h10l-5-7z'}" fill="${bc}"/>`;
+ return `<svg class="face ${nerf?'nerf':'buff'} ${s?'sham':'druid'}" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g1}"/><stop offset="1" stop-color="${g2}"/></linearGradient></defs><path d="M32 4 54 11v19c0 15-9 25-22 30C19 55 10 45 10 30V11z" fill="url(#${gid})" stroke="${c}" stroke-width="2"/><path d="M32 9 49 14.5V30c0 12-7 20.5-17 24.6C22 50.5 15 42 15 30V14.5z" fill="none" stroke="${c}" stroke-opacity=".3"/>${glyph}${badge}</svg>`}
 const CLSN={s:'Shaman',d:'Druid'};
 function newsHTML(){
  const un=NEWS.filter(n=>!st.seen.includes(n.id)).sort((a,b)=>b.date.localeCompare(a.date));if(!un.length)return'';
