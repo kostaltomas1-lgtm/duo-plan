@@ -1,0 +1,132 @@
+{
+ "about": "Buffy a nerfy pre Druida a Shamana z oficiálnych WoW: Forever hotfixov. Plní build/patch_check.py + denný check.",
+ "checked": "2026-12-05",
+ "items": [
+  {
+   "id": "2026-12-01-s-buff",
+   "date": "2026-12-01",
+   "cls": "s",
+   "mood": "buff",
+   "spec": "",
+   "title": "Windfury Totem konečne funguje naplno",
+   "lines": [
+    "Windfury Totem už správne pridáva bonus k attack power pri útoku – doteraz ho nedával."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
+  },
+  {
+   "id": "2026-11-25-d-buff",
+   "date": "2026-11-25",
+   "cls": "d",
+   "mood": "buff",
+   "spec": "Balance",
+   "title": "Veľký buff pre Balance",
+   "lines": [
+    "Moonkin Form: +10 % Arcane a Nature damage.",
+    "Eclipse: Wrath má stále +7/13/20 % crit.",
+    "Starlight Wrath (predtým Improved Wrath) skracuje aj Starfire o 0,1–0,5 s.",
+    "Moon and Stars (predtým Improved Moonfire): Starfire sa pri zásahu na 50/100 % nespomalí.",
+    "Pozor: Improved Starfire má už len 2 body – kto mal 3 a viac, má reset talentov."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
+  },
+  {
+   "id": "2026-11-13-d-buff",
+   "date": "2026-11-13",
+   "cls": "d",
+   "mood": "buff",
+   "spec": "Restoration",
+   "title": "Wild Growth lieči dvakrát toľko",
+   "lines": [
+    "Wild Growth healing coefficient 3,3 % → 6,6 %.",
+    "Nature's Swiftness robí instant aj Wild Growth (10. 11.)."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
+  },
+  {
+   "id": "2026-11-10-s-nerf",
+   "date": "2026-11-10",
+   "cls": "s",
+   "mood": "nerf",
+   "spec": "Enhancement",
+   "title": "Enhancement dostal po prstoch",
+   "lines": [
+    "Stormstrike: 150 % → 100 % weapon damage, cooldown 6 → 8 s.",
+    "Mental Dexterity: Intellect → AP len 33/66/100 % (bolo 50/100/150 %).",
+    "Maelstrom Weapon sa spúšťa 6–10× za minútu podľa ranku (bolo 20×)."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
+  },
+  {
+   "id": "2026-11-10-s-buff",
+   "date": "2026-11-10",
+   "cls": "s",
+   "mood": "buff",
+   "spec": "Enhancement",
+   "title": "Windfury Weapon + Windfury Totem naraz",
+   "lines": [
+    "Weapon imbues a weapon totems sa dajú používať súčasne – Windfury Weapon aj Totem môžu procnúť oba.",
+    "Maelstrom Weapon dáva 20 % na stack na každom ranku."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
+  }
+ ],
+ "seen": [
+  "0b7250beff25",
+  "0d9bca4879db",
+  "0e24eb9cf6b5",
+  "0eb713ab4faf",
+  "10f07b641223",
+  "112596400dba",
+  "17699d099a06",
+  "2342c5777358",
+  "2551578d1465",
+  "28325a499d8c",
+  "2bf420baf425",
+  "2d0dc58655d3",
+  "2ddcf1928881",
+  "2fb04a3bcf18",
+  "34030d53d2cf",
+  "3bfccb12813e",
+  "3d60f8ea0018",
+  "3dc6e7d504b1",
+  "3e51bb5bbd3e",
+  "4a32b71e7665",
+  "4e04f19074f8",
+  "4ea9389e021b",
+  "52c4e9245cab",
+  "565e07e20b40",
+  "584b7563e9cd",
+  "5c5eb1d1e8a7",
+  "60bd40dbb135",
+  "679689fefb68",
+  "68b24e5bf224",
+  "699ffa9348c5",
+  "6c1b06bb48d5",
+  "6fddb5ad1663",
+  "763953989680",
+  "79513ae99fa1",
+  "7b7eb50c91cc",
+  "83a652948583",
+  "9c8e827ab6d6",
+  "a5551052822f",
+  "ac757c8455db",
+  "ad4bb5db0fef",
+  "ae077b1dcbfa",
+  "b3c693e0aac3",
+  "bd88411625cc",
+  "bf8ceeeaedfc",
+  "ca57205e05eb",
+  "ca7bc75312f3",
+  "d236c90af751",
+  "d7c7d7b38ec2",
+  "d8ef28613eda",
+  "d946dff3edf3",
+  "dd5b156a0bbe",
+  "e36927141c1d",
+  "ec4c4ab19de1",
+  "f5783bf97f3f",
+  "f60c93a4aa12",
+  "f7a90eeb04eb"
+ ]
+}

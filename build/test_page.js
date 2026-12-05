@@ -13,6 +13,13 @@ const ok=(c,m)=>{console.log((c?'ok  ':'FAIL')+' '+m);if(!c)process.exitCode=1};
  await p.click('#whoDlg button[data-who="s"]');
  ok((await p.textContent('#view h1')).includes('Na rade pre Deveol'),'uvod = Na rade pre Deveol');
  ok((await p.textContent('.cur h2'))==='Maraudon','aktualny krok = Maraudon');
+ await p.waitForSelector('#view .nw');ok(await p.$$eval('#view .nw',x=>x.length)===2,'na home su 2 patch novinky');
+ ok(await p.$eval('#view .nw',e=>e.classList.contains('buff')&&!!e.querySelector('svg.face.happy')),'buff = stastna tvar');
+ await p.click('#view [data-newsall]');ok(await p.$$eval('#view .nw.nerf svg.face.sad .tear',x=>x.length)===2,'nerf = uplakana tvar so slzami');
+ await p.screenshot({path:SHOTS+'/v4-news.png'});
+ const nw0=await p.$$eval('#view .nw',x=>x.length);await p.click('#view .nw [data-seen]');
+ ok(await p.$$eval('#view .nw',x=>x.length)===nw0-1,'Precitane skryje novinku');
+ ok(await p.evaluate(()=>JSON.parse(localStorage.getItem('wowduo-v1')).seen.length===1),'precitane sa pamata');
  const n0=await p.$$eval('#view .task',x=>x.length);ok(n0>=8,'na rade je '+n0+' uloh');
  // odskrtnutie + toast + spat
  await p.click('#view .task .ck');await p.waitForTimeout(400);

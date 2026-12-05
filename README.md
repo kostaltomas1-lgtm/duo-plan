@@ -43,3 +43,12 @@ odmietne a obaja potrebujete novú verziu stránky aj addonu.
 | `DuoPlan.zip` | addon na stiahnutie (generovaný) |
 | `addon/DuoPlan/` | zdroják addonu; `Data.lua` je generovaný |
 | `build/` | build skripty a testy |
+
+## Patch novinky (buff / nerf)
+
+Na úvodnej stránke „Na rade“ sa zobrazujú buffy a nerfy pre Druida a Shamana
+z oficiálnych WoW: Forever hotfixov od Blizzardu. Buff = šťastná tvár, nerf = uplakaná.
+Údaje sú v `data/news.json`, stránka ich načíta pri otvorení, rebuild netreba.
+
+Denný check v Claude Code spustí `python3 build/patch_check.py data/news.json`,
+nové zmeny roztriedi na buff/nerf, dopíše ich do `items` a ich kľúče do `seen`, commitne a pushne.
