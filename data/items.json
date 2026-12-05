@@ -1,0 +1,648 @@
+{
+"rows": {
+"ls1": {
+"i": "inv_jewelry_ring_17",
+"q": "Rare",
+"id": 17713,
+"real": true
+},
+"ls2": {
+"i": "inv_bracer_14",
+"q": "Rare",
+"id": 17714,
+"real": true
+},
+"ls3": {
+"i": "inv_gauntlets_28",
+"q": "Rare",
+"id": 17736,
+"real": true
+},
+"ls4": {
+"i": "inv_helmet_17",
+"q": "Rare",
+"id": 17767,
+"real": true
+},
+"ls5": {
+"i": "inv_jewelry_necklace_06",
+"q": "Uncommon",
+"id": 17772,
+"real": true
+},
+"ls6": {
+"i": "inv_jewelry_necklace_07",
+"q": null,
+"real": false
+},
+"ls7": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"ls8": {
+"i": "inv_jewelry_ring_03",
+"q": "Rare",
+"id": 9533,
+"real": true
+},
+"ls9": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"ls10": {
+"i": "inv_helmet_04",
+"q": null,
+"real": false
+},
+"ls11": {
+"i": "inv_misc_rune_07",
+"q": "Uncommon",
+"id": 19120,
+"real": true
+},
+"ls12": {
+"i": "inv_gauntlets_29",
+"q": "Uncommon",
+"id": 15823,
+"real": true
+},
+"ls13": {
+"i": "inv_helmet_04",
+"q": null,
+"real": false
+},
+"ls14": {
+"i": "inv_axe_09",
+"q": null,
+"real": false
+},
+"ls15": {
+"i": "inv_jewelry_ring_04",
+"q": null,
+"real": false
+},
+"ls16": {
+"i": "inv_misc_cape_02",
+"q": null,
+"real": false
+},
+"ls17": {
+"i": "inv_weapon_shortblade_14",
+"q": "Rare",
+"id": 17710,
+"real": true
+},
+"ls18": {
+"i": "inv_bracer_04",
+"q": null,
+"real": false
+},
+"ls19": {
+"i": "inv_chest_chain_06",
+"q": "Rare",
+"id": 9469,
+"real": true
+},
+"ls20": {
+"i": "inv_belt_04",
+"q": null,
+"real": false
+},
+"ls21": {
+"i": "inv_shoulder_02",
+"q": null,
+"real": false
+},
+"ls22": {
+"i": "inv_helmet_25",
+"q": "Rare",
+"id": 10833,
+"real": true
+},
+"ls23": {
+"i": "inv_axe_04",
+"q": null,
+"real": false
+},
+"ld1": {
+"i": "inv_jewelry_ring_17",
+"q": "Rare",
+"id": 17713,
+"real": true
+},
+"ld2": {
+"i": "inv_belt_25",
+"q": "Uncommon",
+"id": 17778,
+"real": true
+},
+"ld3": {
+"i": "inv_jewelry_talisman_08",
+"q": "Uncommon",
+"id": 17774,
+"real": true
+},
+"ld4": {
+"i": "inv_boots_05",
+"q": "Rare",
+"id": 17728,
+"real": true
+},
+"ld5": {
+"i": "inv_jewelry_necklace_06",
+"q": "Uncommon",
+"id": 17772,
+"real": true
+},
+"ld6": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"ld7": {
+"i": "inv_misc_gem_pearl_04",
+"q": null,
+"real": false
+},
+"ld8": {
+"i": "inv_misc_cape_05",
+"q": "Rare",
+"id": 9512,
+"real": true
+},
+"ld9": {
+"i": "inv_shoulder_02",
+"q": null,
+"real": false
+},
+"ld10": {
+"i": "inv_jewelry_ring_03",
+"q": "Rare",
+"id": 9533,
+"real": true
+},
+"ld11": {
+"i": "inv_misc_rune_07",
+"q": "Uncommon",
+"id": 19120,
+"real": true
+},
+"ld12": {
+"i": "inv_pants_04",
+"q": null,
+"real": false
+},
+"ld13": {
+"i": "inv_helmet_04",
+"q": null,
+"real": false
+},
+"ld14": {
+"i": "inv_boots_07",
+"q": "Rare",
+"id": 10801,
+"real": true
+},
+"ld15": {
+"i": "inv_misc_gem_pearl_04",
+"q": null,
+"real": false
+},
+"ld16": {
+"i": "inv_jewelry_ring_04",
+"q": null,
+"real": false
+},
+"ld17": {
+"i": "inv_misc_cape_02",
+"q": null,
+"real": false
+},
+"ld18": {
+"i": "inv_helmet_10",
+"q": "Uncommon",
+"id": 21317,
+"real": true
+},
+"ld19": {
+"i": "inv_axe_09",
+"q": null,
+"real": false
+},
+"ld20": {
+"i": "inv_sword_09",
+"q": "Epic",
+"id": 17780,
+"real": true
+},
+"ld21": {
+"i": "inv_pants_05",
+"q": "Rare",
+"id": 17751,
+"real": true
+},
+"ld22": {
+"i": "inv_helmet_12",
+"q": "Rare",
+"id": 17740,
+"real": true
+},
+"ld23": {
+"i": "inv_belt_30",
+"q": "Rare",
+"id": 6440,
+"real": true
+},
+"ld24": {
+"i": "inv_chest_leather_05",
+"q": "Rare",
+"id": 9473,
+"real": true
+},
+"ld25": {
+"i": "inv_pants_04",
+"q": null,
+"real": false
+},
+"ld26": {
+"i": "inv_misc_gem_pearl_04",
+"q": null,
+"real": false
+},
+"ld27": {
+"i": "inv_gauntlets_04",
+"q": null,
+"real": false
+},
+"ld28": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"pe1": {
+"i": "inv_helmet_04",
+"q": null,
+"real": false
+},
+"pe2": {
+"i": "inv_jewelry_talisman_07",
+"q": "Rare",
+"id": 15411,
+"real": true
+},
+"pe3": {
+"i": "inv_shoulder_02",
+"q": null,
+"real": false
+},
+"pe4": {
+"i": "inv_misc_cape_02",
+"q": null,
+"real": false
+},
+"pe5": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"pe6": {
+"i": "inv_bracer_04",
+"q": null,
+"real": false
+},
+"pe7": {
+"i": "inv_gauntlets_04",
+"q": null,
+"real": false
+},
+"pe8": {
+"i": "inv_belt_04",
+"q": null,
+"real": false
+},
+"pe9": {
+"i": "inv_pants_04",
+"q": null,
+"real": false
+},
+"pe10": {
+"i": "inv_boots_01",
+"q": "Rare",
+"id": 14616,
+"real": true
+},
+"pe11": {
+"i": "inv_jewelry_ring_35",
+"q": "Epic",
+"id": 19325,
+"real": true
+},
+"pe12": {
+"i": "inv_jewelry_ring_04",
+"q": null,
+"real": false
+},
+"pe13": {
+"i": "inv_stone_02",
+"q": "Rare",
+"id": 18537,
+"real": true
+},
+"pe14": {
+"i": "inv_misc_rune_07",
+"q": "Uncommon",
+"id": 19120,
+"real": true
+},
+"pe15": {
+"i": "inv_axe_04",
+"q": null,
+"real": false
+},
+"pe16": {
+"i": "inv_relics_totemofrage",
+"q": "Rare",
+"id": 22395,
+"real": true
+},
+"pr1": {
+"i": "inv_helmet_04",
+"q": null,
+"real": false
+},
+"pr2": {
+"i": "inv_jewelry_necklace_01",
+"q": "Rare",
+"id": 18723,
+"real": true
+},
+"pr3": {
+"i": "inv_shoulder_02",
+"q": null,
+"real": false
+},
+"pr4": {
+"i": "inv_misc_cape_01",
+"q": "Epic",
+"id": 18510,
+"real": true
+},
+"pr5": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"pr6": {
+"i": "inv_bracer_04",
+"q": null,
+"real": false
+},
+"pr7": {
+"i": "inv_gauntlets_04",
+"q": null,
+"real": false
+},
+"pr8": {
+"i": "inv_belt_26",
+"q": "Rare",
+"id": 18391,
+"real": true
+},
+"pr9": {
+"i": "inv_pants_03",
+"q": "Epic",
+"id": 12945,
+"real": true
+},
+"pr10": {
+"i": "inv_boots_05",
+"q": null,
+"real": false
+},
+"pr11": {
+"i": "inv_jewelry_ring_19",
+"q": "Rare",
+"id": 16058,
+"real": true
+},
+"pr12": {
+"i": "inv_jewelry_ring_05",
+"q": "Rare",
+"id": 22334,
+"real": true
+},
+"pr13": {
+"i": "inv_misc_gem_pearl_04",
+"q": null,
+"real": false
+},
+"pr14": {
+"i": "inv_jewelry_amulet_07",
+"q": "Rare",
+"id": 11832,
+"real": true
+},
+"pr15": {
+"i": "inv_weapon_shortblade_15",
+"q": "Rare",
+"id": 13360,
+"real": true
+},
+"pr16": {
+"i": "inv_shield_04",
+"q": null,
+"real": false
+},
+"pr17": {
+"i": "inv_relics_totemoflife",
+"q": "Rare",
+"id": 23200,
+"real": true
+},
+"pt1": {
+"i": "inv_helmet_04",
+"q": null,
+"real": false
+},
+"pt2": {
+"i": "inv_jewelry_necklace_07",
+"q": null,
+"real": false
+},
+"pt3": {
+"i": "inv_shoulder_02",
+"q": null,
+"real": false
+},
+"pt4": {
+"i": "inv_misc_cape_02",
+"q": null,
+"real": false
+},
+"pt5": {
+"i": "inv_chest_chain_05",
+"q": null,
+"real": false
+},
+"pt6": {
+"i": "inv_bracer_04",
+"q": null,
+"real": false
+},
+"pt7": {
+"i": "inv_gauntlets_26",
+"q": "Rare",
+"id": 19049,
+"real": true
+},
+"pt8": {
+"i": "inv_belt_04",
+"q": null,
+"real": false
+},
+"pt9": {
+"i": "inv_pants_04",
+"q": null,
+"real": false
+},
+"pt10": {
+"i": "inv_boots_05",
+"q": null,
+"real": false
+},
+"pt11": {
+"i": "inv_jewelry_ring_04",
+"q": null,
+"real": false
+},
+"pt12": {
+"i": "inv_jewelry_ring_26",
+"q": "Rare",
+"id": 15855,
+"real": true
+},
+"pt13": {
+"i": "inv_jewelry_talisman_08",
+"q": "Uncommon",
+"id": 17774,
+"real": true
+},
+"pt14": {
+"i": "inv_misc_gem_pearl_04",
+"q": null,
+"real": false
+},
+"pt15": {
+"i": "inv_hammer_22",
+"q": "Rare",
+"id": 18531,
+"real": true
+},
+"pt16": {
+"i": "inv_relics_idolofferocity",
+"q": "Rare",
+"id": 23198,
+"real": true
+},
+"pb1": {
+"i": "inv_helmet_27",
+"q": "Epic",
+"id": 22109,
+"real": true
+},
+"pb2": {
+"i": "inv_jewelry_necklace_10",
+"q": "Rare",
+"id": 22403,
+"real": true
+},
+"pb3": {
+"i": "inv_shoulder_01",
+"q": "Rare",
+"id": 22112,
+"real": true
+},
+"pb4": {
+"i": "inv_misc_cape_02",
+"q": null,
+"real": false
+},
+"pb5": {
+"i": "inv_chest_plate06",
+"q": "Epic",
+"id": 22113,
+"real": true
+},
+"pb6": {
+"i": "inv_bracer_04",
+"q": null,
+"real": false
+},
+"pb7": {
+"i": "inv_gauntlets_04",
+"q": null,
+"real": false
+},
+"pb8": {
+"i": "inv_belt_26",
+"q": "Rare",
+"id": 18504,
+"real": true
+},
+"pb9": {
+"i": "inv_pants_04",
+"q": null,
+"real": false
+},
+"pb10": {
+"i": "inv_boots_05",
+"q": null,
+"real": false
+},
+"pb11": {
+"i": "inv_jewelry_ring_35",
+"q": "Rare",
+"id": 22339,
+"real": true
+},
+"pb12": {
+"i": "inv_jewelry_ring_04",
+"q": null,
+"real": false
+},
+"pb13": {
+"i": "inv_jewelry_talisman_08",
+"q": "Rare",
+"id": 13968,
+"real": true
+},
+"pb14": {
+"i": "inv_misc_gem_pearl_04",
+"q": null,
+"real": false
+},
+"pb15": {
+"i": "inv_weapon_shortblade_25",
+"q": "Rare",
+"id": 13964,
+"real": true
+},
+"pb16": {
+"i": "inv_relics_idolofferocity",
+"q": null,
+"real": false
+}
+},
+"extra": {
+"class-s": "classicon_shaman",
+"class-d": "classicon_druid",
+"spec-enh": "spell_nature_lightningshield",
+"spec-resto": "spell_nature_magicimmunity",
+"spec-tank": "ability_racial_bearform",
+"spec-balance": "spell_nature_starfall",
+"spec-lvl": "inv_misc_book_09",
+"unknown": "inv_misc_questionmark"
+}
+}

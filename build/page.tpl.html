@@ -138,6 +138,68 @@ details.fold .tasks{margin-top:4px}
 .cur{margin-top:18px;padding:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--red) 22%,var(--card)),var(--card));border:1px solid var(--line);border-radius:var(--r)}
 .cur h2{font-size:22px;margin:4px 0 10px}
 
+/* ---------- armory (výbava) ---------- */
+.wrapm.wide{max-width:1120px}
+.q-Poor{--qc:#9d9d9d}.q-Common{--qc:light-dark(#555,#f2f2f2)}.q-Uncommon{--qc:light-dark(#1a8a00,#1eff00)}
+.q-Rare{--qc:light-dark(#0062c4,#2f8fff)}.q-Epic{--qc:light-dark(#8a2fd0,#b65cff)}.q-Legendary{--qc:#ff8000}.q-unk{--qc:light-dark(#8a8378,#8f8a82)}
+.ahead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
+.seg{display:inline-flex;background:var(--chip);border-radius:10px;padding:3px;gap:2px}
+.seg button{border:0;background:transparent;border-radius:8px;padding:6px 12px;font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:6px}
+.seg button img{width:20px;height:20px;border-radius:4px}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.seg button .n{color:var(--mute);font-weight:500}
+.arm{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr) 240px minmax(0,1fr);grid-template-areas:"l c r" "b b b";gap:8px 18px;padding:18px;border-radius:16px;border:1px solid var(--line);
+ background:radial-gradient(ellipse 55% 60% at 50% 32%,color-mix(in srgb,var(--pc) 20%,transparent),transparent 70%),linear-gradient(180deg,var(--card),color-mix(in srgb,var(--card) 75%,#000))}
+.arm.s{--pc:var(--teal)}.arm.d{--pc:var(--green)}
+.col{display:grid;gap:7px;align-content:start}
+.col.l{grid-area:l}.col.r{grid-area:r}
+.col.b{grid-area:b;grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px;width:100%;margin:8px auto 0}
+.sl{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px;border:1px solid transparent;background:color-mix(in srgb,#000 16%,transparent);border-radius:10px;padding:5px 10px 5px 5px;text-align:left;width:100%}
+.col.r .sl{grid-template-columns:minmax(0,1fr) auto;text-align:right;padding:5px 5px 5px 10px}
+.col.r .sl .ico{order:2}
+.sl:hover{border-color:color-mix(in srgb,var(--qc,var(--line)) 60%,transparent);background:color-mix(in srgb,var(--qc,#000) 8%,transparent)}
+.ico{position:relative;width:48px;height:48px;border-radius:7px;border:2px solid var(--qc,#444);box-shadow:0 0 10px color-mix(in srgb,var(--qc,#000) 40%,transparent);background:#000;flex:none}
+.ico img{width:100%;height:100%;display:block;border-radius:5px}
+.sl:not(.have):not(.empty) .ico img{filter:grayscale(.65) brightness(.75)}
+.sl.empty .ico{border-color:color-mix(in srgb,var(--mute) 40%,transparent);box-shadow:none}
+.sl.empty .ico img{opacity:.55}
+.chk{position:absolute;right:-7px;bottom:-7px;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font:700 11px/16px Inter,sans-serif;text-align:center;border:2px solid var(--card);display:none}
+.have .chk{display:block}
+.more{position:absolute;left:-7px;top:-7px;background:var(--ink);color:var(--bg);font:700 10px/16px Inter,sans-serif;border-radius:8px;padding:0 5px}
+.slab{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);font-weight:700}
+.inm{display:block;font-weight:600;font-size:14px;color:var(--qc,var(--ink));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.isrc{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sl.empty .inm{color:var(--mute);font-weight:500}
+.center{grid-area:c;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:10px 0}
+.emb{width:120px;height:120px;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,var(--pc),color-mix(in srgb,var(--pc) 25%,#000),var(--pc));box-shadow:0 0 50px color-mix(in srgb,var(--pc) 35%,transparent)}
+.emb img{width:100%;height:100%;border-radius:50%;display:block;border:3px solid #000}
+.cname{font:700 26px Cinzel,serif;margin-top:6px}
+.csub{color:var(--mute);font-size:13px}
+.cspec{display:flex;align-items:center;gap:8px;font-weight:600;margin-top:4px}
+.cspec img{width:26px;height:26px;border-radius:6px;border:1px solid #000}
+.center .lprog{width:100%;max-width:220px;flex-direction:column;gap:4px}
+.extras{width:100%;margin-top:6px;display:grid;gap:6px}
+.extras .sl{background:color-mix(in srgb,#000 22%,transparent)}
+.extras .ico{width:36px;height:36px}
+.ti{width:26px;height:26px;border-radius:5px;border:1.5px solid var(--qc,#444);vertical-align:-8px;margin-right:8px;background:#000}
+.task:not(.done) .ti{filter:grayscale(.4)}
+.itm{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.itm:first-child{border-top:0}
+.itm .ico{width:56px;height:56px}
+.itm .inm{white-space:normal;font-size:17px}
+.itm p{margin:6px 0 0;font-size:14px}
+@media(max-width:760px){
+ .arm{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"c c" "l r" "b b";padding:10px;gap:6px}
+ .col.r .sl{grid-template-columns:auto minmax(0,1fr);text-align:left;padding:5px 8px 5px 5px}
+ .col.r .sl .ico{order:0}
+ .sl{gap:8px;padding:5px 8px 5px 5px}
+ .ico{width:40px;height:40px}
+ .col.b{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .emb{width:84px;height:84px}.cname{font-size:21px}
+ .inm{font-size:13px}.isrc{display:none}
+ .seg button{padding:6px 8px}
+ .ahead .seg:first-child{width:100%}.ahead .seg:first-child button{flex:1;justify-content:center;white-space:nowrap;font-size:12px;padding:6px 4px}.ahead .seg:first-child img{display:none}
+}
 /* ---------- toast + dialógy ---------- */
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,160%);background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 12px 10px 16px;display:flex;gap:14px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:transform .25s;z-index:40;max-width:calc(100vw - 24px)}
 .toast.on{transform:translate(-50%,0)}
@@ -253,6 +315,12 @@ table.cmp{border-collapse:collapse;width:100%;min-width:860px;font-size:13px}
  <div id="chunks"></div>
 </div></dialog>
 
+<dialog id="itemDlg"><div class="dlg">
+ <button class="ib x" data-close aria-label="Zavrieť">✕</button>
+ <span class="slab" id="itemSlot"></span>
+ <div id="itemBody"></div>
+</div></dialog>
+
 <dialog id="cmpDlg" class="wide"><div class="dlg">
  <button class="ib x" data-close aria-label="Zavrieť">✕</button>
  <h2 id="cmpTitle">Porovnanie zdrojov</h2>
@@ -264,6 +332,9 @@ table.cmp{border-collapse:collapse;width:100%;min-width:860px;font-size:13px}
 {
 const S=__S__;
 const CMP=__CMP__;
+const IT=__IT__;
+const ONLINE='https://kostaltomas1-lgtm.github.io/duo-plan/';
+const IMG=(location.protocol.startsWith('http')?'':ONLINE)+'img/';
 
 /* ---------- ZOZNAMY ---------- */
 const LABEL={'teraz-0':'Maraudon','hinterlands-0':'Hinterlands – pred cestou','hinterlands-1':'Revantusk Village','hinterlands-2':"Jintha'Alor (elity)",'dalej-0':'Alcaz Prison','dalej-1':"Zul'Farrak a Sunken Temple",'dalej-2':'Triedne questy','dalej-3':'Blackmaw Hold + Timbermaw','dalej-4':'Ostatné 52–60','prebis-0':'Prebis – Enhancement','prebis-1':'Prebis – Restoration','prebis-2':'Prebis – Feral tank','prebis-3':'Prebis – Balance','lw-0':'Leatherworking patterny','lw-1':'Reputácie a meny'};
@@ -277,8 +348,8 @@ const PAIRS=[];for(const r of ROWS)for(const p of owners(r))PAIRS.push([r.id,p])
 
 /* ---------- STAV ---------- */
 const KEY='wowduo-v1';
-let st={checks:{},names:{s:'Deveol',d:'Dreamer'},me:'',lvl:{s:'',d:''},list:'next',asked:false};
-try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st=Object.assign(st,j);st.names=Object.assign({s:'Deveol',d:'Dreamer'},st.names||{});if(st.names.d==='Druid')st.names.d='Dreamer';st.lvl=st.lvl||{s:'',d:''};if(j.me)st.asked=true}}catch(e){}
+let st={checks:{},names:{s:'Deveol',d:'Dreamer'},me:'',lvl:{s:'',d:''},list:'next',asked:false,armSet:{s:'leveling-0',d:'leveling-1'},armMode:'doll'};
+try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st=Object.assign(st,j);st.armSet=Object.assign({s:'leveling-0',d:'leveling-1'},st.armSet||{});st.names=Object.assign({s:'Deveol',d:'Dreamer'},st.names||{});if(st.names.d==='Druid')st.names.d='Dreamer';st.lvl=st.lvl||{s:'',d:''};if(j.me)st.asked=true}}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
@@ -321,10 +392,65 @@ function taskHTML(r,ctx){
  const o=p&&r.k==='q'?other(p):null;
  const mate=o?`<button class="mate ${o}" data-id="${r.id}" data-p="${o}" aria-pressed="${isOn(r.id,o)}" aria-label="${esc(st.names[o])}: ${isOn(r.id,o)?'hotovo':'ešte nie'}" title="${esc(st.names[o])}: ${isOn(r.id,o)?'hotovo':'ešte nie'} (klik prepne)">${isOn(r.id,o)?'✓ ':''}${ini(o)}</button>`:'';
  const meta=r.k==='q'?r.w:r.src;
- return `<li class="task${done(r)?' done':''}${exp?' open':''}" data-row="${r.id}"><div class="cks">${cks}</div><button class="tb" data-exp="${r.id}" aria-expanded="${exp}"><span class="tt">${esc(r.n)}</span><span class="chips">${chips(r,ctx)}</span><span class="meta">${esc(meta)}</span></button><div class="side2">${mate}<span class="exp" aria-hidden="true">▾</span></div>${exp?details(r):''}</li>`}
+ const icon=r.k==='g'?itemImg(r,'ti'):'';
+ return `<li class="task${done(r)?' done':''}${exp?' open':''}" data-row="${r.id}"><div class="cks">${cks}</div><button class="tb" data-exp="${r.id}" aria-expanded="${exp}"><span class="tt">${icon}${esc(r.n)}</span><span class="chips">${chips(r,ctx)}</span><span class="meta">${esc(meta)}</span></button><div class="side2">${mate}<span class="exp" aria-hidden="true">▾</span></div>${exp?details(r):''}</li>`}
 const ul=(rows,ctx)=>`<ul class="tasks">${rows.map(r=>taskHTML(r,ctx)).join('')}</ul>`;
 function fold(key,title,rows,ctx){if(!rows.length)return'';return `<details class="fold" data-fold="${key}"${openFolds.has(key)?' open':''}><summary>${title} (${rows.length})</summary>${ul(rows,ctx)}</details>`}
 
+/* ---------- VÝBAVA (armory) ---------- */
+const itm=r=>(IT.rows&&IT.rows[r.id])||{i:IT.extra.unknown,q:null,real:false};
+const qcls=r=>'q-'+(itm(r).q||'unk');
+const itemImg=(r,cls)=>`<img class="${cls} ${qcls(r)}" src="${IMG}icons/${itm(r).i}.png" alt="" loading="lazy" width="26" height="26">`;
+const SETS={s:['leveling-0','prebis-0','prebis-1'],d:['leveling-1','prebis-2','prebis-3']};
+const SETINFO={'leveling-0':['Leveling','spec-lvl'],'leveling-1':['Leveling','spec-lvl'],'prebis-0':['Enhancement','spec-enh'],'prebis-1':['Restoration','spec-resto'],'prebis-2':['Feral tank','spec-tank'],'prebis-3':['Balance','spec-balance']};
+const SLOTMAP={'Hlava':'head','Krk':'neck','Plecia':'shoulder','Plášť':'back','Hruď':'chest','Zápästie':'wrist','Ruky':'hands','Pás':'waist','Nohy':'legs','Topánky':'feet','Prsteň':'finger','Trinket':'trinket','Zbraň':'main','2H':'main','Off-hand':'off','Totem':'relic','Idol':'relic','Set':'extra'};
+const SLOTNAME={head:'Hlava',neck:'Krk',shoulder:'Plecia',back:'Plášť',chest:'Hruď',wrist:'Zápästie',hands:'Ruky',waist:'Pás',legs:'Nohy',feet:'Topánky',finger1:'Prsteň',finger2:'Prsteň',trinket1:'Trinket',trinket2:'Trinket',main:'Hlavná ruka',off:'Druhá ruka',relic:'Relikvia'};
+const LEFT=['head','neck','shoulder','back','chest','wrist'],RIGHT=['hands','waist','legs','feet','finger1','finger2','trinket1','trinket2'],BOTTOM=['main','off','relic'];
+const TEX={finger1:'finger',finger2:'finger',trinket1:'trinket',trinket2:'trinket'};
+function buckets(L){
+ const b={extra:[]},cnt={finger:0,trinket:0};
+ for(const r of L.rows){
+  const m=/^(.*?)\s*(?:(\d)|\(.*\))?\s*$/.exec(r.sl);const base=SLOTMAP[m[1].trim()]||'extra';let key=base;
+  if(base==='finger'||base==='trinket')key=base+(m[2]||String(1+(cnt[base]++%2)));
+  (b[key]=b[key]||[]).push(r)}
+ return b}
+function slotHTML(p,key,rows,side){
+ const tex=`${IMG}slots/${TEX[key]||key}.png`;
+ if(!rows||!rows.length)return `<div class="sl empty" title="${SLOTNAME[key]}: nič v pláne"><span class="ico"><img src="${tex}" alt="" width="48" height="48"></span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">—</span></span></div>`;
+ const open=rows.filter(r=>!isOn(r.id,p)),show=open[0]||rows[rows.length-1],have=!open.length;
+ const lab=`${SLOTNAME[key]}: ${show.n}${have?' – mám':''}${rows.length>1?` (+${rows.length-1} ďalšie)`:''}`;
+ return `<button class="sl ${qcls(show)}${have?' have':''}" data-slot="${key}" aria-label="${esc(lab)}" title="${esc(lab)}"><span class="ico"><img src="${IMG}icons/${itm(show).i}.png" alt="" width="48" height="48" loading="lazy"><i class="chk">✓</i>${rows.length>1?`<b class="more">+${rows.length-1}</b>`:''}</span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">${esc(show.n)}</span><span class="isrc">${esc(show.src)}</span></span></button>`}
+function viewArmory(p){
+ const setId=SETS[p].includes(st.armSet[p])?st.armSet[p]:SETS[p][0];const L=LISTS.find(x=>x.id===setId);
+ const b=buckets(L),rows=L.rows,have=rows.filter(r=>isOn(r.id,p)).length;
+ const [sname,sicon]=SETINFO[setId];const lv=lvlOf(p);
+ const tabs=SETS[p].map(id=>{const X=LISTS.find(x=>x.id===id),[n,ic]=SETINFO[id],h=X.rows.filter(r=>isOn(r.id,p)).length;
+  return `<button data-set="${id}" aria-pressed="${id===setId}"><img src="${IMG}icons/${IT.extra[ic]}.png" alt="">${n} <span class="n">${h}/${X.rows.length}</span></button>`}).join('');
+ let h=`<div class="lh"><div class="crumb">Výbava</div><h1>${esc(st.names[p])}</h1><div class="ahead"><div class="seg" role="group" aria-label="Sada">${tabs}</div><div class="seg" role="group" aria-label="Zobrazenie"><button data-armmode="doll" aria-pressed="${st.armMode!=='list'}">Postava</button><button data-armmode="list" aria-pressed="${st.armMode==='list'}">Zoznam</button></div></div>`;
+ const cmp=L.sec.id==='prebis'?CMP.find(c=>c.h===L.g.h):null,notes=L.sec.notes||[];
+ if(notes.length)h+=`<details class="tips"><summary>Tipy k tejto časti (${notes.length})</summary>${notes.map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('')}</details>`;
+ if(cmp)h+=`<div class="hrow"><button class="btn ghost small" data-cmp="${esc(cmp.id)}">Porovnať 4 zdroje pre ${esc(sname)}</button></div>`;
+ h+='</div>';
+ if(st.armMode==='list'){
+  const open=rows.filter(r=>!isOn(r.id,p)),dn=rows.filter(r=>isOn(r.id,p));
+  return h+progHTML(dn.length,rows.length,p)+(open.length?ul(open):`<div class="tasks"><div class="empty"><b>Všetko máš ✓</b></div></div>`)+fold(setId+':done','Mám',dn)}
+ const extras=(b.extra||[]).map(r=>`<button class="sl ${qcls(r)}${isOn(r.id,p)?' have':''}" data-slot="extra" data-row="${r.id}"><span class="ico"><img src="${IMG}icons/${itm(r).i}.png" alt="" width="36" height="36"><i class="chk">✓</i></span><span><span class="slab">${esc(r.sl)}</span><span class="inm">${esc(r.n)}</span></span></button>`).join('');
+ h+=`<div class="arm ${p}"><div class="col l">${LEFT.map(k=>slotHTML(p,k,b[k])).join('')}</div>
+ <div class="center"><div class="emb"><img src="${IMG}icons/${IT.extra['class-'+p]}.png" alt="${p==='s'?'Shaman':'Druid'}"></div><div class="cname">${esc(st.names[p])}</div><div class="csub">${lv?`Level ${lv} · `:''}${p==='s'?'Orc Shaman':'Druid'} · Horde</div>
+ <div class="cspec"><img src="${IMG}icons/${IT.extra[sicon]}.png" alt="">${sname}</div>${progHTML(have,rows.length,p).replace('hotové','mám')}${extras?`<div class="extras">${extras}</div>`:''}</div>
+ <div class="col r">${RIGHT.map(k=>slotHTML(p,k,b[k])).join('')}</div>
+ <div class="col b">${BOTTOM.map(k=>slotHTML(p,k,b[k])).join('')}</div></div>
+ <p class="hint" style="margin-top:10px">Klikni na slot – uvidíš všetky kusy v pláne a odkiaľ sú. Sivá ikona = ešte nemáš, ✓ = máš. Ikony bez kvality (sivý rámik) sú ilustračné: item je nový vo WoW Forever.</p>`;
+ return h}
+let slotOpen=null;
+function slotDialog(){
+ if(!slotOpen)return;const {p,key,rowId}=slotOpen;const L=LISTS.find(x=>x.id===st.armSet[p])||LISTS.find(x=>x.id===SETS[p][0]);
+ const rows=rowId?ROWS.filter(r=>r.id===rowId):(buckets(L)[key]||[]);
+ $('itemSlot').textContent=`${key==='extra'?'Ďalšie':SLOTNAME[key]} · ${SETINFO[L.id][0]} · ${st.names[p]}`;
+ $('itemBody').innerHTML=rows.map(r=>{const it=itm(r),hv=isOn(r.id,p);
+  return `<div class="itm ${qcls(r)}"><span class="ico"><img src="${IMG}icons/${it.i}.png" alt="" width="56" height="56"></span><div><b class="inm">${esc(r.n)}</b><span class="isrc">${esc(r.sl)}${it.q?` · ${it.q}`:''}</span><p>${esc(r.src)}</p>${r.alt?`<p class="hint">${esc(r.alt)}</p>`:''}${it.real?'':'<p class="hint">Ilustračná ikona – item je nový vo WoW Forever a v Classic databáze nie je.</p>'}
+  <div class="btns"><button class="btn${hv?'':' ghost'}" data-have="${r.id}" aria-pressed="${hv}">${hv?'✓ Mám':'Označiť: mám'}</button>${it.real&&it.id?`<a class="btn ghost" href="https://www.wowhead.com/classic/item=${it.id}" target="_blank" rel="noopener">Wowhead ↗</a>`:''}</div></div></div>`}).join('');
+}
 /* ---------- POHĽADY ---------- */
 function progHTML(dn,tot,cls){const pc=tot?Math.round(dn/tot*100):0;return `<div class="lprog"><div class="bar ${cls}"><i style="width:${pc}%"></i></div><span>${dn} / ${tot} hotové</span></div>`}
 function nextQuests(){const out=[];for(const L of LISTS){if(!PATH.includes(L.sec.id))continue;for(const r of L.rows)if(!done(r)&&!later(r))out.push(r)}return out}
@@ -369,6 +495,8 @@ function sideHTML(){
  const item=(id,ic,name,ct,extra='')=>`<button class="li${extra}" data-go="${id}" aria-current="${cur===id}"><span class="ic">${ic}</span><span class="nm">${esc(name)}</span>${ct}</button>`;
  let h=item('next','⚑','Na rade',nq?`<span class="ct hot">${nq}</span>`:'<span class="ct ok">✓</span>')+item('split','⇄','Rozbehnuté',sp?`<span class="ct">${sp}</span>`:'');
  for(const [title,secs] of NAV){h+=`<h3>${title}</h3>`;
+  if(title==='Gear'){for(const p of ['s','d']){const n=ROWS.filter(r=>r.k==='g'&&r.o===p&&!isOn(r.id,p)).length;
+    h+=item('arm-'+p,`<img src="${IMG}icons/${IT.extra['class-'+p]}.png" alt="" style="width:18px;height:18px;border-radius:4px">`,`Výbava – ${st.names[p]}`,n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>')}continue}
   for(const L of LISTS.filter(x=>secs.includes(x.sec.id))){const n=openCount(L);
    h+=item(L.id,`<span class="dot ${L.owner||''}"></span>`,label(L),n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>',n?'':' isdone')}}
  return h}
@@ -377,9 +505,13 @@ function partyHTML(){
   return `<div class="pc ${p}${ME()===p?' me':''}"><span class="av">${ini(p)}</span><span class="nm">${esc(st.names[p])}<em>${p==='s'?'shaman':'druid'}</em></span><label class="lv"><span>lvl</span><input type="number" min="1" max="60" inputmode="numeric" data-lvl="${p}" placeholder="?" value="${esc(st.lvl[p]||'')}" aria-label="Level ${esc(st.names[p])}"></label><div class="pb"><div class="bar"><i style="width:${pc}%"></i></div>${dn}/${tot}</div></div>`}).join('')}
 
 function render(){
- if(st.list!=='next'&&st.list!=='split'&&!LISTS.find(L=>L.id===st.list))st.list='next';
+ const GL=LISTS.find(x=>x.id===st.list);if(GL&&GL.owner){st.armSet[GL.owner]=GL.id;st.list='arm-'+GL.owner}
+ const isArm=st.list==='arm-s'||st.list==='arm-d';
+ if(st.list!=='next'&&st.list!=='split'&&!isArm&&!LISTS.find(L=>L.id===st.list))st.list='next';
  const L=LISTS.find(x=>x.id===st.list);
- $('view').innerHTML=st.list==='next'?viewNext():st.list==='split'?viewSplit():viewList(L);
+ $('view').innerHTML=st.list==='next'?viewNext():st.list==='split'?viewSplit():isArm?viewArmory(st.list.slice(4)):viewList(L);
+ $('view').classList.toggle('wide',isArm);
+ if($('itemDlg').open)slotDialog();
  $('side').innerHTML=sideHTML();
  const fa=document.activeElement;
  if(!(fa&&fa.dataset&&fa.dataset.lvl))$('party').innerHTML=partyHTML();
@@ -387,7 +519,7 @@ function render(){
  document.querySelectorAll('.who-s').forEach(x=>x.textContent=st.names.s);document.querySelectorAll('.who-d').forEach(x=>x.textContent=st.names.d);
  for(const p of ['s','d']){$('me').querySelector(`option[value="${p}"]`).textContent=st.names[p];if(document.activeElement!==$('nm-'+p))$('nm-'+p).value=st.names[p]}
  $('me').value=ME()||'';
- document.title=`${L?label(L):(st.list==='next'?'Na rade':'Rozbehnuté')} · Duo plán`;
+ document.title=`${L?label(L):isArm?'Výbava – '+st.names[st.list.slice(4)]:(st.list==='next'?'Na rade':'Rozbehnuté')} · Duo plán`;
 }
 
 /* ---------- AKCIE ---------- */
@@ -410,8 +542,14 @@ $('view').addEventListener('click',e=>{
  const t=e.target.closest('.ck,.mate');if(t){toggle(t.dataset.id,t.dataset.p,t);return}
  const x=e.target.closest('[data-exp]');if(x){const id=x.dataset.exp;openRows.has(id)?openRows.delete(id):openRows.add(id);render();const b=document.querySelector(`#view [data-exp="${id}"]`);if(b)b.focus({preventScroll:true});return}
  const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
- const c=e.target.closest('[data-cmp]');if(c)openCmp(c.dataset.cmp);
+ const c=e.target.closest('[data-cmp]');if(c){openCmp(c.dataset.cmp);return}
+ const sb=e.target.closest('[data-set]');if(sb){st.armSet[st.list.slice(4)]=sb.dataset.set;save();render();const n=document.querySelector(`#view [data-set="${sb.dataset.set}"]`);if(n)n.focus({preventScroll:true});return}
+ const mb=e.target.closest('[data-armmode]');if(mb){st.armMode=mb.dataset.armmode;save();render();return}
+ const sl=e.target.closest('[data-slot]');if(sl){slotOpen={p:st.list.slice(4),key:sl.dataset.slot,rowId:sl.dataset.row||null};slotDialog();$('itemDlg').showModal()}
 });
+$('itemBody').addEventListener('click',e=>{const b=e.target.closest('[data-have]');if(!b||!slotOpen)return;const id=b.dataset.have,p=slotOpen.p,was=isOn(id,p),r=ROWS.find(x=>x.id===id);
+ setOn(id,p,!was);save();render();const nb=document.querySelector(`#itemBody [data-have="${id}"]`);if(nb)nb.focus();
+ toast(`${was?'Zrušené':'✓ Mám'}: ${r.n}`,()=>{setOn(id,p,was);save();render()})});
 $('view').addEventListener('toggle',e=>{const f=e.target.dataset&&e.target.dataset.fold;if(f){e.target.open?openFolds.add(f):openFolds.delete(f)}},true);
 $('side').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
 $('party').addEventListener('change',e=>{const p=e.target.dataset.lvl;if(!p)return;const v=parseInt(e.target.value,10);st.lvl[p]=v>=1&&v<=60?v:'';save();e.target.blur();render()});
@@ -470,7 +608,6 @@ $('exportBtn').addEventListener('click',exportText);
 $('chunks').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const ta=$('ch'+b.dataset.c);copy(ta.value,b,ta)});
 
 /* ---------- ODKAZ S POSTUPOM ---------- */
-const ONLINE='https://kostaltomas1-lgtm.github.io/duo-plan/';
 const base=()=>location.protocol.startsWith('http')?location.origin+location.pathname:ONLINE;
 if(!location.protocol.startsWith('http'))$('dlAddon').href=ONLINE+'DuoPlan.zip';
 $('shareBtn').addEventListener('click',async()=>{

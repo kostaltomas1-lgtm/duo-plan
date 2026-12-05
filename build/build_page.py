@@ -1,7 +1,9 @@
+# Vlozi data do sablony stranky: build_page.py sablona S.json CMP.json items.json vystup.html
 import json,sys
-tpl,S,C,out=sys.argv[1:5]
+tpl,S,C,IT,out=sys.argv[1:6]
 s=open(tpl).read()
 dump=lambda p: json.dumps(json.load(open(p)),ensure_ascii=False).replace('</','<\\/')
-s=s.replace('__S__',dump(S),1).replace('__CMP__',dump(C),1)
-assert '__S__' not in s and '__CMP__' not in s
+for k,p in (('__S__',S),('__CMP__',C),('__IT__',IT)):
+    assert s.count(k)==1,k
+    s=s.replace(k,dump(p),1)
 open(out,'w').write(s); print('ok',len(s))
