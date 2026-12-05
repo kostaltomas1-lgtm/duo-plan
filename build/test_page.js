@@ -41,7 +41,7 @@ const ok=(c,m)=>{console.log((c?'ok  ':'FAIL')+' '+m);if(!c)process.exitCode=1};
  // gear + porovnanie
  await p.click('#side [data-go="arm-s"]');ok((await p.textContent('#view h1'))==='Deveol','vybava Deveola');
  ok(await p.$$eval('#view .arm .sl',x=>x.length)>=17,'armory ma vsetky sloty');
- ok(await p.$$eval('#view .arm img',x=>x.every(i=>i.complete&&i.naturalWidth>0)),'ikony sa nacitali');
+ ok(await p.waitForFunction(()=>[...document.querySelectorAll('#view .arm img')].every(i=>i.complete&&i.naturalWidth>0),null,{timeout:8000}).then(()=>true,()=>false),'ikony sa nacitali');
  await p.screenshot({path:SHOTS+'/v3-armory-desk.png',fullPage:true});
  await p.click('#view [data-slot="head"]');ok(await p.isVisible('#itemDlg'),'klik na slot otvori item');
  const hid=await p.getAttribute('#itemBody [data-have]','data-have');await p.click('#itemBody [data-have]');
