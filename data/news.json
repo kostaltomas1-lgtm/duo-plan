@@ -1,7 +1,47 @@
 {
- "about": "Buffy a nerfy pre Druida a Shamana z oficiálnych WoW: Forever hotfixov. Plní build/patch_check.py + denný check.",
- "checked": "2026-12-05",
+ "about": "Buffy a nerfy pre shamana z oficiálnych WoW: Forever hotfixov.",
+ "checked": "2026-12-22",
  "items": [
+  {
+   "id": "2026-12-15-s-buff",
+   "date": "2026-12-15",
+   "cls": "s",
+   "mood": "buff",
+   "spec": "Restoration",
+   "title": "Restoration dostal poriadny buff",
+   "lines": [
+    "Riptide má cooldown 8 s (predtým 12) a lieči hneď pri zoslaní.",
+    "Bonus Riptide pre Chain Heal je 50 % (predtým 25 %).",
+    "Mana Tide Totem dáva o 25 % viac many.",
+    "Tidal Focus zlacňuje liečenie až o 10 %."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+  },
+  {
+   "id": "2026-12-07-s-buff-ele",
+   "date": "2026-12-07",
+   "cls": "s",
+   "mood": "buff",
+   "spec": "Elemental",
+   "title": "Lightning Bolt a Chain Lightning za polovicu many",
+   "lines": [
+    "Call of Thunder zlacňuje obe kúzla o 50 %.",
+    "Lightning Mastery má cooldown 2 minúty (predtým 3)."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+  },
+  {
+   "id": "2026-12-07-s-buff-enh",
+   "date": "2026-12-07",
+   "cls": "s",
+   "mood": "buff",
+   "spec": "Enhancement",
+   "title": "Maelstrom Weapon pridáva spell hit",
+   "lines": [
+    "Až +9 % spell hit a +3 až 15 % damage pre Lightning Bolt za každý stack."
+   ],
+   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+  },
   {
    "id": "2026-12-01-s-buff",
    "date": "2026-12-01",
@@ -11,35 +51,6 @@
    "title": "Windfury Totem konečne funguje naplno",
    "lines": [
     "Windfury Totem už správne pridáva bonus k attack power pri útoku – doteraz ho nedával."
-   ],
-   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
-  },
-  {
-   "id": "2026-11-25-d-buff",
-   "date": "2026-11-25",
-   "cls": "d",
-   "mood": "buff",
-   "spec": "Balance",
-   "title": "Veľký buff pre Balance",
-   "lines": [
-    "Moonkin Form: +10 % Arcane a Nature damage.",
-    "Eclipse: Wrath má stále +7/13/20 % crit.",
-    "Starlight Wrath (predtým Improved Wrath) skracuje aj Starfire o 0,1–0,5 s.",
-    "Moon and Stars (predtým Improved Moonfire): Starfire sa pri zásahu na 50/100 % nespomalí.",
-    "Pozor: Improved Starfire má už len 2 body – kto mal 3 a viac, má reset talentov."
-   ],
-   "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
-  },
-  {
-   "id": "2026-11-13-d-buff",
-   "date": "2026-11-13",
-   "cls": "d",
-   "mood": "buff",
-   "spec": "Restoration",
-   "title": "Wild Growth lieči dvakrát toľko",
-   "lines": [
-    "Wild Growth healing coefficient 3,3 % → 6,6 %.",
-    "Nature's Swiftness robí instant aj Wild Growth (10. 11.)."
    ],
    "src": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-4-2026"
   },

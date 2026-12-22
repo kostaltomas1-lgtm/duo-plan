@@ -1,0 +1,3557 @@
+{
+ "druid/balance": {
+  "b": [
+   [
+    "Raid",
+    "35/0/16",
+    [
+     "Balance 35: Starlight Wrath 5, Genesis 5, Moonglow 3, Moon and Stars 2, Nature's Majesty 2, Nature's Reach 2, Nature's Splendor 1, Insect Swarm 1, Vengeance 5, Nature's Grace 1, Eclipse 3, Dreamstate 4, Moonkin Form 1",
+     "Restoration 16: Nature's Focus 5, Naturalist 5, Reflection 3, Subtlety 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Alternatíva",
+    "38/0/13",
+    [
+     "Balance 38: Starlight Wrath 5, Genesis 5, Moonglow 3, Moon and Stars 2, Nature's Majesty 2, Nature's Reach 2, Improved Entangling Roots 3, Nature's Splendor 1, Insect Swarm 1, Vengeance 5, Improved Starfire 2, Overgrowth 2, Nature's Grace 1, Eclipse 3, Moonkin Form 1",
+     "Restoration 13: Nature's Focus 5, Naturalist 5, Reflection 3"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Damage > Spell Penetration > Crit > Haste > Intellect > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Helm of the New Moon (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Ironfeather Shoulders",
+    "Leatherworking",
+    "Cyclone Spaulders (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Plášť",
+    "Cloak of Earth and Sky",
+    "Tailoring",
+    "Shroud of the Exile (Quest: In Dreams (Western Plaguelands))"
+   ],
+   [
+    "Hruď",
+    "Chestplate of Tranquility",
+    "Dire Maul: Prince Tortheldrin",
+    "Tunic of the Crescent Moon (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Zápästie",
+    "Skycaller's Leather Bracers",
+    "Leatherworking",
+    "Blackmist Armguards (Blackrock Spire: The Beast)"
+   ],
+   [
+    "Ruky",
+    "Grovekeeper Grips",
+    "Leatherworking",
+    "Gloves of the Greatfather (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Girdle of Insight",
+    "Leatherworking",
+    "Crystallized Girdle (Blackrock Spire: Solakar Flamewreath)"
+   ],
+   [
+    "Nohy",
+    "Ironfeather Leggings",
+    "Leatherworking",
+    "Leggings of Arcana (Quest: Leggings of Arcana (Winterspring))"
+   ],
+   [
+    "Topánky",
+    "Grovekeeper Stompers",
+    "Leatherworking",
+    "Waterspout Boots (Dire Maul: Hydrospawn)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Prsteň",
+    "Don Mauricio's Band of Domination",
+    "Scholomance: Darkmaster Gandling",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Zarla's Snack Pouch (Alcaz Prison: Blazeroar)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Infernal Lasso (Quest: Brought to Heel (Blasted Lands))"
+   ],
+   [
+    "Zbraň",
+    "Mastersmith's Hammer",
+    "Blackrock Spire: Goraluk Anvilcrack",
+    "Witchblade (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Druhá ruka",
+    "Tome of the Lost",
+    "Blackrock Spire: General Drakkisath",
+    "Obsidian Bauble (Dire Maul: Pusillin)"
+   ]
+  ]
+ },
+ "druid/feral": {
+  "b": [
+   [
+    "Raid",
+    "9/32/10",
+    [
+     "Balance 9: Genesis 5, Nature's Majesty 2, Nature's Reach 2",
+     "Feral Combat 32: Ferocity 5, Furor 3, Feral Swiftness 2, Shredding Attacks 3, Savage Fury 2, Feral Charge 1, Sharpened Claws 2, Predatory Strikes 3, Predatory Discipline 1, Blood Frenzy 2, Leader of the Pack 1, Natural Instinct 2, Rend and Tear 4, Shifting Power 1",
+     "Restoration 10: Heart of the Wild 5, Naturalist 5"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "7/34/10",
+    [
+     "Balance 7: Genesis 5, Nature's Majesty 2",
+     "Feral Combat 34: Ferocity 1, Furor 5, Feral Swiftness 2, Feral Instinct 3, Shredding Attacks 3, Savage Fury 2, Feral Charge 1, Sharpened Claws 2, Predatory Strikes 3, Predatory Discipline 1, Blood Frenzy 2, Leader of the Pack 1, Natural Instinct 2, Rend and Tear 5, Shifting Power 1",
+     "Restoration 10: Heart of the Wild 5, Naturalist 5"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Crit > Hit (8%) > Expertise > Haste > Weapon DPS > Agility = Strength > AP > Intellect > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Outlaw's Collar",
+    "Leatherworking",
+    "Eye of Rend (Blackrock Spire: Warchief Rend Blackhand)"
+   ],
+   [
+    "Krk",
+    "Amulet of the Darkmoon",
+    "Quest: 1200 Tickets - Amulet of the Darkmoon",
+    "Mark of Fordring (Quest: In Dreams (Western Plaguelands))"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Death's Clutch (Scholomance: Ras Frostwhisper)"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Blackveil Cape (Blackrock Depths: High Interrogator Gerstahn)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Timbermaw Tunic (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Bracers of the Eclipse",
+    "Dire Maul: Prince Tortheldrin",
+    "Wristguards of Renown (Blackrock Depths: Emperor Dagran Thaurissan)"
+   ],
+   [
+    "Ruky",
+    "Timbermaw Brawlers",
+    "Leatherworking",
+    "Devilsaur Gauntlets (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Might of the Timbermaw",
+    "Leatherworking",
+    "Cloudrunner Girdle (Blackrock Spire: Quartermaster Zigris)"
+   ],
+   [
+    "Nohy",
+    "Warbear Woolies",
+    "Leatherworking",
+    "Blademaster Leggings (Blackrock Spire: The Beast)"
+   ],
+   [
+    "Topánky",
+    "Grovekeeper Sandals",
+    "Leatherworking",
+    "Swiftwalker Boots (Blackrock Depths: Princess Moira Bronzebeard)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Painweaver Band (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Don Mauricio's Band of Domination (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Blackhand's Breadth (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Trinket",
+    "Eye of the Beast",
+    "Quest: For The Horde! (Blackrock Spire)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Zbraň",
+    "Blackfury",
+    "Blacksmithing",
+    "Legionite Glaive (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ]
+  ]
+ },
+ "druid/restoration": {
+  "b": [
+   [
+    "Raid",
+    "18/0/33",
+    [
+     "Balance 18: Starlight Wrath 5, Genesis 5, Moonglow 2, Nature's Majesty 2, Nature's Reach 2, Nature's Splendor 1, Insect Swarm 1",
+     "Restoration 33: Heart of the Wild 5, Naturalist 5, Reflection 3, Gift of Nature 5, Bloom 1, Improved Rejuvenation 3, Swiftmend 1, Nature's Swiftness 1, Living Spirit 3, Improved Regrowth 5, Wild Growth 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "11/0/40",
+    [
+     "Balance 11: Genesis 5, Moonglow 3, Nature's Majesty 2, Nature's Splendor 1",
+     "Restoration 40: Heart of the Wild 5, Naturalist 5, Reflection 3, Gift of Nature 5, Bloom 1, Tranquil Spirit 5, Improved Rejuvenation 3, Swiftmend 1, Nature's Swiftness 1, Living Spirit 3, Improved Tranquility 2, Improved Regrowth 5, Wild Growth 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Spell Healing > Crit > Haste > Spirit > Intellect > MP5 > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Living Crown",
+    "Leatherworking",
+    "Insightful Hood (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Krk",
+    "Animated Chain Necklace",
+    "Stratholme: Ramstein the Gorger",
+    "Heart of the Fiend (Scholomance: Kirtonos the Herald)"
+   ],
+   [
+    "Plecia",
+    "Grovekeeper Pauldrons",
+    "Leatherworking",
+    "Living Shoulders (Leatherworking)"
+   ],
+   [
+    "Plášť",
+    "Hide of the Wild",
+    "Leatherworking",
+    "Soulwoven Drape (Scholomance: Vectus)"
+   ],
+   [
+    "Hruď",
+    "Forest's Embrace",
+    "Quest: A Better Ingredient",
+    "Ironfeather Breastplate (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Bracers of Prosperity",
+    "Dire Maul: King Gordok",
+    "Bleak Howler Armguards (Blackrock Spire: Gizrul the Slavener)"
+   ],
+   [
+    "Ruky",
+    "Mender's Leather Gauntlets",
+    "Leatherworking",
+    "Grovekeeper Handguards (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Elderwild Waistcord",
+    "Leatherworking",
+    "Eyestalk Cord (Dire Maul: Immol'thar)"
+   ],
+   [
+    "Nohy",
+    "Elderwild Pants",
+    "Leatherworking",
+    "Grovekeeper Legguards (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Grovekeeper Boots",
+    "Leatherworking",
+    "Mender's Leather Shoes (Leatherworking)"
+   ],
+   [
+    "Prsteň",
+    "Band of Mending",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Ring of Nature's Cycles (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Prsteň",
+    "Fordring's Seal",
+    "Quest: In Dreams (Western Plaguelands)",
+    "The Postmaster's Seal (Stratholme: Postmaster Malown)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: The Emerald Dream... (Dire Maul)",
+    "Zarla's Snack Pouch (Alcaz Prison: Blazeroar)"
+   ],
+   [
+    "Trinket",
+    "Second Wind",
+    "Blackrock Depths: Golem Lord Argelmach",
+    "Thunderbrew's Boot Flask (Quest: Sweet Amber (Westfall))"
+   ],
+   [
+    "Zbraň",
+    "Gift of the Elven Magi",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Masterwork Crimson Hammer (Stratholme: Crimson Hammersmith)"
+   ],
+   [
+    "Druhá ruka",
+    "Penelope's Rose",
+    "Quest: Kirtonos the Herald (Scholomance)",
+    "Thaurissan's Royal Scepter (Blackrock Depths: Emperor Dagran Thaurissan)"
+   ]
+  ]
+ },
+ "hunter/beast-mastery": {
+  "b": [
+   [
+    "Raid",
+    "31/20/0",
+    [
+     "Beast Mastery 31: Deadly Aspects 5, Endurance Training 3, Focused Fire 2, Bestial Swiftness 1, Unleashed Fury 5, Ferocity 5, Summon Hawk 1, Intimidation 1, Bestial Discipline 2, Frenzy 5, Bestial Wrath 1",
+     "Marksmanship 20: Lethal Attacks 5, Improved Stings 3, Careful Aim 5, Rapid Killing 2, Trueshot Aura 1, Mortal Shots 4"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "32/14/5",
+    [
+     "Beast Mastery 32: Deadly Aspects 5, Endurance Training 1, Focused Fire 2, Improved Revive Pet 2, Pathfinding 2, Bestial Swiftness 1, Unleashed Fury 5, Ferocity 5, Summon Hawk 1, Intimidation 1, Bestial Discipline 2, Frenzy 4, Bestial Wrath 1",
+     "Marksmanship 14: Lethal Attacks 5, Improved Stings 2, Careful Aim 5, Rapid Killing 2",
+     "Survival 5: Improved Tracking 5"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Ranged weapon damage > Hit (9%) > Crit > Agility > Intellect > RAP > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Black Dragonscale Helm (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Pendant of Celerity (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Wildstalker's Spaulders (Leatherworking)"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shifting Cloak (Leatherworking)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Breastplate of Bloodthirst (Quest: Breastplate of Bloodthirst (Winterspring))"
+   ],
+   [
+    "Zápästie",
+    "Slashclaw Bracers",
+    "Blackrock Spire: Halycon",
+    "Oathbound Bracers (The Drowned City: Zul'Alai)"
+   ],
+   [
+    "Ruky",
+    "Trueaim Gauntlets",
+    "Blackrock Spire: Shadow Hunter Vosh'gajin",
+    "Voone's Vice Grips (Quest: Warlord's Command (Blackrock Spire))"
+   ],
+   [
+    "Pás",
+    "Sash of the Grand Hunt",
+    "Blackrock Depths: Emperor Dagran Thaurissan",
+    "Warpwood Binding (Dire Maul: Tendris Warpwood)"
+   ],
+   [
+    "Nohy",
+    "Infernal Trickster Leggings",
+    "Maraudon: Lord Vyletongue",
+    "Wildstalker's Legguards (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Windreaver Greaves",
+    "Scholomance: Kirtonos the Herald",
+    "Wildstalker's Greaves (Leatherworking)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Eagle's Head Signet (Quest: Blackmaw Reclamation (Blackmaw Hold))"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Royal Seal of Eldre'Thalas (Quest: The Greatest Race of Hunters (Dire Maul))"
+   ],
+   [
+    "Zbraň",
+    "Legionite Glaive",
+    "Blacksmithing",
+    "Beastslayer's Trident (Quest: Mapping the Way Forward (The Shaper's Terrace))"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ],
+   [
+    "Strelná zbraň",
+    "Core Marksman Rifle",
+    "Engineering",
+    "Hyper Deluxe Sniper Rifle Mk XVII (Engineering)"
+   ]
+  ]
+ },
+ "hunter/marksmanship": {
+  "b": [
+   [
+    "Raid",
+    "7/39/5",
+    [
+     "Beast Mastery 7: Deadly Aspects 5, Focused Fire 2",
+     "Marksmanship 39: Lethal Attacks 5, Improved Stings 3, Efficiency 5, Careful Aim 5, Rapid Killing 2, Improved Arcane Shot 5, Trueshot Aura 1, Mortal Shots 5, Rapid Recuperation 2, Ranged Weapon Specialization 5, Sniper Shot 1",
+     "Survival 5: Improved Tracking 5"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "15/36/0",
+    [
+     "Beast Mastery 15: Deadly Aspects 5, Endurance Training 3, Focused Fire 2, Bestial Swiftness 1, Unleashed Fury 4",
+     "Marksmanship 36: Lethal Attacks 5, Efficiency 5, Careful Aim 5, Rapid Killing 2, Improved Arcane Shot 5, Trueshot Aura 1, Mortal Shots 5, Rapid Recuperation 2, Scatter Shot 1, Ranged Weapon Specialization 5"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Ranged weapon damage > Hit (9%) > Crit > Agility > Intellect > RAP > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Black Dragonscale Helm (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Pendant of Celerity (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Wildstalker's Spaulders (Leatherworking)"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shifting Cloak (Leatherworking)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Breastplate of Bloodthirst (Quest: Breastplate of Bloodthirst (Winterspring))"
+   ],
+   [
+    "Zápästie",
+    "Slashclaw Bracers",
+    "Blackrock Spire: Halycon",
+    "Oathbound Bracers (The Drowned City: Zul'Alai)"
+   ],
+   [
+    "Ruky",
+    "Trueaim Gauntlets",
+    "Blackrock Spire: Shadow Hunter Vosh'gajin",
+    "Voone's Vice Grips (Quest: Warlord's Command (Blackrock Spire))"
+   ],
+   [
+    "Pás",
+    "Sash of the Grand Hunt",
+    "Blackrock Depths: Emperor Dagran Thaurissan",
+    "Warpwood Binding (Dire Maul: Tendris Warpwood)"
+   ],
+   [
+    "Nohy",
+    "Infernal Trickster Leggings",
+    "Maraudon: Lord Vyletongue",
+    "Wildstalker's Legguards (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Windreaver Greaves",
+    "Scholomance: Kirtonos the Herald",
+    "Wildstalker's Greaves (Leatherworking)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Eagle's Head Signet (Quest: Blackmaw Reclamation (Blackmaw Hold))"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Royal Seal of Eldre'Thalas (Quest: The Greatest Race of Hunters (Dire Maul))"
+   ],
+   [
+    "Zbraň",
+    "Legionite Glaive",
+    "Blacksmithing",
+    "Beastslayer's Trident (Quest: Mapping the Way Forward (The Shaper's Terrace))"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ],
+   [
+    "Strelná zbraň",
+    "Core Marksman Rifle",
+    "Engineering",
+    "Hyper Deluxe Sniper Rifle Mk XVII (Engineering)"
+   ]
+  ]
+ },
+ "hunter/survival": {
+  "b": [
+   [
+    "Raid",
+    "0/20/31",
+    [
+     "Marksmanship 20: Lethal Attacks 5, Improved Stings 3, Careful Aim 5, Improved Arcane Shot 2, Trueshot Aura 1, Mortal Shots 4",
+     "Survival 31: Improved Tracking 5, Savage Strikes 2, Survivalist 3, Clever Traps 2, Surefooted 3, Predator's Edge 5, Resourcefulness 2, Expose Prey 2, Survivalist's Discipline 1, Lightning Reflexes 5, Lacerating Strikes 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "0/17/34",
+    [
+     "Marksmanship 17: Lethal Attacks 5, Improved Stings 3, Efficiency 1, Careful Aim 5, Lone Wolf 1, Mortal Shots 2",
+     "Survival 34: Improved Tracking 5, Savage Strikes 2, Survivalist 3, Clever Traps 2, Surefooted 3, Survival Tactics 2, Predator's Edge 5, Resourcefulness 1, Expose Prey 2, Survivalist's Discipline 2, Strider Kick 1, Lightning Reflexes 5, Lacerating Strikes 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Weapon damage > Hit (8%, Surefooted gives 3%) > Crit > Agility > Strength > AP > Intellect",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Black Dragonscale Helm (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Pendant of Celerity (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Wildstalker's Spaulders (Leatherworking)"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shifting Cloak (Leatherworking)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Breastplate of Bloodthirst (Quest: Breastplate of Bloodthirst (Winterspring))"
+   ],
+   [
+    "Zápästie",
+    "Slashclaw Bracers",
+    "Blackrock Spire: Halycon",
+    "Oathbound Bracers (The Drowned City: Zul'Alai)"
+   ],
+   [
+    "Ruky",
+    "Trueaim Gauntlets",
+    "Blackrock Spire: Shadow Hunter Vosh'gajin",
+    "Voone's Vice Grips (Quest: Warlord's Command (Blackrock Spire))"
+   ],
+   [
+    "Pás",
+    "Sash of the Grand Hunt",
+    "Blackrock Depths: Emperor Dagran Thaurissan",
+    "Warpwood Binding (Dire Maul: Tendris Warpwood)"
+   ],
+   [
+    "Nohy",
+    "Infernal Trickster Leggings",
+    "Maraudon: Lord Vyletongue",
+    "Wildstalker's Legguards (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Windreaver Greaves",
+    "Scholomance: Kirtonos the Herald",
+    "Wildstalker's Greaves (Leatherworking)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Eagle's Head Signet (Quest: Blackmaw Reclamation (Blackmaw Hold))"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Royal Seal of Eldre'Thalas (Quest: The Greatest Race of Hunters (Dire Maul))"
+   ],
+   [
+    "Zbraň",
+    "Legionite Glaive",
+    "Blacksmithing",
+    "Beastslayer's Trident (Quest: Mapping the Way Forward (The Shaper's Terrace))"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ],
+   [
+    "Strelná zbraň",
+    "Core Marksman Rifle",
+    "Engineering",
+    "Hyper Deluxe Sniper Rifle Mk XVII (Engineering)"
+   ]
+  ]
+ },
+ "mage/arcane": {
+  "b": [
+   [
+    "Raid",
+    "32/16/3",
+    [
+     "Arcane 32: Improved Channeling 5, Arcane Subtlety 2, Arcane Concentration 5, Missile Barrage 2, Arcane Impact 3, Arcane Blast 1, Arcane Meditation 3, Arcane Wrath 1, Presence of Mind 1, Arcane Mind 5, Arcane Instability 3, Arcane Power 1",
+     "Fire 16: Incineration 5, Accelerant 2, Ignite 5, Pyroblast 1, Improved Fire Blast 2, Heating Up 1",
+     "Frost 3: Precision 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "35/5/11",
+    [
+     "Arcane 35: Improved Channeling 5, Arcane Subtlety 2, Magic Absorption 1, Arcane Concentration 5, Missile Barrage 2, Arcane Geometry 2, Arcane Impact 3, Arcane Blast 1, Arcane Meditation 3, Arcane Wrath 1, Presence of Mind 1, Arcane Mind 5, Arcane Instability 3, Arcane Power 1",
+     "Fire 5: Incineration 5",
+     "Frost 11: Improved Frostbolt 5, Precision 3, Frostbite 3"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Damage (+Arcane) > Crit > Spell Piercing > Haste > Intellect > Spirit",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Nacreous Shell Necklace",
+    "Stratholme: Cannon Master Willey",
+    "Orb of the Darkmoon (Quest: 1200 Tickets - Orb of the Darkmoon)"
+   ],
+   [
+    "Plecia",
+    "Mantle of the Timbermaw",
+    "Tailoring",
+    "Manaflare Mantle (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Shroud of the Exile",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Spritecaster Cape (Blackrock Depths: Houndmaster Grebmar)"
+   ],
+   [
+    "Hruď",
+    "Robe of the Archmage",
+    "Tailoring",
+    "Robes of Dark Summons (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Nethershine Cuffs (Tailoring)"
+   ],
+   [
+    "Ruky",
+    "Manaflare Gloves",
+    "Tailoring",
+    "Gloves of Spell Mastery (Tailoring)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Skyshroud Leggings",
+    "Blackrock Spire: Highlord Omokk",
+    "Manaflare Pants (Tailoring)"
+   ],
+   [
+    "Topánky",
+    "Manaflare Boots",
+    "Tailoring",
+    "Kayser's Boots of Precision (Blackrock Spire: War Master Voone)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Prsteň",
+    "Don Mauricio's Band of Domination",
+    "Scholomance: Darkmaster Gandling",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: The Arcanist's Cookbook (Dire Maul)",
+    "Smolderweb's Eye (Blackrock Spire: Mother Smolderweb)"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Witchblade (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Druhá ruka",
+    "Obsidian Bauble",
+    "Dire Maul: Pusillin",
+    "Tome of the Lost (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Sparklance Wand (The Shaper's Terrace: Bolt)"
+   ]
+  ]
+ },
+ "mage/fire": {
+  "b": [
+   [
+    "Raid",
+    "16/32/3",
+    [
+     "Arcane 16: Improved Channeling 5, Arcane Subtlety 2, Arcane Concentration 5, Missile Barrage 2, Arcane Blast 1, Arcane Meditation 1",
+     "Fire 32: Incineration 5, Accelerant 5, Ignite 5, Pyroblast 1, Improved Fire Blast 2, Improved Scorch 3, Heating Up 1, Master of Elements 3, Critical Mass 3, Fire Power 3, Combustion 1",
+     "Frost 3: Precision 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "18/31/2",
+    [
+     "Arcane 18: Improved Channeling 5, Arcane Subtlety 2, Arcane Concentration 5, Missile Barrage 2, Arcane Blast 1, Arcane Meditation 3",
+     "Fire 31: Incineration 5, Accelerant 5, Ignite 5, Flame Throwing 2, Burning Soul 3, Pyroblast 1, Improved Fire Blast 2, Heating Up 1, Critical Mass 3, Fire Power 3, Combustion 1",
+     "Frost 2: Precision 2"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Damage (+Fire) > Crit > Spell Piercing > Haste > Intellect > Spirit",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Mantle of the Timbermaw",
+    "Tailoring",
+    "Manaflare Mantle (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Shroud of the Exile",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Spritecaster Cape (Blackrock Depths: Houndmaster Grebmar)"
+   ],
+   [
+    "Hruď",
+    "Robe of the Archmage",
+    "Tailoring",
+    "Robes of Dark Summons (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Netherflame Cuffs (Tailoring)"
+   ],
+   [
+    "Ruky",
+    "Gloves of Spell Mastery",
+    "Tailoring",
+    "Inferno Gloves (Tailoring)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Skyshroud Leggings",
+    "Blackrock Spire: Highlord Omokk",
+    "Manaflare Pants (Tailoring)"
+   ],
+   [
+    "Topánky",
+    "Manaflare Boots",
+    "Tailoring",
+    "Fire Striders (Stratholme: Grand Crusader Dathrohan)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Flaming Band (Blackrock Spire: Pyroguard Emberseer)"
+   ],
+   [
+    "Prsteň",
+    "Don Mauricio's Band of Domination",
+    "Scholomance: Darkmaster Gandling",
+    "Eye of Orgrimmar (Quest: The Princess Saved? (Blackrock Depths))"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Smolderweb's Eye (Blackrock Spire: Mother Smolderweb)"
+   ],
+   [
+    "Trinket",
+    "Fire Ruby",
+    "Quest: Destroy Morphaz",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Flarethorn (Blackrock Depths: Gorosh the Dervish)"
+   ],
+   [
+    "Druhá ruka",
+    "Obsidian Bauble",
+    "Dire Maul: Pusillin",
+    "Tome of the Lost (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "mage/frost": {
+  "b": [
+   [
+    "Raid",
+    "18/0/33",
+    [
+     "Arcane 18: Wand Specialization 2, Arcane Resilience 3, Arcane Subtlety 2, Magic Absorption 2, Arcane Concentration 5, Arcane Geometry 1, Arcane Meditation 3",
+     "Frost 33: Improved Frostbolt 5, Precision 3, Ice Shards 5, Frost Channeling 2, Ice Lance 1, Arctic Reach 2, Shatter 3, Improved Cone of Cold 3, Cold Snap 1, Fingers of Frost 2, Winter's Chill 5, Ice Barrier 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "18/0/33",
+    [
+     "Arcane 18: Wand Specialization 2, Arcane Resilience 3, Arcane Subtlety 2, Magic Absorption 2, Arcane Concentration 5, Arcane Geometry 1, Arcane Meditation 3",
+     "Frost 33: Improved Frostbolt 5, Precision 3, Ice Shards 5, Frostbite 3, Improved Blizzard 1, Ice Lance 1, Shatter 3, Improved Cone of Cold 3, Cold Snap 1, Fingers of Frost 2, Winter's Chill 5, Ice Barrier 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "18/0/33",
+    [
+     "Arcane 18: Improved Channeling 5, Arcane Subtlety 2, Arcane Concentration 5, Missile Barrage 2, Arcane Blast 1, Arcane Meditation 3",
+     "Frost 33: Improved Frostbolt 5, Precision 3, Ice Shards 5, Frostbite 3, Permafrost 3, Frost Channeling 3, Ice Lance 1, Arctic Reach 2, Ice Block 1, Shatter 3, Cold Snap 1, Fingers of Frost 2, Ice Barrier 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (11-12% from gear) > Crit > Spell Damage (+Frost) > Intellect > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Mantle of the Timbermaw",
+    "Tailoring",
+    "Manaflare Mantle (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Shroud of the Exile",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Spritecaster Cape (Blackrock Depths: Houndmaster Grebmar)"
+   ],
+   [
+    "Hruď",
+    "Robe of the Archmage",
+    "Tailoring",
+    "Robes of Dark Summons (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Netherfroth Cuffs (Tailoring)"
+   ],
+   [
+    "Ruky",
+    "Manaflare Gloves",
+    "Tailoring",
+    "Gloves of Spell Mastery (Tailoring)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Skyshroud Leggings",
+    "Blackrock Spire: Highlord Omokk",
+    "Manaflare Pants (Tailoring)"
+   ],
+   [
+    "Topánky",
+    "Manaflare Boots",
+    "Tailoring",
+    "Rime-encrusted Boots (Tailoring)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Prsteň",
+    "Don Mauricio's Band of Domination",
+    "Scholomance: Darkmaster Gandling",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Zarla's Snack Pouch (Alcaz Prison: Blazeroar)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Infernal Lasso (Quest: Brought to Heel (Blasted Lands))"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Witchblade (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Druhá ruka",
+    "Obsidian Bauble",
+    "Dire Maul: Pusillin",
+    "Tome of the Lost (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "paladin/holy": {
+  "b": [
+   [
+    "Raid",
+    "31/7/13",
+    [
+     "Holy 31: Spiritual Focus 5, Healing Light 3, Reverence 2, Purifying Power 1, Divine Favor 1, Illumination 5, Divine Precision 2, Infusion of Light 2, Oath of Light 1, Holy Shock 1, Boundless Light 2, Holy Power 5, Light's Vigil 1",
+     "Protection 7: Divine Intellect 5, Sacred Duty 2",
+     "Retribution 13: Benediction 5, Conviction 3, Sanctified Judgement 3, Pursuit of Justice 2"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "31/8/12",
+    [
+     "Holy 31: Spiritual Focus 5, Healing Light 3, Reverence 2, Purifying Power 2, Divine Favor 1, Illumination 5, Holy Conduit 1, Infusion of Light 2, Oath of Light 1, Holy Shock 1, Boundless Light 2, Holy Power 5, Light's Vigil 1",
+     "Protection 8: Divine Intellect 5, Guardian's Favor 2, Sacred Duty 1",
+     "Retribution 12: Benediction 5, Conviction 3, Sanctified Judgement 2, Pursuit of Justice 2"
+    ],
+    "4 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "34/5/12",
+    [
+     "Holy 34: Spiritual Focus 5, Healing Light 3, Reverence 2, Divine Favor 1, Illumination 5, Holy Conduit 2, Divine Precision 2, Infusion of Light 2, Oath of Light 1, Consecrated Ground 2, Holy Shock 1, Boundless Light 2, Holy Power 5, Light's Vigil 1",
+     "Protection 5: Divine Intellect 5",
+     "Retribution 12: Benediction 5, Improved Judgement 2, Conviction 3, Pursuit of Justice 2"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Healing Power > Intellect > Crit > Spirit",
+  "r": [
+   [
+    "Hlava",
+    "Living Crown",
+    "Leatherworking",
+    "Whitesoul Helm (Blacksmithing)"
+   ],
+   [
+    "Krk",
+    "Animated Chain Necklace",
+    "Stratholme: Ramstein the Gorger",
+    "Heart of the Fiend (Scholomance: Kirtonos the Herald)"
+   ],
+   [
+    "Plecia",
+    "Dawnbringer Shoulders",
+    "Blacksmithing",
+    "Eternity Pauldrons (Leatherworking)"
+   ],
+   [
+    "Plášť",
+    "Hide of the Wild",
+    "Leatherworking",
+    "Cloak of the Cosmos (Dire Maul: Immol'thar)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of Salvation",
+    "Blacksmithing",
+    "Red Dragonscale Breastplate (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Loomguard Armbraces",
+    "Scholomance: Kirtonos the Herald",
+    "Bracers of Prosperity (Dire Maul: King Gordok)"
+   ],
+   [
+    "Ruky",
+    "Harmonious Gauntlets",
+    "Dire Maul: King Gordok",
+    "Prefect's Gloves (Blacksmithing)"
+   ],
+   [
+    "Pás",
+    "Eyestalk Cord",
+    "Dire Maul: Immol'thar",
+    "Elderwild Waistcord (Leatherworking)"
+   ],
+   [
+    "Nohy",
+    "Martyr's Legplates",
+    "Blacksmithing",
+    "Legplates of the Chromatic Defier (Quest: Legplates of the Chromatic Defier (Western Plaguelands))"
+   ],
+   [
+    "Topánky",
+    "Broodwatcher's Treaders",
+    "Leatherworking",
+    "Justice Treads (Blacksmithing)"
+   ],
+   [
+    "Prsteň",
+    "Fordring's Seal",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Emerald Flame Ring (Dire Maul: Prince Tortheldrin)"
+   ],
+   [
+    "Prsteň",
+    "Band of Mending",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Chivalrous Signet (Quest: Forging the Mightstone)"
+   ],
+   [
+    "Trinket",
+    "Second Wind",
+    "Blackrock Depths: Golem Lord Argelmach",
+    "Zarla's Snack Pouch (Alcaz Prison: Blazeroar)"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Hammer of Revitalization",
+    "Dire Maul: Isalien",
+    "Masterwork Crimson Hammer (Stratholme: Crimson Hammersmith)"
+   ],
+   [
+    "Druhá ruka",
+    "Evergreen Shield",
+    "Blacksmithing",
+    "Rattlecage Buckler (Scholomance: Rattlegore)"
+   ]
+  ]
+ },
+ "paladin/protection": {
+  "b": [
+   [
+    "Raid",
+    "0/35/16",
+    [
+     "Protection 35: Redoubt 5, Precision 3, Sacred Duty 2, Templar's Bulwark 1, Shield Specialization 2, Toughness 3, Swift Judgement 1, Improved Righteous Fury 3, Anticipation 5, Holy Shield 1, Reckoning 5, Iron Creed 3, Shieldsworn 1",
+     "Retribution 16: Deflection 5, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Pursuit of Justice 2, Sacred Arbiter 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "0/32/19",
+    [
+     "Protection 32: Redoubt 5, Precision 3, Guardian's Favor 2, Sacred Duty 2, Templar's Bulwark 1, Shield Specialization 2, Toughness 3, Swift Judgement 1, Improved Righteous Fury 3, Holy Shield 1, Reckoning 5, Iron Creed 3, Shieldsworn 1",
+     "Retribution 19: Deflection 5, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Vindication 3, Pursuit of Justice 2, Sacred Arbiter 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "0/32/19",
+    [
+     "Protection 32: Redoubt 5, Precision 3, Guardian's Favor 2, Sacred Duty 2, Templar's Bulwark 1, Shield Specialization 2, Toughness 3, Swift Judgement 1, Improved Righteous Fury 3, Holy Shield 1, Reckoning 5, Iron Creed 3, Shieldsworn 1",
+     "Retribution 19: Benediction 5, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Vindication 3, Pursuit of Justice 2, Sacred Arbiter 1"
+    ],
+    "4 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "7/31/13",
+    [
+     "Holy 7: Divine Strength 5, Reverence 2",
+     "Protection 31: Divine Intellect 5, Redoubt 5, Guardian's Favor 2, Sacred Duty 2, Templar's Bulwark 1, Shield Specialization 2, Swift Judgement 1, Improved Righteous Fury 3, Holy Shield 1, Reckoning 5, Iron Creed 3, Shieldsworn 1",
+     "Retribution 13: Deflection 5, Benediction 3, Conviction 3, Pursuit of Justice 2"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Stamina > Spell Power > Intellect > Strength alebo vyvážene: Sta > SP > Hit > Defense > Armor > Expertise > Agi > Block",
+  "r": [
+   [
+    "Hlava",
+    "Stalwart Helm",
+    "Blacksmithing",
+    "Helm of the Executioner (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Krk",
+    "Horn of Ve'han",
+    "Quest: Work Well Done (Mount Hyjal)",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Justice Pauldrons",
+    "Blacksmithing",
+    "Justice Spaulders (Blacksmithing)"
+   ],
+   [
+    "Plášť",
+    "Fel Cape",
+    "Tailoring",
+    "Redoubt Cloak (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of the Chromatic Flight",
+    "Quest: Breastplate of the Chromatic Flight (Western Plaguelands)",
+    "Enriched Thorium Breastplate (Blacksmithing)"
+   ],
+   [
+    "Zápästie",
+    "Vigorsteel Vambraces",
+    "Scholomance: Darkmaster Gandling",
+    "Gargantuan Wristguards (The Shaper's Terrace: Titanosaur)"
+   ],
+   [
+    "Ruky",
+    "Justice Gauntlets",
+    "Blacksmithing",
+    "Stronghold Gauntlets (Blacksmithing)"
+   ],
+   [
+    "Pás",
+    "Brigam Girdle",
+    "Blackrock Spire: General Drakkisath",
+    "Warder's Waistguard (Blacksmithing)"
+   ],
+   [
+    "Nohy",
+    "Justice Legguards",
+    "Blacksmithing",
+    "Enriched Thorium Leggings (Blacksmithing)"
+   ],
+   [
+    "Topánky",
+    "Depleted Thorium Sabatons",
+    "Blacksmithing",
+    "Justice Sabatons (Blacksmithing)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Don Mauricio's Band of Domination (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Prsteň",
+    "Venomvessel Ring",
+    "The Shaper's Terrace: Venomridge",
+    "Band of the Steadfast Hero (Scholomance: Kormok)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Guardian Talisman (Quest: Into The Temple of Atal'Hakkar (The Temple of Atal'Hakkar))"
+   ],
+   [
+    "Trinket",
+    "Frozen Heart of the Mountain",
+    "Enchanting",
+    "Sanctified Orb (Quest: Forging the Mightstone)"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Greenhammer (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "Evergreen Shield",
+    "Blacksmithing",
+    "Bloodfur Bulwark (Blackmaw Hold: Withermaw)"
+   ]
+  ]
+ },
+ "paladin/retribution": {
+  "b": [
+   [
+    "Raid",
+    "12/8/31",
+    [
+     "Holy 12: Divine Strength 5, Improved Seals 5, Holy Conduit 2",
+     "Protection 8: Divine Intellect 5, Precision 3",
+     "Retribution 31: Benediction 5, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Unyielding Faith 1, Seal of Command 1, Pursuit of Justice 2, Sacred Arbiter 1, Two-Handed Weapon Specialization 3, Repentance 1, Vengeance 3, Champion of the Light 5, Unsealed Wrath 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "12/8/31",
+    [
+     "Holy 12: Divine Strength 5, Reverence 2, Improved Seals 5",
+     "Protection 8: Divine Intellect 5, Precision 3",
+     "Retribution 31: Deflection 1, Benediction 5, Improved Judgement 2, Conviction 3, Sanctified Judgement 3, Seal of Command 1, Pursuit of Justice 2, Sacred Arbiter 1, Two-Handed Weapon Specialization 3, Repentance 1, Vengeance 3, Champion of the Light 5, Unsealed Wrath 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Weapon DPS & speed > Hit > Expertise > Spell Damage / Strength > Intellect > Agility & Crit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Lionheart Helm",
+    "Blacksmithing",
+    "Stalwart Helm (Blacksmithing)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Justice Spaulders",
+    "Blacksmithing",
+    "Truestrike Shoulders (Blackrock Spire: Pyroguard Emberseer)"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Regal Direhorn Drape (The Shaper's Terrace: Direhorn Matriarch)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of Bloodthirst",
+    "Quest: Breastplate of Bloodthirst (Winterspring)",
+    "Dawn Armor (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Battleborn Armbraces",
+    "Blackrock Spire: Warchief Rend Blackhand",
+    "Spike Crested Bracers (Blackmaw Hold: Bonesnout the Unbroken)"
+   ],
+   [
+    "Ruky",
+    "Justice Gauntlets",
+    "Blacksmithing",
+    "Voone's Vice Grips (Quest: Warlord's Command (Blackrock Spire))"
+   ],
+   [
+    "Pás",
+    "Brigam Girdle",
+    "Blackrock Spire: General Drakkisath",
+    "Might of the Timbermaw (Leatherworking)"
+   ],
+   [
+    "Nohy",
+    "Titanic Leggings",
+    "Blacksmithing",
+    "Champion's Legplates (Blacksmithing)"
+   ],
+   [
+    "Topánky",
+    "Bloodmail Boots",
+    "Scholomance: Instructor Malicia",
+    "Justice Greaves (Blacksmithing)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Tarnished Elven Ring (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Don Mauricio's Band of Domination (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Forest Defender's Axe",
+    "Blacksmithing",
+    "Blackfury (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ]
+  ]
+ },
+ "priest/discipline": {
+  "b": [
+   [
+    "Raid",
+    "31/20/0",
+    [
+     "Discipline 31: Twin Disciplines 5, Mental Strength 5, Mental Agility 3, Inner Focus 1, Improved Power Word: Shield 3, Meditation 3, Soul Warding 1, Penance 1, Renewed Hope 5, Divine Aegis 3, Power Infusion 1",
+     "Holy 20: Improved Renew 3, Holy Specialization 5, Divine Fury 5, Blessed Recovery 1, Inspiration 3, Improved Healing 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "33/18/0",
+    [
+     "Discipline 33: Wand Specialization 2, Twin Disciplines 5, Holy Precision 1, Mental Strength 5, Mental Agility 2, Inner Focus 1, Improved Power Word: Shield 3, Meditation 3, Soul Warding 1, Penance 1, Renewed Hope 5, Divine Aegis 3, Power Infusion 1",
+     "Holy 18: Improved Renew 1, Holy Specialization 5, Divine Fury 5, Holy Nova 1, Inspiration 3, Improved Healing 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "36/15/0",
+    [
+     "Discipline 36: Power in Light 5, Wand Specialization 2, Twin Disciplines 5, Holy Precision 1, Mental Strength 2, Mental Agility 3, Inner Focus 1, Improved Power Word: Shield 3, Meditation 3, Soul Warding 1, Penance 1, Renewed Hope 5, Divine Aegis 3, Power Infusion 1",
+     "Holy 15: Twilight Focus 3, Improved Renew 2, Holy Specialization 5, Divine Fury 5"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Healing Power > Intellect > Spirit > Crit > Spell Damage > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mooncloth Circlet",
+    "Tailoring",
+    "Bad Hat (Quest: Deadliest Catch (Azshara))"
+   ],
+   [
+    "Krk",
+    "Animated Chain Necklace",
+    "Stratholme: Ramstein the Gorger",
+    "Heart of the Fiend (Scholomance: Kirtonos the Herald)"
+   ],
+   [
+    "Plecia",
+    "Pauldrons of Conviction",
+    "Tailoring",
+    "Mooncloth Shoulders (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Hide of the Wild",
+    "Leatherworking",
+    "Cloak of the Cosmos (Dire Maul: Immol'thar)"
+   ],
+   [
+    "Hruď",
+    "Truefaith Vestments",
+    "Tailoring",
+    "Robes of the Exalted (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Zápästie",
+    "Nethergeld Cuffs",
+    "Tailoring",
+    "Wyrmthalak's Shackles (Quest: Warlord's Command (Blackrock Spire))"
+   ],
+   [
+    "Ruky",
+    "Mooncloth Gloves",
+    "Tailoring",
+    "Hands of the Exalted Herald (Blackrock Depths: Princess Moira Bronzebeard)"
+   ],
+   [
+    "Pás",
+    "Wisdom of the Timbermaw",
+    "Tailoring",
+    "Whipvine Cord (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Nohy",
+    "Leggings of Conviction",
+    "Tailoring",
+    "Padre's Trousers (Dire Maul: Illyanna Ravenoak)"
+   ],
+   [
+    "Topánky",
+    "Swarmtender's Footpads",
+    "Tailoring",
+    "Boots of the Full Moon (Dire Maul: Captain Kromcrush)"
+   ],
+   [
+    "Prsteň",
+    "Fordring's Seal",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Emerald Flame Ring (Dire Maul: Prince Tortheldrin)"
+   ],
+   [
+    "Prsteň",
+    "Band of Mending",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Holy Bologna: What the Light Won't Tell You (Dire Maul)",
+    "Blessed Prayer Beads (Quest: Blood of Morphaz)"
+   ],
+   [
+    "Trinket",
+    "Second Wind",
+    "Blackrock Depths: Golem Lord Argelmach",
+    "Infernal Lasso (Quest: Brought to Heel (Blasted Lands))"
+   ],
+   [
+    "Zbraň",
+    "Gift of the Elven Magi",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Hammer of Revitalization (Dire Maul: Isalien)"
+   ],
+   [
+    "Druhá ruka",
+    "Tome of Divine Right",
+    "Blackrock Spire: Mor Grayhoof",
+    "Penelope's Rose (Quest: Kirtonos the Herald (Scholomance))"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "priest/holy": {
+  "b": [
+   [
+    "Raid",
+    "17/34/0",
+    [
+     "Discipline 17: Twin Disciplines 5, Mental Strength 5, Mental Agility 3, Inner Focus 1, Meditation 3",
+     "Holy 34: Twilight Focus 2, Improved Renew 3, Holy Specialization 5, Divine Fury 5, Inspiration 3, Improved Healing 3, Holy Binding 1, Litany of Light 2, Spirit of Redemption 1, Spiritual Guidance 5, Spiritual Healing 3, Prayer of Mending 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "21/30/0",
+    [
+     "Discipline 21: Twin Disciplines 5, Mental Strength 5, Mental Agility 3, Inner Focus 1, Improved Power Word: Shield 3, Meditation 3, Penance 1",
+     "Holy 30: Improved Renew 3, Holy Specialization 5, Divine Fury 5, Inspiration 3, Improved Healing 3, Holy Binding 1, Litany of Light 2, Spirit of Redemption 1, Spiritual Guidance 4, Spiritual Healing 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "14/32/5",
+    [
+     "Discipline 14: Wand Specialization 2, Twin Disciplines 3, Mental Strength 5, Inner Focus 1, Meditation 3",
+     "Holy 32: Twilight Focus 3, Improved Renew 3, Holy Specialization 2, Divine Fury 5, Holy Nova 1, Inspiration 1, Improved Healing 3, Searing Light 2, Litany of Light 2, Spirit of Redemption 1, Spiritual Guidance 5, Spiritual Healing 3, Prayer of Mending 1",
+     "Shadow 5: Spirit Tap 5"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Healing Power > Intellect > MP5 > Spirit > Spell Crit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mooncloth Circlet",
+    "Tailoring",
+    "Bad Hat (Quest: Deadliest Catch (Azshara))"
+   ],
+   [
+    "Krk",
+    "Animated Chain Necklace",
+    "Stratholme: Ramstein the Gorger",
+    "Heart of the Fiend (Scholomance: Kirtonos the Herald)"
+   ],
+   [
+    "Plecia",
+    "Pauldrons of Conviction",
+    "Tailoring",
+    "Mooncloth Shoulders (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Hide of the Wild",
+    "Leatherworking",
+    "Cloak of the Cosmos (Dire Maul: Immol'thar)"
+   ],
+   [
+    "Hruď",
+    "Truefaith Vestments",
+    "Tailoring",
+    "Robes of the Exalted (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Zápästie",
+    "Nethergeld Cuffs",
+    "Tailoring",
+    "Funeral Cuffs (Blackrock Spire: Shadow Hunter Vosh'gajin)"
+   ],
+   [
+    "Ruky",
+    "Mooncloth Gloves",
+    "Tailoring",
+    "Hands of the Exalted Herald (Blackrock Depths: Princess Moira Bronzebeard)"
+   ],
+   [
+    "Pás",
+    "Wisdom of the Timbermaw",
+    "Tailoring",
+    "Whipvine Cord (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Nohy",
+    "Padre's Trousers",
+    "Dire Maul: Illyanna Ravenoak",
+    "Leggings of Conviction (Tailoring)"
+   ],
+   [
+    "Topánky",
+    "Swarmtender's Footpads",
+    "Tailoring",
+    "Boots of the Full Moon (Dire Maul: Captain Kromcrush)"
+   ],
+   [
+    "Prsteň",
+    "Fordring's Seal",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Emerald Flame Ring (Dire Maul: Prince Tortheldrin)"
+   ],
+   [
+    "Prsteň",
+    "Band of Mending",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Holy Bologna: What the Light Won't Tell You (Dire Maul)",
+    "Blessed Prayer Beads (Quest: Blood of Morphaz)"
+   ],
+   [
+    "Trinket",
+    "Second Wind",
+    "Blackrock Depths: Golem Lord Argelmach",
+    "Burst of Knowledge (Blackrock Depths: Ambassador Flamelash)"
+   ],
+   [
+    "Zbraň",
+    "Gift of the Elven Magi",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Hammer of Revitalization (Dire Maul: Isalien)"
+   ],
+   [
+    "Druhá ruka",
+    "Tome of Divine Right",
+    "Blackrock Spire: Mor Grayhoof",
+    "Penelope's Rose (Quest: Kirtonos the Herald (Scholomance))"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Bonecreeper Stylus (Scholomance: Darkmaster Gandling)"
+   ]
+  ]
+ },
+ "priest/shadow": {
+  "b": [
+   [
+    "Raid",
+    "15/3/33",
+    [
+     "Discipline 15: Twin Disciplines 5, Silent Resolve 3, Mental Strength 4, Meditation 3",
+     "Holy 3: Twilight Focus 3",
+     "Shadow 33: Shadow Focus 5, Improved Mind Blast 4, Improved Shadow Word: Pain 2, Shadow Reach 2, Mind Flay 1, Improved Mind Flay 2, Dark Inspiration 5, Vampiric Embrace 1, Shadow Weaving 3, Devouring Contagion 2, Darkness 5, Shadowform 1"
+    ],
+    "8 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "13/0/38",
+    [
+     "Discipline 13: Twin Disciplines 5, Silent Resolve 3, Mental Strength 2, Meditation 3",
+     "Shadow 38: Shadow Focus 5, Spirit Tap 5, Improved Mind Blast 4, Improved Shadow Word: Pain 2, Shadow Reach 2, Mind Flay 1, Improved Mind Flay 2, Dark Inspiration 5, Vampiric Embrace 1, Shadow Weaving 3, Devouring Contagion 2, Darkness 5, Shadowform 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "17/0/34",
+    [
+     "Discipline 17: Wand Specialization 2, Twin Disciplines 5, Mental Strength 3, Mental Agility 3, Inner Focus 1, Meditation 3",
+     "Shadow 34: Shadow Focus 4, Spirit Tap 5, Improved Shadow Word: Pain 2, Shadow Reach 2, Mind Flay 1, Improved Mind Flay 2, Dark Inspiration 5, Vampiric Embrace 1, Shadow Weaving 3, Silence 1, Devouring Contagion 2, Darkness 5, Shadowform 1"
+    ],
+    "8 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Crit > Spell Damage (Shadow) > Intellect > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Mantle of Conviction",
+    "Tailoring",
+    "Mantle of the Timbermaw (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Fel Cape",
+    "Tailoring",
+    "Shroud of the Exile (Quest: In Dreams (Western Plaguelands))"
+   ],
+   [
+    "Hruď",
+    "Robes of Dark Summons",
+    "Blackmaw Hold: Impaan the Imprisoner",
+    "Robe of Winter Night (Tailoring)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Netherpearl Cuffs (Tailoring)"
+   ],
+   [
+    "Ruky",
+    "Felcloth Gloves",
+    "Tailoring",
+    "Gloves of Spell Mastery (Tailoring)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Leggings of Torment",
+    "Blackrock Spire: Lord Valthalak",
+    "Pants of Conviction (Tailoring)"
+   ],
+   [
+    "Topánky",
+    "Treads of Conviction",
+    "Tailoring",
+    "Omnicast Boots (Blackrock Depths: Golem Lord Argelmach)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Prsteň",
+    "Don Mauricio's Band of Domination",
+    "Scholomance: Darkmaster Gandling",
+    "The Postmaster's Seal (Stratholme: Postmaster Malown)"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Zarla's Snack Pouch (Alcaz Prison: Blazeroar)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Infernal Lasso (Quest: Brought to Heel (Blasted Lands))"
+   ],
+   [
+    "Zbraň",
+    "Blade of the New Moon",
+    "Dire Maul: Immol'thar",
+    "Scepter of the Unholy (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Druhá ruka",
+    "Book of the Dead",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Obsidian Bauble (Dire Maul: Pusillin)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "rogue/assassination": {
+  "b": [
+   [
+    "Raid",
+    "31/19/1",
+    [
+     "Assassination 31: Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Vigor 1, Blood Splatter 1, Lethality 2, Vile Poisons 3, Cold Blood 1, Improved Poisons 2, Relentless Strikes 5, Venom 1, Seal Fate 3, Mutilate 1",
+     "Combat 19: Coup de Grace 3, Efficient Strikes 2, Puncturing Wounds 3, Precision 3, Endurance 2, Composure 2, Flawless Execution 1, Aggression 3",
+     "Subtlety 1: Opportunity 1"
+    ],
+    "8 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "31/16/4",
+    [
+     "Assassination 31: Remorseless Attacks 2, Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Lethality 2, Cold Blood 1, Improved Poisons 5, Relentless Strikes 5, Venom 1, Seal Fate 3, Mutilate 1",
+     "Combat 16: Coup de Grace 3, Efficient Strikes 2, Puncturing Wounds 3, Deflection 2, Precision 3, Endurance 2, Flawless Execution 1",
+     "Subtlety 4: Opportunity 4"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Main-hand weapon > Hit (8%) > Expertise > Weapon skill > Agility > Crit > Haste > Strength > AP > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Outlaw's Collar (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Pendant of Celerity (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Wyrmhide Spaulders (Quest: A Taste of Flame (Blackrock Depths))"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shifting Cloak (Leatherworking)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Breastplate of Bloodthirst (Quest: Breastplate of Bloodthirst (Winterspring))"
+   ],
+   [
+    "Zápästie",
+    "Blackmist Armguards",
+    "Blackrock Spire: The Beast",
+    "Oathbound Bracers (The Drowned City: Zul'Alai)"
+   ],
+   [
+    "Ruky",
+    "Stormshroud Gloves",
+    "Leatherworking",
+    "Grimstitch Gloves (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Might of the Timbermaw",
+    "Leatherworking",
+    "Belt of the Trickster (Blackrock Spire: Mor Grayhoof)"
+   ],
+   [
+    "Nohy",
+    "Grimstitch Pants",
+    "Leatherworking",
+    "Blademaster Leggings (Blackrock Spire: The Beast)"
+   ],
+   [
+    "Topánky",
+    "Grimstitch Boots",
+    "Leatherworking",
+    "Shadowcraft Boots (Scholomance: Rattlegore)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Venomvessel Ring (The Shaper's Terrace: Venomridge)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Painweaver Band (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Garona: A Study on Stealth and Treachery (Dire Maul)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Cannonball Runner (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Zbraň",
+    "Black Amnesty",
+    "Blacksmithing",
+    "Felstriker (Blackrock Spire: Warchief Rend Blackhand)"
+   ],
+   [
+    "Druhá ruka",
+    "Greenhammer",
+    "Blacksmithing",
+    "Persuader (Blacksmithing)"
+   ],
+   [
+    "Strelná zbraň",
+    "Satyr's Bow",
+    "Dire Maul: Zevrim Thornhoof",
+    "Blackcrow (Blackrock Spire: Shadow Hunter Vosh'gajin)"
+   ]
+  ]
+ },
+ "rogue/combat": {
+  "b": [
+   [
+    "Raid",
+    "16/35/0",
+    [
+     "Assassination 16: Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Vigor 2, Lethality 2, Cold Blood 1",
+     "Combat 35: Coup de Grace 3, Efficient Strikes 2, Deflection 1, Precision 3, Improved Sprint 2, Endurance 2, Composure 2, Flawless Execution 1, Weapon Expertise 2, Aggression 3, Dual Wield Specialization 2, Blade Flurry 1, Hack and Slash 5, Flash of Steel 5, Adrenaline Rush 1"
+    ],
+    "8 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "16/35/0",
+    [
+     "Assassination 16: Remorseless Attacks 2, Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Lethality 2, Cold Blood 1",
+     "Combat 35: Coup de Grace 3, Efficient Strikes 2, Lightning Reflexes 1, Deflection 3, Precision 3, Endurance 2, Riposte 1, Flawless Execution 1, Weapon Expertise 2, Aggression 3, Dual Wield Specialization 2, Blade Flurry 1, Hack and Slash 5, Flash of Steel 5, Adrenaline Rush 1"
+    ],
+    "8 Dec 2026"
+   ]
+  ],
+  "st": "Main-hand weapon > Hit (8%) > Expertise > Weapon skill > Agility > Crit > Haste > Strength > AP > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Outlaw's Collar (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Pendant of Celerity (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Wyrmhide Spaulders (Quest: A Taste of Flame (Blackrock Depths))"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shifting Cloak (Leatherworking)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Breastplate of Bloodthirst (Quest: Breastplate of Bloodthirst (Winterspring))"
+   ],
+   [
+    "Zápästie",
+    "Blackmist Armguards",
+    "Blackrock Spire: The Beast",
+    "Oathbound Bracers (The Drowned City: Zul'Alai)"
+   ],
+   [
+    "Ruky",
+    "Stormshroud Gloves",
+    "Leatherworking",
+    "Grimstitch Gloves (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Might of the Timbermaw",
+    "Leatherworking",
+    "Belt of the Trickster (Blackrock Spire: Mor Grayhoof)"
+   ],
+   [
+    "Nohy",
+    "Grimstitch Pants",
+    "Leatherworking",
+    "Blademaster Leggings (Blackrock Spire: The Beast)"
+   ],
+   [
+    "Topánky",
+    "Grimstitch Boots",
+    "Leatherworking",
+    "Shadowcraft Boots (Scholomance: Rattlegore)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Venomvessel Ring (The Shaper's Terrace: Venomridge)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Painweaver Band (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Garona: A Study on Stealth and Treachery (Dire Maul)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Cannonball Runner (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Zbraň",
+    "Greenhammer",
+    "Blacksmithing",
+    "Ironwood Blade (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "Persuader",
+    "Blacksmithing",
+    "Ironwood Blade (Blacksmithing)"
+   ],
+   [
+    "Strelná zbraň",
+    "Satyr's Bow",
+    "Dire Maul: Zevrim Thornhoof",
+    "Blackcrow (Blackrock Spire: Shadow Hunter Vosh'gajin)"
+   ]
+  ]
+ },
+ "rogue/subtlety": {
+  "b": [
+   [
+    "Raid",
+    "12/8/31",
+    [
+     "Assassination 12: Malice 5, Ruthlessness 3, Improved Slice and Dice 3, Blood Splatter 1",
+     "Combat 8: Coup de Grace 3, Efficient Strikes 2, Precision 3",
+     "Subtlety 31: Opportunity 5, Dirty Deeds 2, Camouflage 3, Improved Ambush 3, Initiative 3, Premeditation 1, Serrated Blades 3, Elusiveness 2, Ghostly Strike 1, Preparation 1, Hemorrhage 1, Boot Knife 5, Death Mark 1"
+    ],
+    "8 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "9/21/21",
+    [
+     "Assassination 9: Remorseless Attacks 2, Malice 5, Ruthlessness 2",
+     "Combat 21: Coup de Grace 3, Efficient Strikes 2, Deflection 3, Precision 3, Endurance 1, Riposte 1, Composure 2, Flawless Execution 1, Weapon Expertise 2, Aggression 2, Blade Flurry 1",
+     "Subtlety 21: Opportunity 5, Camouflage 2, Improved Ambush 3, Initiative 3, Premeditation 1, Serrated Blades 3, Elusiveness 2, Ghostly Strike 1, Hemorrhage 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Main-hand weapon > Hit (8%) > Expertise > Weapon skill > Agility > Crit > Haste > Strength > AP > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Outlaw's Collar (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Pendant of Celerity (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Wyrmhide Spaulders (Quest: A Taste of Flame (Blackrock Depths))"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shifting Cloak (Leatherworking)"
+   ],
+   [
+    "Hruď",
+    "Dawn Armor",
+    "Leatherworking",
+    "Breastplate of Bloodthirst (Quest: Breastplate of Bloodthirst (Winterspring))"
+   ],
+   [
+    "Zápästie",
+    "Blackmist Armguards",
+    "Blackrock Spire: The Beast",
+    "Oathbound Bracers (The Drowned City: Zul'Alai)"
+   ],
+   [
+    "Ruky",
+    "Stormshroud Gloves",
+    "Leatherworking",
+    "Grimstitch Gloves (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Might of the Timbermaw",
+    "Leatherworking",
+    "Belt of the Trickster (Blackrock Spire: Mor Grayhoof)"
+   ],
+   [
+    "Nohy",
+    "Grimstitch Pants",
+    "Leatherworking",
+    "Blademaster Leggings (Blackrock Spire: The Beast)"
+   ],
+   [
+    "Topánky",
+    "Grimstitch Boots",
+    "Leatherworking",
+    "Shadowcraft Boots (Scholomance: Rattlegore)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Venomvessel Ring (The Shaper's Terrace: Venomridge)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Painweaver Band (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Garona: A Study on Stealth and Treachery (Dire Maul)",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Cannonball Runner (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Zbraň",
+    "Black Amnesty",
+    "Blacksmithing",
+    "Felstriker (Blackrock Spire: Warchief Rend Blackhand)"
+   ],
+   [
+    "Druhá ruka",
+    "Greenhammer",
+    "Blacksmithing",
+    "Persuader (Blacksmithing)"
+   ],
+   [
+    "Strelná zbraň",
+    "Satyr's Bow",
+    "Dire Maul: Zevrim Thornhoof",
+    "Blackcrow (Blackrock Spire: Shadow Hunter Vosh'gajin)"
+   ]
+  ]
+ },
+ "shaman/elemental": {
+  "b": [
+   [
+    "Raid",
+    "32/11/8",
+    [
+     "Elemental 32: Convection 5, Concussion 5, Elemental Alacrity 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2, Eye of the Storm 3, Call of Thunder 1, Lightning Overload 3, Elemental Fury 5, Lightning Mastery 1",
+     "Enhancement 11: Thundering Strikes 5, Ancestral Knowledge 5, Shamanistic Focus 1",
+     "Restoration 8: Tidal Focus 5, Mindfulness 3"
+    ],
+    "16 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "33/7/11",
+    [
+     "Elemental 33: Convection 5, Concussion 5, Elemental Alacrity 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2, Eye of the Storm 3, Earthbound 1, Call of Thunder 1, Lightning Overload 3, Elemental Fury 5, Lightning Mastery 1",
+     "Enhancement 7: Thundering Strikes 5, Ancestral Knowledge 2",
+     "Restoration 11: Tidal Focus 5, Mindfulness 3, Totemic Focus 2, Water Shield 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "33/7/11",
+    [
+     "Elemental 33: Convection 5, Concussion 5, Elemental Alacrity 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2, Eye of the Storm 3, Earthbound 1, Call of Thunder 1, Lightning Overload 3, Elemental Fury 5, Lightning Mastery 1",
+     "Enhancement 7: Thundering Strikes 5, Ancestral Knowledge 2",
+     "Restoration 11: Improved Healing Wave 2, Tidal Focus 5, Mindfulness 3, Water Shield 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Spell Piercing > Haste > Hit (17%) > Spell Damage > Crit > Nature/Fire Damage > Intellect > Spirit > Strength (leveling only)",
+  "r": [
+   [
+    "Hlava",
+    "Blue Dragonscale Helm",
+    "Leatherworking",
+    "Mask of the Unforgiven (Stratholme: The Unforgiven)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Spiritcaller Mantle",
+    "Leatherworking",
+    "Denwatcher's Shoulders (Dire Maul: Guard Mol'dar)"
+   ],
+   [
+    "Plášť",
+    "Cloak of Earth and Sky",
+    "Tailoring",
+    "Shroud of the Exile (Quest: In Dreams (Western Plaguelands))"
+   ],
+   [
+    "Hruď",
+    "Tunic of the Crescent Moon",
+    "Stratholme: Baron Rivendare",
+    "Chestplate of Tranquility (Dire Maul: Prince Tortheldrin)"
+   ],
+   [
+    "Zápästie",
+    "Brazecore Armguards",
+    "Blackrock Spire: War Master Voone",
+    "Slashclaw Bracers (Blackrock Spire: Halycon)"
+   ],
+   [
+    "Ruky",
+    "Skyfury Gauntlets",
+    "Quest: The Darkreaver Menace",
+    "Spiritcaller Gloves (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Barrage Girdle",
+    "Stratholme: Cannon Master Willey",
+    "Ketharas' Linked Belt (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Nohy",
+    "Ironfeather Leggings",
+    "Leatherworking",
+    "Pristine Scorpid Leggings (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Spiritcaller Boots",
+    "Leatherworking",
+    "Greaves of Withering Despair (Blackrock Depths: High Interrogator Gerstahn)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Jereman's Bauble (Quest: Return to Jereman (Mount Hyjal))"
+   ],
+   [
+    "Prsteň",
+    "Don Mauricio's Band of Domination",
+    "Scholomance: Darkmaster Gandling",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Frost Shock and You (Dire Maul)",
+    "Smolderweb's Eye (Blackrock Spire: Mother Smolderweb)"
+   ],
+   [
+    "Trinket",
+    "Jewel of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Mastersmith's Hammer",
+    "Blackrock Spire: Goraluk Anvilcrack",
+    "Witchblade (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Druhá ruka",
+    "Draconian Aegis of the Legion",
+    "Blackrock Spire: Lord Valthalak",
+    "Obsidian Bauble (Dire Maul: Pusillin)"
+   ]
+  ]
+ },
+ "shaman/enhancement": {
+  "b": [
+   [
+    "Raid",
+    "17/34/0",
+    [
+     "Elemental 17: Concussion 5, Elemental Devastation 3, Reverberation 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2",
+     "Enhancement 34: Thundering Strikes 5, Ancestral Knowledge 3, Mental Dexterity 3, Elemental Weapons 3, Shamanistic Focus 1, Flurry 5, Stormstrike 1, Improved Ghost Wolf 2, Spirit Weapons 1, Mental Quickness 2, Improved Stormstrike 2, Maelstrom Weapon 5, Rage of the Farseer 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "17/26/8",
+    [
+     "Elemental 17: Concussion 5, Elemental Devastation 3, Reverberation 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2",
+     "Enhancement 26: Thundering Strikes 5, Ancestral Knowledge 3, Mental Dexterity 3, Elemental Weapons 3, Shamanistic Focus 1, Flurry 2, Stormstrike 1, Improved Ghost Wolf 2, Spirit Weapons 1, Mental Quickness 2, Improved Stormstrike 2, Maelstrom Weapon 1",
+     "Restoration 8: Tidal Focus 5, Mindfulness 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "18/25/8",
+    [
+     "Elemental 18: Convection 3, Concussion 5, Elemental Devastation 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2, Earthbound 1",
+     "Enhancement 25: Thundering Strikes 5, Mental Dexterity 3, Improved Lightning Shield 2, Elemental Weapons 3, Shamanistic Focus 1, Anticipation 1, Flurry 2, Stormstrike 1, Improved Ghost Wolf 2, Spirit Weapons 1, Mental Quickness 2, Improved Stormstrike 2",
+     "Restoration 8: Tidal Focus 5, Mindfulness 3"
+    ],
+    "4 Dec 2026"
+   ],
+   [
+    "Alternatíva",
+    "16/24/11",
+    [
+     "Elemental 16: Convection 3, Concussion 5, Elemental Devastation 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 1",
+     "Enhancement 24: Thundering Strikes 5, Mental Dexterity 3, Improved Lightning Shield 2, Elemental Weapons 3, Shamanistic Focus 1, Anticipation 1, Flurry 2, Stormstrike 1, Improved Ghost Wolf 2, Mental Quickness 2, Improved Stormstrike 2",
+     "Restoration 11: Improved Healing Wave 2, Tidal Focus 5, Mindfulness 3, Water Shield 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Weapon DPS (slow 2H, 3.3+) > Hit > Expertise > Strength > Intellect > Spell Power > Crit > Agility > Spirit > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Mask of the Unforgiven",
+    "Stratholme: The Unforgiven",
+    "Black Dragonscale Helm (Leatherworking)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Hermit's Pauldron (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Plášť",
+    "Heliotrope Cloak",
+    "Dire Maul: Guard Mol'dar",
+    "Cape of the Black Baron (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of Bloodthirst",
+    "Quest: Breastplate of Bloodthirst (Winterspring)",
+    "Dawn Armor (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Slashclaw Bracers",
+    "Blackrock Spire: Halycon",
+    "Blackmist Armguards (Blackrock Spire: The Beast)"
+   ],
+   [
+    "Ruky",
+    "Spiritcaller Grips",
+    "Leatherworking",
+    "Skyfury Gauntlets (Quest: The Darkreaver Menace)"
+   ],
+   [
+    "Pás",
+    "Might of the Timbermaw",
+    "Leatherworking",
+    "Bloodmail Belt (Scholomance: Instructor Malicia)"
+   ],
+   [
+    "Nohy",
+    "Pristine Scorpid Leggings",
+    "Leatherworking",
+    "Spiritcaller Leggings (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Bloodmail Boots",
+    "Scholomance: Instructor Malicia",
+    "Spiritcaller Treads (Leatherworking)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Rune Band of Wizardry (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Prsteň",
+    "Ring of Demonic Guile",
+    "Dire Maul: Alzzin the Wildshaper",
+    "Engraved Band (Quest: Blackmaw Reclamation (Blackmaw Hold))"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Forest Defender's Axe",
+    "Blacksmithing",
+    "Flameslash Crescent (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ]
+  ]
+ },
+ "shaman/restoration": {
+  "b": [
+   [
+    "Raid",
+    "0/17/34",
+    [
+     "Enhancement 17: Earth's Grasp 2, Thundering Strikes 5, Ancestral Knowledge 5, Guardian Totems 2, Shamanistic Focus 1, Improved Ghost Wolf 2",
+     "Restoration 34: Improved Healing Wave 5, Tidal Focus 3, Mindfulness 3, Ancestral Healing 3, Healing Focus 3, Water Shield 1, Tidal Mastery 5, Mana Tide Totem 1, Healing Way 3, Nature's Swiftness 1, Purification 5, Riptide 1"
+    ],
+    "16 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "0/10/41",
+    [
+     "Enhancement 10: Thundering Strikes 5, Ancestral Knowledge 5",
+     "Restoration 41: Improved Healing Wave 5, Tidal Focus 5, Mindfulness 3, Ancestral Healing 3, Healing Focus 3, Water Shield 1, Tidal Mastery 5, Restorative Totems 5, Mana Tide Totem 1, Healing Way 3, Nature's Swiftness 1, Purification 5, Riptide 1"
+    ],
+    "16 Dec 2026"
+   ]
+  ],
+  "st": "Spell Healing > Crit > Haste > Intellect > Spirit > MP5 > Spell Damage (leveling only)",
+  "r": [
+   [
+    "Hlava",
+    "Living Crown",
+    "Leatherworking",
+    "Insightful Hood (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Krk",
+    "Animated Chain Necklace",
+    "Stratholme: Ramstein the Gorger",
+    "Heart of the Fiend (Scholomance: Kirtonos the Herald)"
+   ],
+   [
+    "Plecia",
+    "Eternity Pauldrons",
+    "Leatherworking",
+    "Spiritcaller Epaulets (Leatherworking)"
+   ],
+   [
+    "Plášť",
+    "Hide of the Wild",
+    "Leatherworking",
+    "Cloak of the Cosmos (Dire Maul: Immol'thar)"
+   ],
+   [
+    "Hruď",
+    "Red Dragonscale Breastplate",
+    "Leatherworking",
+    "Gahz'rilla Scale Armor (Zul'Farrak: Gahz'rilla)"
+   ],
+   [
+    "Zápästie",
+    "Loomguard Armbraces",
+    "Scholomance: Kirtonos the Herald",
+    "Bracers of Prosperity (Dire Maul: King Gordok)"
+   ],
+   [
+    "Ruky",
+    "Harmonious Gauntlets",
+    "Dire Maul: King Gordok",
+    "Green Dragonscale Gauntlets (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Eyestalk Cord",
+    "Dire Maul: Immol'thar",
+    "Elderwild Waistcord (Leatherworking)"
+   ],
+   [
+    "Nohy",
+    "Legplates of the Chromatic Defier",
+    "Quest: Legplates of the Chromatic Defier (Western Plaguelands)",
+    "Ironfeather Leggings (Leatherworking)"
+   ],
+   [
+    "Topánky",
+    "Spiritcaller Greaves",
+    "Leatherworking",
+    "Broodwatcher's Treaders (Leatherworking)"
+   ],
+   [
+    "Prsteň",
+    "Fordring's Seal",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Emerald Flame Ring (Dire Maul: Prince Tortheldrin)"
+   ],
+   [
+    "Prsteň",
+    "Band of Mending",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Don Mauricio's Band of Domination (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Frost Shock and You (Dire Maul)",
+    "Jewel of the Guard Captain (Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands))"
+   ],
+   [
+    "Trinket",
+    "Second Wind",
+    "Blackrock Depths: Golem Lord Argelmach",
+    "Infernal Lasso (Quest: Brought to Heel (Blasted Lands))"
+   ],
+   [
+    "Zbraň",
+    "Gift of the Elven Magi",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Hammer of Revitalization (Dire Maul: Isalien)"
+   ],
+   [
+    "Druhá ruka",
+    "Evergreen Shield",
+    "Blacksmithing",
+    "Tome of Divine Right (Blackrock Spire: Mor Grayhoof)"
+   ]
+  ]
+ },
+ "warlock/affliction": {
+  "b": [
+   [
+    "Raid",
+    "35/11/5",
+    [
+     "Affliction 35: Improved Life Tap 2, Suppression 5, Improved Corruption 5, Improved Bane of Agony 2, Amplify Curse 1, Pandemic 3, Malevolence 5, Nightfall 2, Siphon Life 1, Soul Siphon 3, Shadow Mastery 5, Wrack 1",
+     "Demonology 11: Demonic Embrace 5, Demonic Aegis 2, Fel Vitality 3, Demonic Sacrifice 1",
+     "Destruction 5: Improved Shadow Bolt 5"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "30/0/21",
+    [
+     "Affliction 30: Improved Life Tap 2, Suppression 5, Improved Corruption 5, Improved Bane of Agony 1, Amplify Curse 1, Pandemic 3, Malevolence 5, Nightfall 2, Siphon Life 1, Shadow Mastery 5",
+     "Destruction 21: Improved Shadow Bolt 5, Bane 5, Cataclysm 2, Ruin 5, Shadowburn 1, Agonizing Flames 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "39/12/0",
+    [
+     "Affliction 39: Improved Life Tap 2, Suppression 5, Improved Corruption 5, Improved Drains 3, Improved Bane of Agony 2, Fel Concentration 3, Pandemic 3, Malevolence 5, Nightfall 2, Siphon Life 1, Soul Siphon 3, Shadow Mastery 5",
+     "Demonology 12: Unholy Power 5, Fel Vitality 3, Demonic Energies 2, Master Summoner 2"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Power (Shadow = SP) > Crit > Haste > Spell Pierce > Intellect / Spirit",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Demonheart Spaulders",
+    "Tailoring",
+    "Mantle of the Timbermaw (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Fel Cape",
+    "Tailoring",
+    "Shroud of the Exile (Quest: In Dreams (Western Plaguelands))"
+   ],
+   [
+    "Hruď",
+    "Robe of the Void",
+    "Tailoring",
+    "Robes of Dark Summons (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Netherpearl Cuffs (Tailoring)"
+   ],
+   [
+    "Ruky",
+    "Felcloth Gloves",
+    "Tailoring",
+    "Demonheart Gloves (Tailoring)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Demonheart Leggings",
+    "Tailoring",
+    "Leggings of Torment (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Topánky",
+    "Demonheart Boots",
+    "Tailoring",
+    "Black Sandals (Tailoring)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Band of the Damned (Scholomance: Vectus)"
+   ],
+   [
+    "Prsteň",
+    "Jereman's Bauble",
+    "Quest: Return to Jereman (Mount Hyjal)",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Harnessing Shadows (Dire Maul)",
+    "Smolderweb's Eye (Blackrock Spire: Mother Smolderweb)"
+   ],
+   [
+    "Trinket",
+    "Abyss Shard",
+    "Quest: Trolls of a Feather",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Blade of the New Moon (Dire Maul: Immol'thar)"
+   ],
+   [
+    "Druhá ruka",
+    "Book of the Dead",
+    "Stratholme: Grand Crusader Dathrohan",
+    "Tome of the Lost (Blackrock Spire: General Drakkisath)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "warlock/demonology": {
+  "b": [
+   [
+    "Raid",
+    "2/31/18",
+    [
+     "Affliction 2: Suppression 1, Improved Corruption 1",
+     "Demonology 31: Improved Imp 3, Unholy Power 5, Fel Vitality 3, Demonic Energies 2, Demonic Sacrifice 1, Master Summoner 2, Decimation 2, Demonic Brand 3, Soul Link 1, Demonic Knowledge 3, Master Demonologist 5, Demonic Pact 1",
+     "Destruction 18: Bane 5, Aftermath 5, Ruin 5, Agonizing Flames 3"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "PvP",
+    "21/30/0",
+    [
+     "Affliction 21: Suppression 3, Improved Corruption 5, Grim Reach 2, Improved Bane of Agony 2, Amplify Curse 1, Pandemic 2, Malevolence 2, Nightfall 2, Curse of Exhaustion 1, Siphon Life 1",
+     "Demonology 30: Demonic Embrace 5, Unholy Power 1, Demonic Aegis 2, Fel Vitality 3, Demonic Energies 2, Demonic Sacrifice 1, Master Summoner 2, Decimation 2, Fel Domination 1, Demonic Brand 2, Soul Link 1, Demonic Knowledge 3, Master Demonologist 5"
+    ],
+    "21 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "15/36/0",
+    [
+     "Affliction 15: Improved Life Tap 2, Suppression 5, Improved Corruption 5, Pandemic 3",
+     "Demonology 36: Improved Health Funnel 1, Demonic Embrace 5, Unholy Power 5, Fel Vitality 3, Demonic Energies 2, Improved Sayaad 3, Demonic Sacrifice 1, Master Summoner 2, Fel Domination 1, Demonic Brand 3, Soul Link 1, Demonic Knowledge 3, Master Demonologist 5, Demonic Pact 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Power > Crit > Haste > Intellect / Spirit",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Demonheart Spaulders",
+    "Tailoring",
+    "Mantle of the Timbermaw (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Fel Cape",
+    "Tailoring",
+    "Shroud of the Exile (Quest: In Dreams (Western Plaguelands))"
+   ],
+   [
+    "Hruď",
+    "Robe of the Void",
+    "Tailoring",
+    "Robes of Dark Summons (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Necropile Cuffs (Scholomance: Instructor Malicia)"
+   ],
+   [
+    "Ruky",
+    "Demonheart Gloves",
+    "Tailoring",
+    "Hands of Power (Blackrock Spire: Quartermaster Zigris)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Demonheart Leggings",
+    "Tailoring",
+    "Skyshroud Leggings (Blackrock Spire: Highlord Omokk)"
+   ],
+   [
+    "Topánky",
+    "Demonheart Boots",
+    "Tailoring",
+    "Omnicast Boots (Blackrock Depths: Golem Lord Argelmach)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Don Mauricio's Band of Domination (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Prsteň",
+    "Jereman's Bauble",
+    "Quest: Return to Jereman (Mount Hyjal)",
+    "Ring of Demonic Guile (Dire Maul: Alzzin the Wildshaper)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Harnessing Shadows (Dire Maul)",
+    "Smolderweb's Eye (Blackrock Spire: Mother Smolderweb)"
+   ],
+   [
+    "Trinket",
+    "Abyss Shard",
+    "Quest: Trolls of a Feather",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Witchblade (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Druhá ruka",
+    "Tome of the Lost",
+    "Blackrock Spire: General Drakkisath",
+    "Obsidian Bauble (Dire Maul: Pusillin)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "warlock/destruction": {
+  "b": [
+   [
+    "Raid",
+    "14/4/33",
+    [
+     "Affliction 14: Improved Life Tap 2, Suppression 5, Improved Corruption 3, Amplify Curse 1, Pandemic 3",
+     "Demonology 4: Unholy Power 4",
+     "Destruction 33: Bane 5, Cataclysm 3, Aftermath 5, Ruin 5, Shadowburn 1, Agonizing Flames 3, Conflagrate 1, Bane of Havoc 1, Fire and Brimstone 3, Shadow and Flame 5, Incinerate 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "14/4/33",
+    [
+     "Affliction 14: Improved Life Tap 2, Suppression 3, Improved Corruption 5, Amplify Curse 1, Pandemic 3",
+     "Demonology 4: Unholy Power 4",
+     "Destruction 33: Bane 5, Cataclysm 3, Aftermath 5, Ruin 5, Shadowburn 1, Agonizing Flames 3, Conflagrate 1, Bane of Havoc 1, Fire and Brimstone 3, Shadow and Flame 5, Incinerate 1"
+    ],
+    "5 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "10/7/34",
+    [
+     "Affliction 10: Improved Life Tap 2, Suppression 5, Improved Drains 3",
+     "Demonology 7: Unholy Power 5, Demonic Energies 2",
+     "Destruction 34: Bane 5, Molten Skin 1, Cataclysm 3, Aftermath 5, Ruin 5, Shadowburn 1, Agonizing Flames 3, Conflagrate 1, Bane of Havoc 1, Fire and Brimstone 3, Shadow and Flame 5, Incinerate 1"
+    ],
+    "4 Dec 2026"
+   ]
+  ],
+  "st": "Hit (17%) > Spell Power > Crit (~7 SP fire build) > Haste (~7 SP) > Intellect / Spirit",
+  "r": [
+   [
+    "Hlava",
+    "Spellweaver's Turban",
+    "Blackrock Spire: General Drakkisath",
+    "Crimson Felt Hat (Stratholme: Magistrate Barthilas)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Quest: 1200 Tickets - Orb of the Darkmoon",
+    "Nacreous Shell Necklace (Stratholme: Cannon Master Willey)"
+   ],
+   [
+    "Plecia",
+    "Demonheart Spaulders",
+    "Tailoring",
+    "Mantle of the Timbermaw (Tailoring)"
+   ],
+   [
+    "Plášť",
+    "Shroud of the Exile",
+    "Quest: In Dreams (Western Plaguelands)",
+    "Spritecaster Cape (Blackrock Depths: Houndmaster Grebmar)"
+   ],
+   [
+    "Hruď",
+    "Robe of the Void",
+    "Tailoring",
+    "Robes of Dark Summons (Blackmaw Hold: Impaan the Imprisoner)"
+   ],
+   [
+    "Zápästie",
+    "Sublime Wristguards",
+    "Dire Maul: Guard Mol'dar",
+    "Runecloth Cuffs (Tailoring)"
+   ],
+   [
+    "Ruky",
+    "Hands of Power",
+    "Blackrock Spire: Quartermaster Zigris",
+    "Demonheart Gloves (Tailoring)"
+   ],
+   [
+    "Pás",
+    "Belt of the Archmage",
+    "Tailoring",
+    "Ban'thok Sash (Blackrock Depths: Ok'thor the Breaker)"
+   ],
+   [
+    "Nohy",
+    "Demonheart Leggings",
+    "Tailoring",
+    "Skyshroud Leggings (Blackrock Spire: Highlord Omokk)"
+   ],
+   [
+    "Topánky",
+    "Demonheart Boots",
+    "Tailoring",
+    "Omnicast Boots (Blackrock Depths: Golem Lord Argelmach)"
+   ],
+   [
+    "Prsteň",
+    "Rune Band of Wizardry",
+    "Blackrock Spire: Lord Valthalak",
+    "Band of the Damned (Scholomance: Vectus)"
+   ],
+   [
+    "Prsteň",
+    "Jereman's Bauble",
+    "Quest: Return to Jereman (Mount Hyjal)",
+    "Don Mauricio's Band of Domination (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Trinket",
+    "Royal Seal of Eldre'Thalas",
+    "Quest: Harnessing Shadows (Dire Maul)",
+    "Smolderweb's Eye (Blackrock Spire: Mother Smolderweb)"
+   ],
+   [
+    "Trinket",
+    "Abyss Shard",
+    "Quest: Trolls of a Feather",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Zbraň",
+    "Sageblade",
+    "Blacksmithing",
+    "Witchblade (Scholomance: Darkmaster Gandling)"
+   ],
+   [
+    "Druhá ruka",
+    "Tome of the Lost",
+    "Blackrock Spire: General Drakkisath",
+    "Obsidian Bauble (Dire Maul: Pusillin)"
+   ],
+   [
+    "Wand",
+    "Torch of Light",
+    "Enchanting",
+    "Ritssyn's Wand of Bad Mojo (Stratholme: Baron Rivendare)"
+   ]
+  ]
+ },
+ "warrior/arms": {
+  "b": [
+   [
+    "Raid",
+    "32/17/2",
+    [
+     "Arms 32: Improved Heroic Strike 3, Improved Rend 3, Improved Tactical Mastery 3, Improved Overpower 2, Anger Management 1, Deep Wounds 3, Spearing Strike 1, Two-Handed Weapon Specialization 3, Impale 2, Bloodthrill 2, Sweeping Strikes 1, Weaponmaster 5, Improved Slam 2, Mortal Strike 1",
+     "Fury 17: Cruelty 5, Lingering Rage 5, Enrage 5, Improved Execute 2",
+     "Protection 2: Improved Bloodrage 2"
+    ],
+    "17 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "34/15/2",
+    [
+     "Arms 34: Deflection 5, Improved Rend 3, Improved Charge 2, Improved Tactical Mastery 3, Improved Overpower 2, Anger Management 1, Deep Wounds 3, Spearing Strike 1, Two-Handed Weapon Specialization 3, Bloodthrill 2, Sweeping Strikes 1, Weaponmaster 5, Improved Slam 2, Mortal Strike 1",
+     "Fury 15: Cruelty 5, Lingering Rage 5, Enrage 5",
+     "Protection 2: Improved Bloodrage 2"
+    ],
+    "17 Dec 2026"
+   ]
+  ],
+  "st": "Weapon DPS & speed > Hit (8%) > Expertise (6.5%) > Crit > Strength > Agility > Haste",
+  "r": [
+   [
+    "Hlava",
+    "Lionheart Helm",
+    "Blacksmithing",
+    "Mask of the Unforgiven (Stratholme: The Unforgiven)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Horn of Ve'han (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Hermit's Pauldron (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shroud of Domination (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of Bloodthirst",
+    "Quest: Breastplate of Bloodthirst (Winterspring)",
+    "Dawn Armor (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Battleborn Armbraces",
+    "Blackrock Spire: Warchief Rend Blackhand",
+    "Spike Crested Bracers (Blackmaw Hold: Bonesnout the Unbroken)"
+   ],
+   [
+    "Ruky",
+    "Voone's Vice Grips",
+    "Quest: Warlord's Command (Blackrock Spire)",
+    "Stormshroud Gloves (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Brigam Girdle",
+    "Blackrock Spire: General Drakkisath",
+    "Might of the Timbermaw (Leatherworking)"
+   ],
+   [
+    "Nohy",
+    "Titanic Leggings",
+    "Blacksmithing",
+    "Legplates of Glory (Blacksmithing)"
+   ],
+   [
+    "Topánky",
+    "Bloodmail Boots",
+    "Scholomance: Instructor Malicia",
+    "Greaves of Glory (Blacksmithing)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Venomvessel Ring (The Shaper's Terrace: Venomridge)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Engraved Band (Quest: Blackmaw Reclamation (Blackmaw Hold))"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Forest Defender's Axe",
+    "Blacksmithing",
+    "Blackfury (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "obojručná zbraň",
+    "",
+    ""
+   ],
+   [
+    "Strelná zbraň",
+    "Satyr's Bow",
+    "Dire Maul: Zevrim Thornhoof",
+    "Core Marksman Rifle (Engineering)"
+   ]
+  ]
+ },
+ "warrior/fury": {
+  "b": [
+   [
+    "Raid",
+    "17/34/0",
+    [
+     "Arms 17: Improved Heroic Strike 3, Improved Rend 3, Improved Tactical Mastery 3, Improved Overpower 2, Anger Management 1, Deep Wounds 3, Impale 2",
+     "Fury 34: Cruelty 5, Unbridled Wrath 5, Furious Precision 3, Enrage 4, Dual Wield Specialization 5, Reckless Swings 1, Improved Execute 2, Improved Berserker Rage 2, Death Wish 1, Improved Whirlwind 2, Flurry 3, Bloodthirst 1"
+    ],
+    "17 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "17/34/0",
+    [
+     "Arms 17: Improved Heroic Strike 3, Improved Rend 3, Improved Tactical Mastery 3, Improved Overpower 2, Anger Management 1, Deep Wounds 3, Impale 2",
+     "Fury 34: Cruelty 5, Lingering Rage 1, Unbridled Wrath 5, Furious Precision 3, Enrage 5, Dual Wield Specialization 5, Reckless Swings 1, Improved Execute 2, Death Wish 1, Improved Whirlwind 2, Flurry 3, Bloodthirst 1"
+    ],
+    "17 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "11/40/0",
+    [
+     "Arms 11: Deflection 5, Improved Tactical Mastery 3, Improved Overpower 2, Anger Management 1",
+     "Fury 40: Cruelty 5, Unbridled Wrath 5, Furious Precision 3, Blood Craze 3, Enrage 5, Dual Wield Specialization 5, Reckless Swings 1, Improved Execute 2, Improved Berserker Rage 2, Death Wish 1, Gore Drinker 2, Improved Whirlwind 2, Flurry 3, Bloodthirst 1"
+    ],
+    "17 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "19/32/0",
+    [
+     "Arms 19: Deflection 5, Improved Rend 3, Improved Tactical Mastery 3, Improved Overpower 2, Anger Management 1, Deep Wounds 3, Impale 2",
+     "Fury 32: Cruelty 5, Unbridled Wrath 5, Blood Craze 3, Enrage 5, Dual Wield Specialization 5, Death Wish 1, Gore Drinker 2, Improved Whirlwind 2, Flurry 3, Bloodthirst 1"
+    ],
+    "17 Dec 2026"
+   ]
+  ],
+  "st": "Weapon skill > Hit (9%) > Crit > Strength > Agility > Stamina",
+  "r": [
+   [
+    "Hlava",
+    "Lionheart Helm",
+    "Blacksmithing",
+    "Mask of the Unforgiven (Stratholme: The Unforgiven)"
+   ],
+   [
+    "Krk",
+    "Beads of Ogre Might",
+    "Quest: Falrin's Vendetta (Dire Maul)",
+    "Horn of Ve'han (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Plecia",
+    "Truestrike Shoulders",
+    "Blackrock Spire: Pyroguard Emberseer",
+    "Hermit's Pauldron (Quest: Work Well Done (Mount Hyjal))"
+   ],
+   [
+    "Plášť",
+    "Cape of the Black Baron",
+    "Stratholme: Baron Rivendare",
+    "Shroud of Domination (Blackrock Spire: Lord Valthalak)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of Bloodthirst",
+    "Quest: Breastplate of Bloodthirst (Winterspring)",
+    "Dawn Armor (Leatherworking)"
+   ],
+   [
+    "Zápästie",
+    "Battleborn Armbraces",
+    "Blackrock Spire: Warchief Rend Blackhand",
+    "Spike Crested Bracers (Blackmaw Hold: Bonesnout the Unbroken)"
+   ],
+   [
+    "Ruky",
+    "Voone's Vice Grips",
+    "Quest: Warlord's Command (Blackrock Spire)",
+    "Stormshroud Gloves (Leatherworking)"
+   ],
+   [
+    "Pás",
+    "Brigam Girdle",
+    "Blackrock Spire: General Drakkisath",
+    "Might of the Timbermaw (Leatherworking)"
+   ],
+   [
+    "Nohy",
+    "Titanic Leggings",
+    "Blacksmithing",
+    "Legplates of Glory (Blacksmithing)"
+   ],
+   [
+    "Topánky",
+    "Bloodmail Boots",
+    "Scholomance: Instructor Malicia",
+    "Greaves of Glory (Blacksmithing)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Venomvessel Ring (The Shaper's Terrace: Venomridge)"
+   ],
+   [
+    "Prsteň",
+    "Tarnished Elven Ring",
+    "Dire Maul: Cho'Rush the Observer",
+    "Engraved Band (Quest: Blackmaw Reclamation (Blackmaw Hold))"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Eye of the Beast (Quest: For The Horde! (Blackrock Spire))"
+   ],
+   [
+    "Zbraň",
+    "Persuader",
+    "Blacksmithing",
+    "Greenhammer (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "Ironwood Blade",
+    "Blacksmithing",
+    "Greenhammer (Blacksmithing)"
+   ],
+   [
+    "Strelná zbraň",
+    "Satyr's Bow",
+    "Dire Maul: Zevrim Thornhoof",
+    "Core Marksman Rifle (Engineering)"
+   ]
+  ]
+ },
+ "warrior/protection": {
+  "b": [
+   [
+    "Raid",
+    "4/15/32",
+    [
+     "Arms 4: Deflection 4",
+     "Fury 15: Cruelty 5, Unbridled Wrath 5, Enrage 5",
+     "Protection 32: Shield Specialization 5, Anticipation 5, Improved Revenge 3, Last Stand 1, Master of Defense 2, Defiance 3, Vanguard 1, Improved Shield Wall 2, Concussion Blow 1, Focused Rage 3, Bastion 5, Shield Slam 1"
+    ],
+    "17 Dec 2026"
+   ],
+   [
+    "Dungeony",
+    "4/15/32",
+    [
+     "Arms 4: Deflection 4",
+     "Fury 15: Cruelty 5, Unbridled Wrath 5, Enrage 5",
+     "Protection 32: Shield Specialization 5, Anticipation 2, Improved Revenge 3, Improved Thunder Clap 3, Last Stand 1, Master of Defense 2, Defiance 3, Vanguard 1, Improved Shield Wall 2, Concussion Blow 1, Focused Rage 3, Bastion 5, Shield Slam 1"
+    ],
+    "17 Dec 2026"
+   ],
+   [
+    "Leveling",
+    "10/10/31",
+    [
+     "Arms 10: Deflection 5, Improved Rend 3, Improved Charge 2",
+     "Fury 10: Cruelty 5, Unbridled Wrath 5",
+     "Protection 31: Improved Bloodrage 2, Shield Specialization 5, Anticipation 4, Improved Revenge 3, Improved Thunder Clap 3, Last Stand 1, Master of Defense 2, Vanguard 1, Concussion Blow 1, Focused Rage 3, Bastion 5, Shield Slam 1"
+    ],
+    "17 Dec 2026"
+   ]
+  ],
+  "st": "Stamina > Expertise > Hit > Defense (440) > Armor > AP/Str > Agility > Parry > Dodge > Crit > Block",
+  "r": [
+   [
+    "Hlava",
+    "Lionheart Helm",
+    "Blacksmithing",
+    "Helm of the Executioner (Stratholme: Baron Rivendare)"
+   ],
+   [
+    "Krk",
+    "Horn of Ve'han",
+    "Quest: Work Well Done (Mount Hyjal)",
+    "Beads of Ogre Might (Quest: Falrin's Vendetta (Dire Maul))"
+   ],
+   [
+    "Plecia",
+    "Lightforge Spaulders",
+    "Blackrock Spire: The Beast",
+    "Truestrike Shoulders (Blackrock Spire: Pyroguard Emberseer)"
+   ],
+   [
+    "Plášť",
+    "Shifting Cloak",
+    "Leatherworking",
+    "Fel Cape (Tailoring)"
+   ],
+   [
+    "Hruď",
+    "Breastplate of Bloodthirst",
+    "Quest: Breastplate of Bloodthirst (Winterspring)",
+    "Breastplate of the Chromatic Flight (Quest: Breastplate of the Chromatic Flight (Western Plaguelands))"
+   ],
+   [
+    "Zápästie",
+    "Spike Crested Bracers",
+    "Blackmaw Hold: Bonesnout the Unbroken",
+    "Gargantuan Wristguards (The Shaper's Terrace: Titanosaur)"
+   ],
+   [
+    "Ruky",
+    "Voone's Vice Grips",
+    "Quest: Warlord's Command (Blackrock Spire)",
+    "Stronghold Gauntlets (Blacksmithing)"
+   ],
+   [
+    "Pás",
+    "Brigam Girdle",
+    "Blackrock Spire: General Drakkisath",
+    "Handcrafted Mastersmith Girdle (Blackrock Spire: Goraluk Anvilcrack)"
+   ],
+   [
+    "Nohy",
+    "Titanic Leggings",
+    "Blacksmithing",
+    "Legplates of Glory (Blacksmithing)"
+   ],
+   [
+    "Topánky",
+    "Greaves of Glory",
+    "Blacksmithing",
+    "Bloodmail Boots (Scholomance: Instructor Malicia)"
+   ],
+   [
+    "Prsteň",
+    "Blackstone Ring",
+    "Maraudon: Princess Theradras",
+    "Tarnished Elven Ring (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Prsteň",
+    "Venomvessel Ring",
+    "The Shaper's Terrace: Venomridge",
+    "Ezra's Seal of Authenticity (Stratholme: Ezra Grimm)"
+   ],
+   [
+    "Trinket",
+    "Smolderweb's Eye",
+    "Blackrock Spire: Mother Smolderweb",
+    "Frozen Heart of the Mountain (Enchanting)"
+   ],
+   [
+    "Trinket",
+    "Rune of the Guard Captain",
+    "Quest: Job Opening: Guard Captain of Revantusk Village (The Hinterlands)",
+    "Smotts' Compass (Quest: Facing Negolash (Stranglethorn Vale))"
+   ],
+   [
+    "Zbraň",
+    "Greenhammer",
+    "Blacksmithing",
+    "Ironwood Blade (Blacksmithing)"
+   ],
+   [
+    "Druhá ruka",
+    "Evergreen Shield",
+    "Blacksmithing",
+    "Observer's Shield (Dire Maul: Cho'Rush the Observer)"
+   ],
+   [
+    "Strelná zbraň",
+    "Satyr's Bow",
+    "Dire Maul: Zevrim Thornhoof",
+    "Blackcrow (Blackrock Spire: Shadow Hunter Vosh'gajin)"
+   ]
+  ]
+ }
+}

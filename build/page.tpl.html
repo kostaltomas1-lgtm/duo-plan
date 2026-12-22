@@ -4,15 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#140b09">
-<title>Duo plán 48–60 · WoW Forever</title>
+<title>Deveol – shaman vo WoW Forever</title>
+<meta name="claude:search" content="Stránka pre orc shamana Deveola vo WoW Forever na level 60. Má Elemental talenty, výbavu so slotmi pre Elemental, Enhancement a Restoration, zoznam gold fariem s odhadom za hodinu a questy na odškrtávanie. Obsahuje aj talenty, poradie statov a prebis pre všetkých deväť class a 27 specov. Tmavá hordská téma, krvavočervená a zlatá.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* Duo plán v2 – to-do aplikácia namiesto dlhej stránky.
+/* Shaman stránka – to-do aplikácia namiesto dlhej stránky.
    Vľavo zoznamy (ako projekty v to-do appke), vpravo jeden zoznam úloh.
    Hotové a „na vyšší level“ sa skladajú dole; detail úlohy sa rozbalí až po kliknutí.
    Farby: Horda zo starého Warcraftu – čierne železo, krv, bronz a zlato.
-   Shaman = modrá (class color), druid = oranžová (class color). */
+   Shaman = modrá (class color). */
 :root{color-scheme:dark;
  --bg:light-dark(#f3f1ee,#111214);--side:light-dark(#ebe7e1,#17181b);--card:light-dark(#ffffff,#1d1f23);--card2:light-dark(#f7f5f2,#23262b);
  --ink:light-dark(#1d1b19,#ecebe8);--mute:light-dark(#6b6660,#9d9a94);--line:light-dark(#e2ddd5,#2b2e33);
@@ -361,17 +362,50 @@ dialog::backdrop{background:radial-gradient(ellipse at center,rgba(60,4,6,.55),r
 .cmp th{background:#2a1a14;font-family:Cinzel,serif}
 .whob button{background:#140c09;border-color:#3d2a20}
 .dlg .x{position:relative;z-index:3}
+
+/* ================= SHAMAN: talenty, gold, classy ================= */
+.top{grid-template-columns:auto auto minmax(0,1fr) auto}
+.pc{width:100%;max-width:420px}
+.grid{display:grid;gap:12px;margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.card{background:var(--iron);border:2px solid #4a3122;border-radius:var(--r);padding:14px;box-shadow:inset 0 1px 0 rgba(255,210,160,.07),inset 0 0 0 1px #000,0 3px 10px rgba(0,0,0,.5)}
+.card.full{margin-top:14px}
+.card h3{margin:0 0 4px;font:700 17px Cinzel,serif;color:var(--gold)}
+.card p{margin:6px 0 0;font-size:15px}
+.split{font:900 30px/1.1 Cinzel,serif;color:var(--ink);margin:2px 0 8px}
+.sbar{display:flex;gap:3px;height:10px;margin-bottom:10px}.sbar i{min-width:3px;border-radius:2px}
+.t0{background:#d0524b}.t1{background:#d79a2b}.t2{background:#3f9d8f}
+.tree b{color:var(--ink)}.tree{color:var(--mute)}
+.k{color:var(--mute);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.gph{font:900 24px/1 Cinzel,serif;color:var(--gold);white-space:nowrap}.gph small{font:500 13px "Alegreya Sans",sans-serif;color:var(--mute)}
+.gh{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.c.good{color:#b8e08a;background:rgba(127,191,63,.16)}.c.me{color:#f6d58c;background:rgba(226,181,90,.18)}
+.farm .chips{display:block;margin:4px 0 0 -4px}
+.way{border:1px dashed #5a3f28;background:#120a08;color:var(--ink);border-radius:4px;padding:6px 10px;min-height:36px;margin-top:8px;font:13px ui-monospace,Consolas,monospace;text-align:left;width:100%}
+.fil{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.fil button{border:1px solid #4a3122;background:#1a100c;color:var(--ink);border-radius:4px;padding:7px 12px;min-height:40px;font-weight:700}
+.fil button[aria-pressed=true]{background:linear-gradient(180deg,#8e0d12,#4e0508);color:#f6e2bf}
+.cls h2{display:flex;align-items:center;gap:10px;font:700 19px Cinzel,serif;background:none;color:var(--cc);filter:none;margin-bottom:10px}
+.cls h2 img{width:32px;height:32px;border-radius:4px;border:1px solid #000}
+.cls{border-left-color:var(--cc)}
+.sp{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;border:0;border-top:1px solid #3d2a20;background:transparent;padding:10px 4px;min-height:44px;text-align:left;font-weight:700}
+.sp:hover{background:rgba(142,13,18,.18)}.sp span{color:var(--mute);font-weight:500;font-size:14px}
+table.gt{border-collapse:collapse;width:100%;font-size:15px}
+.gt th,.gt td{border-bottom:1px solid #3d2a20;padding:9px 10px;text-align:left;vertical-align:top}
+.gt th{background:#2a1a14;font-family:Cinzel,serif;font-size:13px}
+.gt td:first-child{color:var(--mute);white-space:nowrap}.gt b{display:block}.gt small{color:var(--mute);font-size:13px}
+.start{display:grid;gap:8px;margin:10px 0 0;padding:0;list-style:none}.start b{color:var(--gold)}
+.main a{color:var(--gold)}
+@media(max-width:900px){.party{grid-column:auto;grid-row:auto;justify-content:end}.top{grid-template-columns:auto auto minmax(0,1fr) auto}.brand b{font-size:18px}}
+@media(max-width:560px){.brand small{display:none}.pc .nm,.pc .av{display:none}.pc{grid-template-columns:auto;padding:4px 8px;width:auto}.pc .pb{grid-column:1}
+ .gt thead{display:none}.gt tr{display:block;border-bottom:1px solid #3d2a20;padding:8px 0}.gt td{display:block;border:0;padding:1px 4px}}
 </style>
 </head>
 <body>
 <header class="top">
  <button class="ib" id="drawerBtn" aria-label="Zoznamy" aria-controls="side" aria-expanded="false">☰</button>
- <div class="brand"><img id="brandImg" src="img/icons/inv_bannerpvp_01.png" alt="" width="34" height="34"><b>Duo plán</b><small>48 → 60</small></div>
+ <div class="brand"><img id="brandImg" alt="" width="34" height="34"><b>Deveol</b><small>shaman</small></div>
  <div class="party" id="party"></div>
- <div class="tact">
-  <button class="btn" id="shareBtn" title="Poslať kamošovi odkaz s tvojím postupom"><span aria-hidden="true">↗</span><span class="lbl">Poslať postup</span></button>
-  <button class="ib" id="moreBtn" aria-label="Viac možností">⋯</button>
- </div>
+ <button class="ib" id="moreBtn" aria-label="Viac možností">⋯</button>
 </header>
 <div class="shell">
  <aside class="side" id="side" aria-label="Zoznamy"></aside>
@@ -379,382 +413,191 @@ dialog::backdrop{background:radial-gradient(ellipse at center,rgba(60,4,6,.55),r
 </div>
 <div class="scrim" id="scrim"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastTxt"></span><button id="toastUndo">Späť</button></div>
-
-<dialog id="whoDlg"><div class="dlg">
- <h2>Kto si?</h2>
- <p class="hint">Tvoje políčko bude veľké, kamošovo malé vedľa. „Na rade“ ukáže úlohy pre teba. Zmeníš to kedykoľvek v menu ⋯.</p>
- <div class="whob"><button class="s" data-who="s"><b class="who-s">Deveol</b><span>Shaman · Enh / Resto</span></button><button class="d" data-who="d"><b class="who-d">Dreamer</b><span>Druid · tank / Balance</span></button></div>
- <p><button class="btn ghost" data-who="">Len sa pozerám</button></p>
-</div></dialog>
-
 <dialog id="moreDlg"><div class="dlg">
  <button class="ib x" data-close aria-label="Zavrieť">✕</button>
- <h2>Nastavenia a zdieľanie</h2>
- <div class="field"><label for="me">Som</label><select id="me"><option value="">— len sa pozerám —</option><option value="s">Deveol</option><option value="d">Dreamer</option></select></div>
- <div class="two">
-  <div class="field"><label for="nm-s">Meno shamana</label><input id="nm-s" maxlength="24"></div>
-  <div class="field"><label for="nm-d">Meno druida</label><input id="nm-d" maxlength="24"></div>
- </div>
- <div class="menu">
-  <button class="btn ghost" id="codeBtn">🔑 Kód postupu (aj pre addon)</button>
-  <button class="btn ghost" id="exportBtn">📋 Zoznam neodškrtnutých ako text</button>
-  <a class="btn ghost" id="dlAddon" href="DuoPlan.zip" download>⬇ Stiahnuť addon do hry</a>
- </div>
- <p class="hint">Addon: rozbaľ do <code>World of Warcraft\_forever_\Interface\AddOns\</code>, v hre <code>/duo</code>. V party si postup posielate sami a questy aj gear sa odškrtávajú automaticky.</p>
- <p class="hint">Zdroje: Timesaver.gg, ConquestCapped, Method.gg, Rankedboost, Warcraft Wiki, Warcraft Tavern, Gfinity – stav k 3. 12. 2026. Drop šance, levely a zadávateľov overte v hre (Questie). Raidy sa otvárajú 9. 12.</p>
- <p class="hint">Postup sa ukladá v tomto prehliadači. Kamošovi ho pošleš tlačidlom ↗.</p>
+ <h2>O stránke</h2>
+ <p class="hint" id="syncTxt">Odškrtnutia sa ukladajú v tomto prehliadači.</p>
+ <div class="menu"><button class="btn ghost" id="exportBtn">Kopírovať neodškrtnuté ako text</button></div>
+ <p class="hint">Talenty a gear pre všetky classy: Timesaver, k 22. 12. 2026, výber pre Hordu. Gold farmy: Foreverstacks, WarcraftMaps a Rankedboost, k 22. 12. 2026. Questy a Enh/Resto porovnanie: k 3. 12. 2026. Drop šance, levely a ceny over v hre.</p>
 </div></dialog>
-
-<dialog id="codeDlg"><div class="dlg">
- <button class="ib x" data-close aria-label="Zavrieť">✕</button>
- <h2>Kód postupu</h2>
- <p class="hint">Krátky kód s odškrtnutím oboch postáv. Rovnaký kód berie aj addon (<b>/duo kod</b>, <b>/duo import</b>).</p>
- <div class="field"><label for="myCode">Tvoj kód</label><input type="text" id="myCode" readonly></div>
- <div class="btns"><button class="btn" id="copyCode">Kopírovať kód</button></div>
- <div class="field"><label for="inCode">Kód od kamoša</label><input type="text" id="inCode" placeholder="DUO2.…"></div>
- <div class="btns"><button class="btn" id="impOther">Načítať jeho postup</button><button class="btn ghost" id="impAll">Prepísať všetko</button></div>
- <p class="hint" id="codeMsg">„Načítať jeho postup“ zmení len stĺpec druhej postavy. Tvoje odškrtnutia zostanú.</p>
-</div></dialog>
-
-<dialog id="dlg"><div class="dlg">
- <button class="ib x" data-close aria-label="Zavrieť">✕</button>
- <h2>Text na zdieľanie</h2>
- <p class="hint">Neodškrtnuté úlohy, rozdelené na správy do 1 900 znakov.</p>
- <div id="chunks"></div>
-</div></dialog>
-
-<dialog id="itemDlg"><div class="dlg">
- <button class="ib x" data-close aria-label="Zavrieť">✕</button>
- <span class="slab" id="itemSlot"></span>
- <div id="itemBody"></div>
-</div></dialog>
-
-<dialog id="cmpDlg" class="wide"><div class="dlg">
- <button class="ib x" data-close aria-label="Zavrieť">✕</button>
- <h2 id="cmpTitle">Porovnanie zdrojov</h2>
- <p class="hint">Čo radí každý web pre daný slot. Zvýraznené = zhoda s odporúčaním. Timesaver počíta zo stat weights, ConquestCapped overuje proti tooltipom Forever, Method (9. 11.) a Rankedboost sú staršie.</p>
- <div id="cmpBody"></div>
-</div></dialog>
-
+<dialog id="itemDlg"><div class="dlg"><button class="ib x" data-close aria-label="Zavrieť">✕</button><span class="slab" id="itemSlot"></span><div id="itemBody"></div></div></dialog>
+<dialog id="cmpDlg" class="wide"><div class="dlg"><button class="ib x" data-close aria-label="Zavrieť">✕</button><h2 id="cmpTitle"></h2><p class="hint">Čo radí každý web pre daný slot. Zvýraznené = zhoda s odporúčaním.</p><div id="cmpBody"></div></div></dialog>
 <script>
 {
 const S=__S__;
 const CMP=__CMP__;
 const IT=__IT__;
-const ONLINE='https://kostaltomas1-lgtm.github.io/duo-plan/';
-const IMG=(location.protocol.startsWith('http')?'':ONLINE)+'img/';
-let NEWS=[],newsAll=false;
+const SPECS=__SPECS__;
+const GOLD=__GOLD__;
+const NEWS=__NEWS__;
+const DATA=__IMGS__;
+const img=n=>DATA?DATA[n]:'img/'+n+'.png';
+const LABEL={'talenty-0':'Príprava na raid','teraz-0':'Maraudon','hinterlands-0':'Hinterlands: pred cestou','hinterlands-1':'Revantusk Village','hinterlands-2':"Jintha'Alor (elity)",'dalej-0':'Alcaz Prison','dalej-1':"Zul'Farrak a Sunken Temple",'dalej-2':'Triedne questy','dalej-3':'Blackmaw Hold + Timbermaw','dalej-4':'Ostatné 52–60','lw-0':'Leatherworking patterny','lw-1':'Reputácie a meny'};
+const NAV=[['Na 60',['talenty']],['Profesie a reputácie',['lw']],['Questy',['dalej','hinterlands','teraz']]];
+const LISTS=[],LIST_OF={};
+for(const s of S)s.groups.forEach((g,gi)=>{const L={id:`${s.id}-${gi}`,sec:s,g,rows:g.rows};LISTS.push(L);for(const r of g.rows)LIST_OF[r.id]=L});
+const ROWS=LISTS.flatMap(L=>L.rows),QL=LISTS.filter(L=>L.sec.id!=='prebis'&&L.sec.id!=='leveling');
+const CLS={warrior:['Warrior','#c69b6d',['Arms','Fury','Protection']],paladin:['Paladin','#f48cba',['Holy','Protection','Retribution']],hunter:['Hunter','#aad372',['Beast Mastery','Marksmanship','Survival']],rogue:['Rogue','#fff468',['Assassination','Combat','Subtlety']],priest:['Priest','#ffffff',['Discipline','Holy','Shadow']],shaman:['Shaman','#4ea2f2',['Elemental','Enhancement','Restoration']],mage:['Mage','#3fc7eb',['Arcane','Fire','Frost']],warlock:['Warlock','#a9a0f5',['Affliction','Demonology','Destruction']],druid:['Druid','#ff8f2e',['Balance','Feral','Restoration']]};
+const slug=s=>s.toLowerCase().replace(/ /g,'-');
 
-/* ---------- ZOZNAMY ---------- */
-const LABEL={'teraz-0':'Maraudon','hinterlands-0':'Hinterlands – pred cestou','hinterlands-1':'Revantusk Village','hinterlands-2':"Jintha'Alor (elity)",'dalej-0':'Alcaz Prison','dalej-1':"Zul'Farrak a Sunken Temple",'dalej-2':'Triedne questy','dalej-3':'Blackmaw Hold + Timbermaw','dalej-4':'Ostatné 52–60','prebis-0':'Prebis – Enhancement','prebis-1':'Prebis – Restoration','prebis-2':'Prebis – Feral tank','prebis-3':'Prebis – Balance','lw-0':'Leatherworking patterny','lw-1':'Reputácie a meny'};
-const NAV=[['Questy 48–60',['teraz','hinterlands','dalej']],['Gear',['leveling','prebis']],['Profesie a reputácie',['lw']]];
-const PATH=['teraz','hinterlands','dalej'];
-const LISTS=[];const LIST_OF={};
-for(const s of S)s.groups.forEach((g,gi)=>{const L={id:`${s.id}-${gi}`,sec:s,g,rows:g.rows,owner:g.rows.every(r=>r.k==='g')?g.rows[0].o:null};LISTS.push(L);for(const r of g.rows)LIST_OF[r.id]=L});
-const ROWS=LISTS.flatMap(L=>L.rows);
-const owners=r=>r.k==='q'?['s','d']:[r.o];
-const PAIRS=[];for(const r of ROWS)for(const p of owners(r))PAIRS.push([r.id,p]);
-
-/* ---------- STAV ---------- */
+/* ---------- STAV (rovnaký kľúč a tvar odškrtnutí ako stará stránka) ---------- */
 const KEY='wowduo-v1';
-let st={checks:{},names:{s:'Deveol',d:'Dreamer'},me:'',lvl:{s:'',d:''},list:'next',asked:false,armSet:{s:'leveling-0',d:'leveling-1'},armMode:'doll',seen:[]};
-try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st=Object.assign(st,j);st.armSet=Object.assign({s:'leveling-0',d:'leveling-1'},st.armSet||{});st.names=Object.assign({s:'Deveol',d:'Dreamer'},st.names||{});if(st.names.d==='Druid')st.names.d='Dreamer';st.lvl=st.lvl||{s:'',d:''};if(j.me)st.asked=true}}catch(e){}
+let st={checks:{},lvl:60,list:'next',armSet:'prebis-0',armMode:'doll',seen:[],gf:'all'};
+const lvNum=l=>{const v=parseInt(l&&typeof l==='object'?l.s:l,10);return v>0?Math.min(v,60):60};
+try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st.checks=j.checks;st.lvl=lvNum(j.lvl);st.seen=j.seen||[];if(j.v===3){st.list=j.list;st.armSet=j.armSet;st.armMode=j.armMode;st.gf=j.gf||'all'}}}catch(e){}
 const $=id=>document.getElementById(id);
-$('brandImg').src=IMG+'icons/inv_bannerpvp_01.png';
+$('brandImg').src=img('icons/classicon_shaman');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
-const isOn=(id,p)=>!!(st.checks[id]&&st.checks[id][p]);
-const setOn=(id,p,v)=>{st.checks[id]=st.checks[id]||{};st.checks[id][p]=!!v};
-const other=p=>p==='s'?'d':'s';
-const ME=()=>st.me==='s'||st.me==='d'?st.me:null;
-const ini=p=>esc((st.names[p]||'?').slice(0,2));
-const minLv=r=>{const m=/\d+/.exec(r.lv||'');return m?+m[0]:null};
-const lvlOf=p=>{const v=parseInt(st.lvl&&st.lvl[p],10);return v>0?v:null};
-const tooLow=(r,p)=>{const m=minLv(r),l=lvlOf(p);return r.k==='q'&&!!m&&!!l&&m>l};
-const prim=r=>r.k==='g'?r.o:ME();               // čie je veľké políčko
-const done=r=>{const p=prim(r);return p?isOn(r.id,p):isOn(r.id,'s')&&isOn(r.id,'d')};
-const later=r=>{if(r.k!=='q'||done(r))return false;const p=prim(r);return p?tooLow(r,p):tooLow(r,'s')&&tooLow(r,'d')};
-const label=L=>L.id.startsWith('leveling')?`Leveling – ${st.names[L.owner]}`:(LABEL[L.id]||L.g.h);
-const openCount=L=>L.rows.filter(r=>!done(r)).length;
+let ref=null,timer=null;
+async function push(){timer=null;try{await ref.set({checks:st.checks,lvl:{s:st.lvl},names:{s:'Deveol'},at:Date.now()});$('syncTxt').textContent='Odškrtnutia sú uložené v tvojom účte.'}catch(e){$('syncTxt').textContent='Odškrtnutia sa ukladajú len v tomto prehliadači.'}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({...st,v:3}))}catch(e){}if(ref){clearTimeout(timer);timer=setTimeout(push,700)}};
+const isOn=id=>!!(st.checks[id]&&st.checks[id].s);
+const setOn=(id,v)=>{st.checks[id]={s:!!v}};
+const minLv=r=>{const m=/\d+/.exec(r.lv||'');return m?+m[0]:0};
+const later=r=>r.k==='q'&&!isOn(r.id)&&minLv(r)>st.lvl;
+const label=L=>LABEL[L.id]||L.g.h;
+const openCount=L=>L.rows.filter(r=>!isOn(r.id)).length;
 const openRows=new Set(),openFolds=new Set();
 
-/* ---------- RIADOK ÚLOHY ---------- */
 const CHECK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-function ck(r,p){const on=isOn(r.id,p),low=tooLow(r,p)&&!on;const lab=`${esc(st.names[p])}: ${on?'hotovo':'nehotovo'}${low?` (od lvl ${minLv(r)})`:''}`;
- const inner=on||ME()||r.k==='g'?CHECK:ini(p);
- return `<button class="ck ${p}${low?' low':''}" data-id="${r.id}" data-p="${p}" aria-pressed="${on}" aria-label="${lab}" title="${lab}">${inner}</button>`}
-function chips(r,ctx){
- let h='';
- if(ctx)h+=`<span class="c lst">${esc(label(LIST_OF[r.id]))}</span>`;
- if(r.k==='g'){h+=`<span class="c">${esc(r.sl)}</span>`;if(LIST_OF[r.id].sec.id==='leveling')h+=`<span class="c ${r.o}">${esc(r.sp)}</span>`;return h}
+const ck=r=>`<button class="ck s${later(r)?' low':''}" data-id="${r.id}" aria-pressed="${isOn(r.id)}" aria-label="${esc(r.n)}">${CHECK}</button>`;
+function chips(r,ctx){let h=ctx?`<span class="c lst">${esc(label(LIST_OF[r.id]))}</span>`:'';
+ if(r.k==='g')return h+`<span class="c">${esc(r.sl)}</span>`;
  if(r.lv&&r.lv!=='—')h+=`<span class="c">lvl ${esc(r.lv)}</span>`;
  if(r.e)h+='<span class="c el">elite</span>';
- if(/nezdieľateľn/i.test(r.w||''))h+='<span class="c ns">nezdieľateľný</span>';
- const lows=['s','d'].filter(p=>tooLow(r,p)&&!isOn(r.id,p));
- if(lows.length)h+=`<span class="c low">${lows.map(p=>esc(st.names[p])).join(' a ')} od lvl ${minLv(r)}</span>`;
  return h}
-function details(r){
- if(r.k==='q')return `<div class="det">${r.t?`<p>${esc(r.t)}</p>`:''}<p><span class="k">Kde</span>${esc(r.w)}</p>${r.r?`<p><span class="k">Odmena</span>${esc(r.r)}</p>`:''}</div>`;
- return `<div class="det"><p><span class="k">Zdroj</span>${esc(r.src)}</p>${r.alt?`<p><span class="k">Poznámka</span>${esc(r.alt)}</p>`:''}</div>`}
-function taskHTML(r,ctx){
- const p=prim(r),exp=openRows.has(r.id);
- const cks=p?ck(r,p):ck(r,'s')+ck(r,'d');
- const o=p&&r.k==='q'?other(p):null;
- const mate=o?`<button class="mate ${o}" data-id="${r.id}" data-p="${o}" aria-pressed="${isOn(r.id,o)}" aria-label="${esc(st.names[o])}: ${isOn(r.id,o)?'hotovo':'ešte nie'}" title="${esc(st.names[o])}: ${isOn(r.id,o)?'hotovo':'ešte nie'} (klik prepne)">${isOn(r.id,o)?'✓ ':''}${ini(o)}</button>`:'';
- const meta=r.k==='q'?r.w:r.src;
- const icon=r.k==='g'?itemImg(r,'ti'):'';
- return `<li class="task${done(r)?' done':''}${exp?' open':''}" data-row="${r.id}"><div class="cks">${cks}</div><button class="tb" data-exp="${r.id}" aria-expanded="${exp}"><span class="tt">${icon}${esc(r.n)}</span><span class="chips">${chips(r,ctx)}</span><span class="meta">${esc(meta)}</span></button><div class="side2">${mate}<span class="exp" aria-hidden="true">▾</span></div>${exp?details(r):''}</li>`}
+const details=r=>r.k==='q'?`<div class="det">${r.t?`<p>${esc(r.t)}</p>`:''}<p><span class="k">Kde</span> ${esc(r.w)}</p>${r.r?`<p><span class="k">Odmena</span> ${esc(r.r)}</p>`:''}</div>`:`<div class="det"><p><span class="k">Zdroj</span> ${esc(r.src)}</p>${r.alt?`<p>${esc(r.alt)}</p>`:''}</div>`;
+function taskHTML(r,ctx){const x=openRows.has(r.id);
+ return `<li class="task${isOn(r.id)?' done':''}${x?' open':''}"><div class="cks">${ck(r)}</div><button class="tb" data-exp="${r.id}" aria-expanded="${x}"><span class="tt">${r.k==='g'?itemImg(r,'ti'):''}${esc(r.n)}</span><span class="chips">${chips(r,ctx)}</span><span class="meta">${esc(r.k==='q'?r.w:r.src)}</span></button><div class="side2"><span class="exp" aria-hidden="true">▾</span></div>${x?details(r):''}</li>`}
 const ul=(rows,ctx)=>`<ul class="tasks">${rows.map(r=>taskHTML(r,ctx)).join('')}</ul>`;
-function fold(key,title,rows,ctx){if(!rows.length)return'';return `<details class="fold" data-fold="${key}"${openFolds.has(key)?' open':''}><summary>${title} (${rows.length})</summary>${ul(rows,ctx)}</details>`}
+const fold=(key,title,rows)=>rows.length?`<details class="fold" data-fold="${key}"${openFolds.has(key)?' open':''}><summary>${title} (${rows.length})</summary>${ul(rows)}</details>`:'';
+const prog=(d,t,c='q',w='hotové')=>`<div class="lprog"><div class="bar ${c}"><i style="width:${t?Math.round(d/t*100):0}%"></i></div><span>${d} / ${t} ${w}</span></div>`;
+const tips=n=>n&&n.length?`<details class="tips"><summary>Tipy k tejto časti (${n.length})</summary>${n.map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('')}</details>`:'';
+const head=(cr,h,lead='')=>`<div class="lh"><div class="crumb">${cr}</div><h1>${h}</h1>${lead?`<p class="lead">${lead}</p>`:''}`;
 
-/* ---------- VÝBAVA (armory) ---------- */
-const itm=r=>(IT.rows&&IT.rows[r.id])||{i:IT.extra.unknown,q:null,real:false};
+/* ---------- VÝBAVA ---------- */
+const itm=r=>IT.rows[r.id]||{i:IT.extra.unknown,q:null};
 const qcls=r=>'q-'+(itm(r).q||'unk');
-const itemImg=(r,cls)=>`<img class="${cls} ${qcls(r)}" src="${IMG}icons/${itm(r).i}.png" alt="" loading="lazy" width="26" height="26">`;
-const SETS={s:['leveling-0','prebis-0','prebis-1'],d:['leveling-1','prebis-2','prebis-3']};
-const SETINFO={'leveling-0':['Leveling','spec-lvl'],'leveling-1':['Leveling','spec-lvl'],'prebis-0':['Enhancement','spec-enh'],'prebis-1':['Restoration','spec-resto'],'prebis-2':['Feral tank','spec-tank'],'prebis-3':['Balance','spec-balance']};
-const SLOTMAP={'Hlava':'head','Krk':'neck','Plecia':'shoulder','Plášť':'back','Hruď':'chest','Zápästie':'wrist','Ruky':'hands','Pás':'waist','Nohy':'legs','Topánky':'feet','Prsteň':'finger','Trinket':'trinket','Zbraň':'main','2H':'main','Off-hand':'off','Totem':'relic','Idol':'relic','Set':'extra'};
-const SLOTNAME={head:'Hlava',neck:'Krk',shoulder:'Plecia',back:'Plášť',chest:'Hruď',wrist:'Zápästie',hands:'Ruky',waist:'Pás',legs:'Nohy',feet:'Topánky',finger1:'Prsteň',finger2:'Prsteň',trinket1:'Trinket',trinket2:'Trinket',main:'Hlavná ruka',off:'Druhá ruka',relic:'Relikvia'};
+const ico=r=>img('icons/'+itm(r).i);
+const itemImg=(r,c)=>`<img class="${c} ${qcls(r)}" src="${ico(r)}" alt="" width="26" height="26">`;
+const SETS={'prebis-0':['Elemental','spec-ele'],'prebis-1':['Enhancement','spec-enh'],'prebis-2':['Restoration','spec-resto'],'leveling-0':['Leveling','spec-lvl']};
+const SLOTMAP={'Hlava':'head','Krk':'neck','Plecia':'shoulder','Plášť':'back','Hruď':'chest','Zápästie':'wrist','Ruky':'hands','Pás':'waist','Nohy':'legs','Topánky':'feet','Prsteň':'finger','Trinket':'trinket','Zbraň':'main','2H':'main','Off-hand':'off','Totem':'relic','Set':'extra'};
+const SLOTNAME={head:'Hlava',neck:'Krk',shoulder:'Plecia',back:'Plášť',chest:'Hruď',wrist:'Zápästie',hands:'Ruky',waist:'Pás',legs:'Nohy',feet:'Topánky',finger1:'Prsteň',finger2:'Prsteň',trinket1:'Trinket',trinket2:'Trinket',main:'Hlavná ruka',off:'Druhá ruka',relic:'Totem'};
 const LEFT=['head','neck','shoulder','back','chest','wrist'],RIGHT=['hands','waist','legs','feet','finger1','finger2','trinket1','trinket2'],BOTTOM=['main','off','relic'];
-const TEX={finger1:'finger',finger2:'finger',trinket1:'trinket',trinket2:'trinket'};
-function buckets(L){
- const b={extra:[]},cnt={finger:0,trinket:0};
- for(const r of L.rows){
-  const m=/^(.*?)\s*(?:(\d)|\(.*\))?\s*$/.exec(r.sl);const base=SLOTMAP[m[1].trim()]||'extra';let key=base;
-  if(base==='finger'||base==='trinket')key=base+(m[2]||String(1+(cnt[base]++%2)));
-  (b[key]=b[key]||[]).push(r)}
+function buckets(L){const b={extra:[]},cnt={finger:0,trinket:0};
+ for(const r of L.rows){const m=/^(.*?)\s*(?:(\d)|\(.*\))?\s*$/.exec(r.sl);let key=SLOTMAP[m[1].trim()]||'extra';
+  if(key==='finger'||key==='trinket')key+=(m[2]||String(1+(cnt[key]++%2)));(b[key]=b[key]||[]).push(r)}
  return b}
-function slotHTML(p,key,rows,side){
- const tex=`${IMG}slots/${TEX[key]||key}.png`;
- if(!rows||!rows.length)return `<div class="sl empty" title="${SLOTNAME[key]}: nič v pláne"><span class="ico"><img src="${tex}" alt="" width="48" height="48"></span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">—</span></span></div>`;
- const open=rows.filter(r=>!isOn(r.id,p)),show=open[0]||rows[rows.length-1],have=!open.length;
- const lab=`${SLOTNAME[key]}: ${show.n}${have?' – mám':''}${rows.length>1?` (+${rows.length-1} ďalšie)`:''}`;
- return `<button class="sl ${qcls(show)}${have?' have':''}" data-slot="${key}" aria-label="${esc(lab)}" title="${esc(lab)}"><span class="ico"><img src="${IMG}icons/${itm(show).i}.png" alt="" width="48" height="48" loading="lazy"><i class="chk">✓</i>${rows.length>1?`<b class="more">+${rows.length-1}</b>`:''}</span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">${esc(show.n)}</span><span class="isrc">${esc(show.src)}</span></span></button>`}
-function viewArmory(p){
- const setId=SETS[p].includes(st.armSet[p])?st.armSet[p]:SETS[p][0];const L=LISTS.find(x=>x.id===setId);
- const b=buckets(L),rows=L.rows,have=rows.filter(r=>isOn(r.id,p)).length;
- const [sname,sicon]=SETINFO[setId];const lv=lvlOf(p);
- const tabs=SETS[p].map(id=>{const X=LISTS.find(x=>x.id===id),[n,ic]=SETINFO[id],h=X.rows.filter(r=>isOn(r.id,p)).length;
-  return `<button data-set="${id}" aria-pressed="${id===setId}"><img src="${IMG}icons/${IT.extra[ic]}.png" alt="">${n} <span class="n">${h}/${X.rows.length}</span></button>`}).join('');
- let h=`<div class="lh"><div class="crumb">Výbava</div><h1>${esc(st.names[p])}</h1><div class="ahead"><div class="seg" role="group" aria-label="Sada">${tabs}</div><div class="seg" role="group" aria-label="Zobrazenie"><button data-armmode="doll" aria-pressed="${st.armMode!=='list'}">Postava</button><button data-armmode="list" aria-pressed="${st.armMode==='list'}">Zoznam</button></div></div>`;
- const cmp=L.sec.id==='prebis'?CMP.find(c=>c.h===L.g.h):null,notes=L.sec.notes||[];
- if(notes.length)h+=`<details class="tips"><summary>Tipy k tejto časti (${notes.length})</summary>${notes.map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('')}</details>`;
- if(cmp)h+=`<div class="hrow"><button class="btn ghost small" data-cmp="${esc(cmp.id)}">Porovnať 4 zdroje pre ${esc(sname)}</button></div>`;
- h+='</div>';
- if(st.armMode==='list'){
-  const open=rows.filter(r=>!isOn(r.id,p)),dn=rows.filter(r=>isOn(r.id,p));
-  return h+progHTML(dn.length,rows.length,p)+(open.length?ul(open):`<div class="tasks"><div class="empty"><b>Všetko máš ✓</b></div></div>`)+fold(setId+':done','Mám',dn)}
- const extras=(b.extra||[]).map(r=>`<button class="sl ${qcls(r)}${isOn(r.id,p)?' have':''}" data-slot="extra" data-row="${r.id}"><span class="ico"><img src="${IMG}icons/${itm(r).i}.png" alt="" width="36" height="36"><i class="chk">✓</i></span><span><span class="slab">${esc(r.sl)}</span><span class="inm">${esc(r.n)}</span></span></button>`).join('');
- h+=`<div class="arm ${p}"><div class="col l">${LEFT.map(k=>slotHTML(p,k,b[k])).join('')}</div>
- <div class="center"><div class="emb"><img src="${IMG}icons/${IT.extra['class-'+p]}.png" alt="${p==='s'?'Shaman':'Druid'}"></div><div class="cname">${esc(st.names[p])}</div><div class="csub">${lv?`Level ${lv} · `:''}${p==='s'?'Orc Shaman':'Druid'} · Horde</div>
- <div class="cspec"><img src="${IMG}icons/${IT.extra[sicon]}.png" alt="">${sname}</div>${progHTML(have,rows.length,p).replace('hotové','mám')}${extras?`<div class="extras">${extras}</div>`:''}</div>
- <div class="col r">${RIGHT.map(k=>slotHTML(p,k,b[k])).join('')}</div>
- <div class="col b">${BOTTOM.map(k=>slotHTML(p,k,b[k])).join('')}</div></div>
- <p class="hint" style="margin-top:10px">Klikni na slot – uvidíš všetky kusy v pláne a odkiaľ sú. Sivá ikona = ešte nemáš, ✓ = máš. Ikony bez kvality (sivý rámik) sú ilustračné: item je nový vo WoW Forever.</p>`;
- return h}
+function slotHTML(key,rows){
+ if(!rows||!rows.length)return `<div class="sl empty"><span class="ico"><img src="${img('slots/'+key.replace(/\d/,''))}" alt="" width="48" height="48"></span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">—</span></span></div>`;
+ const open=rows.filter(r=>!isOn(r.id)),show=open[0]||rows[rows.length-1],have=!open.length;
+ return `<button class="sl ${qcls(show)}${have?' have':''}" data-slot="${key}" aria-label="${esc(SLOTNAME[key]+': '+show.n+(have?', mám':''))}"><span class="ico"><img src="${ico(show)}" alt="" width="48" height="48"><i class="chk">✓</i>${rows.length>1?`<b class="more">+${rows.length-1}</b>`:''}</span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">${esc(show.n)}</span><span class="isrc">${esc(show.src)}</span></span></button>`}
+const setList=()=>LISTS.find(x=>x.id===(SETS[st.armSet]?st.armSet:'prebis-0'));
+function viewArmory(){
+ const L=setList(),b=buckets(L),rows=L.rows,have=rows.filter(r=>isOn(r.id)).length,[sn,si]=SETS[L.id];
+ const tabs=Object.entries(SETS).map(([id,[n,ic]])=>`<button data-set="${id}" aria-pressed="${id===L.id}"><img src="${img('icons/'+IT.extra[ic])}" alt="">${n}</button>`).join('');
+ const cmp=L.sec.id==='prebis'&&CMP.find(c=>c.h===L.g.h);
+ let h=head('Výbava','Deveol')+`<div class="ahead"><div class="seg" role="group" aria-label="Sada">${tabs}</div><div class="seg" role="group" aria-label="Zobrazenie"><button data-armmode="doll" aria-pressed="${st.armMode!=='list'}">Postava</button><button data-armmode="list" aria-pressed="${st.armMode==='list'}">Zoznam</button></div></div>${tips(L.sec.notes)}${cmp?`<div class="hrow"><button class="btn ghost small" data-cmp="${cmp.id}">Porovnať zdroje</button></div>`:''}</div>`;
+ if(st.armMode==='list'){const open=rows.filter(r=>!isOn(r.id));return h+prog(have,rows.length,'s','mám')+(open.length?ul(open):'<div class="tasks"><div class="empty"><b>Všetko máš</b></div></div>')+fold(L.id+':done','Mám',rows.filter(r=>isOn(r.id)))}
+ const extras=(b.extra||[]).map(r=>`<button class="sl ${qcls(r)}${isOn(r.id)?' have':''}" data-slot="extra" data-row="${r.id}"><span class="ico"><img src="${ico(r)}" alt="" width="36" height="36"><i class="chk">✓</i></span><span><span class="slab">${esc(r.sl)}</span><span class="inm">${esc(r.n)}</span></span></button>`).join('');
+ return h+`<div class="arm s"><div class="col l">${LEFT.map(k=>slotHTML(k,b[k])).join('')}</div>
+ <div class="center"><div class="emb"><img src="${img('icons/classicon_shaman')}" alt=""></div><div class="cname">Deveol</div><div class="csub">Level ${st.lvl} · Orc Shaman · Horde</div><div class="cspec"><img src="${img('icons/'+IT.extra[si])}" alt="">${sn}</div>${prog(have,rows.length,'s','mám')}${extras?`<div class="extras">${extras}</div>`:''}</div>
+ <div class="col r">${RIGHT.map(k=>slotHTML(k,b[k])).join('')}</div><div class="col b">${BOTTOM.map(k=>slotHTML(k,b[k])).join('')}</div></div>
+ <p class="hint">Klikni na slot a uvidíš zdroj aj náhradu. Sivý rámik má ilustračnú ikonu, lebo predmet je nový vo WoW Forever.</p>`}
 let slotOpen=null;
-function slotDialog(){
- if(!slotOpen)return;const {p,key,rowId}=slotOpen;const L=LISTS.find(x=>x.id===st.armSet[p])||LISTS.find(x=>x.id===SETS[p][0]);
- const rows=rowId?ROWS.filter(r=>r.id===rowId):(buckets(L)[key]||[]);
- $('itemSlot').textContent=`${key==='extra'?'Ďalšie':SLOTNAME[key]} · ${SETINFO[L.id][0]} · ${st.names[p]}`;
- $('itemBody').innerHTML=rows.map(r=>{const it=itm(r),hv=isOn(r.id,p);
-  return `<div class="itm ${qcls(r)}"><span class="ico"><img src="${IMG}icons/${it.i}.png" alt="" width="56" height="56"></span><div><b class="inm">${esc(r.n)}</b><span class="isrc">${esc(r.sl)}${it.q?` · ${it.q}`:''}</span><p>${esc(r.src)}</p>${r.alt?`<p class="hint">${esc(r.alt)}</p>`:''}${it.real?'':'<p class="hint">Ilustračná ikona – item je nový vo WoW Forever a v Classic databáze nie je.</p>'}
-  <div class="btns"><button class="btn${hv?'':' ghost'}" data-have="${r.id}" aria-pressed="${hv}">${hv?'✓ Mám':'Označiť: mám'}</button>${it.real&&it.id?`<a class="btn ghost" href="https://www.wowhead.com/classic/item=${it.id}" target="_blank" rel="noopener">Wowhead ↗</a>`:''}</div></div></div>`}).join('');
-}
-/* ---------- PATCH NOVINKY ---------- */
-/* erby do noviniek: štít vo farbe povolania (shaman blesk, druid stopy pazúrov) a malá značka buff ▲ / nerf ▼ */
-function face(cls,mood){
- const nerf=mood==='nerf',s=cls==='s';
- const c=s?'#4ea2f2':'#ff8f2e',g1=s?'#16324f':'#40220a',g2=s?'#081626':'#1c0e03',gid='g'+cls;
- const glyph=s
-  ?`<path d="M36 14 23 34h8l-4 15 14-21h-8l3-14z" fill="#d6e9ff" stroke="${c}" stroke-width="1" stroke-linejoin="round"/>`
-  :`<g fill="#ffd9b0"><path d="M29 15c1.6 0 2 1 1.6 2.4L24 45c-.5 1.4-2.4 1-2.2-.4L26.6 17c.3-1.3 1.2-2 2.4-2z"/><path d="M37 16c1.6 0 2 1 1.6 2.4L31.4 48c-.5 1.4-2.4 1-2.2-.4L34.6 18c.3-1.3 1.2-2 2.4-2z"/><path d="M45 18c1.6 0 2 1 1.6 2.4L39.6 46c-.5 1.4-2.4 1-2.2-.4L42.6 20c.3-1.3 1.2-2 2.4-2z"/></g>`;
- const bc=nerf?'#e0413a':'#7fbf3f';
- const badge=`<circle cx="52" cy="52" r="10" fill="#140c09" stroke="${bc}" stroke-width="2"/><path d="${nerf?'M47 49h10l-5 7z':'M47 55h10l-5-7z'}" fill="${bc}"/>`;
- return `<svg class="face ${nerf?'nerf':'buff'} ${s?'sham':'druid'}" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${g1}"/><stop offset="1" stop-color="${g2}"/></linearGradient></defs><path d="M32 4 54 11v19c0 15-9 25-22 30C19 55 10 45 10 30V11z" fill="url(#${gid})" stroke="${c}" stroke-width="2"/><path d="M32 9 49 14.5V30c0 12-7 20.5-17 24.6C22 50.5 15 42 15 30V14.5z" fill="none" stroke="${c}" stroke-opacity=".3"/>${glyph}${badge}</svg>`}
-const CLSN={s:'Shaman',d:'Druid'};
-function newsHTML(){
- const un=NEWS.filter(n=>!st.seen.includes(n.id)).sort((a,b)=>b.date.localeCompare(a.date));if(!un.length)return'';
- const show=newsAll?un:un.slice(0,2);
- return `<section class="news" aria-label="Patch novinky">${show.map(n=>{const d=n.date.split('-');
-  return `<article class="nw ${n.mood}">${face(n.cls,n.mood)}<div><span class="say">${n.mood==='nerf'?'Nerf… ':'Buff! '}${esc(st.names[n.cls])} (${CLSN[n.cls]}${n.spec?' – '+esc(n.spec):''})</span><b class="t">${esc(n.title)}</b><ul>${n.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul><span class="meta">${+d[2]}. ${+d[1]}. ${d[0]} · <a href="${esc(n.src)}" target="_blank" rel="noopener">Blizzard hotfixy ↗</a></span></div><button class="btn ghost small x" data-seen="${esc(n.id)}">Prečítané</button></article>`}).join('')}${un.length>show.length?`<button class="btn ghost small newsmore" data-newsall>Ďalšie novinky (${un.length-show.length})</button>`:''}</section>`}
-function loadNews(){fetch((location.protocol.startsWith('http')?'':ONLINE)+'data/news.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items)){NEWS=j.items;if(st.list==='next')render()}}).catch(()=>{})}
-/* ---------- POHĽADY ---------- */
-function progHTML(dn,tot,cls){const pc=tot?Math.round(dn/tot*100):0;return `<div class="lprog"><div class="bar ${cls}"><i style="width:${pc}%"></i></div><span>${dn} / ${tot} hotové</span></div>`}
-function nextQuests(){const out=[];for(const L of LISTS){if(!PATH.includes(L.sec.id))continue;for(const r of L.rows)if(!done(r)&&!later(r))out.push(r)}return out}
-function splitRows(){return ROWS.filter(r=>r.k==='q'&&isOn(r.id,'s')!==isOn(r.id,'d'))}
-function viewNext(){
- const me=ME(),items=nextQuests(),cur=items[0]?LIST_OF[items[0].id]:null;
- let h=`<div class="lh"><div class="crumb">Prehľad</div><h1>Na rade${me?` pre ${esc(st.names[me])}`:''}</h1>`;
- if(me)h+=`<p class="lead">Veľký krúžok = tvoje odškrtnutie. Bublina <b>${ini(other(me))}</b> vpravo = ${esc(st.names[other(me)])} – klikni, ak to má hotové.${lvlOf(me)?'':' Zadaj hore svoj level a úlohy, na ktoré ešte nemáš, sa odložia do „Neskôr“.'}</p>`;
- h+='</div>'+newsHTML();
- if(!items.length)return h+`<div class="empty"><b>Questy v pláne sú hotové</b>Pokračujte gearom a Leatherworkingom v zoznamoch vľavo.</div>`;
- const curRows=cur.rows.filter(r=>!done(r)&&!later(r));const dn=cur.rows.filter(done).length;
- h+=`<div class="cur"><div class="crumb">Aktuálny krok</div><h2>${esc(label(cur))}</h2>${progHTML(dn,cur.rows.length,'q')}</div>`;
- h+=ul(curRows.slice(0,8));
- if(curRows.length>8)h+=`<button class="nextl" data-go="${cur.id}"><div><span>Celý krok</span><b>${esc(label(cur))}</b></div><span>ešte ${curRows.length-8} →</span></button>`;
- const after=items.filter(r=>LIST_OF[r.id]!==cur).slice(0,5);
- if(after.length)h+=`<div class="sub"><span>Potom</span></div>`+ul(after,true);
- const split=splitRows();
- if(split.length)h+=`<div class="sub"><span>Rozbehnuté – má len jeden</span><button class="btn ghost small" data-go="split">Všetky (${split.length})</button></div>`+ul(split.slice(0,3),true);
- return h}
-function viewSplit(){
- const rows=splitRows();
- const h=`<div class="lh"><div class="crumb">Prehľad</div><h1>Rozbehnuté</h1><p class="lead">Questy, ktoré má hotové len jeden z vás – oplatí sa ich dobehnúť spolu.</p></div>`;
- return h+(rows.length?ul(rows,true):`<div class="tasks"><div class="empty"><b>Idete spolu</b>Nič rozbehnuté.</div></div>`)}
-function viewList(L){
- const s=L.sec,rows=L.rows;
- const open=rows.filter(r=>!done(r)&&!later(r)),lat=rows.filter(later),dn=rows.filter(done);
- const notes=(s.notes||[]);
- const cmp=s.id==='prebis'?CMP.find(c=>c.h===L.g.h):null;
- let h=`<div class="lh"><div class="crumb">${esc(s.h)}</div><h1>${esc(label(L))}</h1>${progHTML(dn.length,rows.length,L.owner||'q')}${s.lead?`<p class="lead">${esc(s.lead)}</p>`:''}`;
- if(notes.length)h+=`<details class="tips"><summary>Tipy k tejto časti (${notes.length})</summary>${notes.map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('')}</details>`;
- if(cmp)h+=`<div class="hrow"><button class="btn ghost small" data-cmp="${esc(cmp.id)}">Porovnať 4 zdroje pre tento spec</button></div>`;
- h+='</div>';
- h+=open.length?ul(open):`<div class="tasks"><div class="empty"><b>Hotovo ✓</b>${lat.length?'Zvyšok čaká na vyšší level.':'Celý zoznam je odškrtnutý.'}</div></div>`;
- h+=fold(L.id+':later','Neskôr – na vyšší level',lat);
- h+=fold(L.id+':done','Hotové',dn);
- const i=LISTS.indexOf(L);const nx=LISTS.slice(i+1).find(x=>openCount(x)>0);
- if(nx)h+=`<button class="nextl" data-go="${nx.id}"><div><span>Ďalší zoznam</span><b>${esc(label(nx))}</b></div><span>${openCount(nx)} úloh →</span></button>`;
- return h}
+function slotDialog(){if(!slotOpen)return;const L=setList(),{key,rowId}=slotOpen,rows=rowId?ROWS.filter(r=>r.id===rowId):buckets(L)[key]||[];
+ $('itemSlot').textContent=`${SLOTNAME[key]||'Ďalšie'} · ${SETS[L.id][0]}`;
+ $('itemBody').innerHTML=rows.map(r=>{const it=itm(r),hv=isOn(r.id);return `<div class="itm ${qcls(r)}"><span class="ico"><img src="${ico(r)}" alt="" width="56" height="56"></span><div><b class="inm">${esc(r.n)}</b><p>${esc(r.src)}</p>${r.alt?`<p class="hint">${esc(r.alt)}</p>`:''}<div class="btns"><button class="btn${hv?'':' ghost'}" data-have="${r.id}" aria-pressed="${hv}">${hv?'✓ Mám':'Označiť: mám'}</button>${it.id?`<a class="btn ghost" href="https://www.wowhead.com/classic/item=${it.id}" target="_blank" rel="noopener">Wowhead (Classic)</a>`:''}</div></div></div>`}).join('')}
 
-function sideHTML(){
- const cur=st.list;const nq=nextQuests().length,sp=splitRows().length;
- const item=(id,ic,name,ct,extra='')=>`<button class="li${extra}" data-go="${id}" aria-current="${cur===id}"><span class="ic">${ic}</span><span class="nm">${esc(name)}</span>${ct}</button>`;
- let h=item('next','⚑','Na rade',nq?`<span class="ct hot">${nq}</span>`:'<span class="ct ok">✓</span>')+item('split','⇄','Rozbehnuté',sp?`<span class="ct">${sp}</span>`:'');
- for(const [title,secs] of NAV){h+=`<h3>${title}</h3>`;
-  if(title==='Gear'){for(const p of ['s','d']){const n=ROWS.filter(r=>r.k==='g'&&r.o===p&&!isOn(r.id,p)).length;
-    h+=item('arm-'+p,`<img src="${IMG}icons/${IT.extra['class-'+p]}.png" alt="" style="width:18px;height:18px;border-radius:4px">`,`Výbava – ${st.names[p]}`,n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>')}continue}
-  for(const L of LISTS.filter(x=>secs.includes(x.sec.id))){const n=openCount(L);
-   h+=item(L.id,`<span class="dot ${L.owner||''}"></span>`,label(L),n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>',n?'':' isdone')}}
- return h}
-function partyHTML(){
- return ['s','d'].map(p=>{let tot=0,dn=0;for(const [id,pp] of PAIRS)if(pp===p){tot++;if(isOn(id,p))dn++}const pc=tot?Math.round(dn/tot*100):0;
-  return `<div class="pc ${p}${ME()===p?' me':''}"><span class="av">${ini(p)}</span><span class="nm">${esc(st.names[p])}<em>${p==='s'?'shaman':'druid'}</em></span><label class="lv"><span>lvl</span><input type="number" min="1" max="60" inputmode="numeric" data-lvl="${p}" placeholder="?" value="${esc(st.lvl[p]||'')}" aria-label="Level ${esc(st.names[p])}"></label><div class="pb"><div class="bar"><i style="width:${pc}%"></i></div>${dn}/${tot}</div></div>`}).join('')}
+/* ---------- TALENTY, GOLD, CLASSY ---------- */
+const TR=['Elemental','Enhancement','Restoration'];
+const sbar=s=>`<div class="sbar" aria-hidden="true">${s.split('/').map((n,i)=>`<i class="t${i}" style="flex:${n}"></i>`).join('')}</div>`;
+const build=(h,s,t,sub='')=>`<div class="card"><h3>${esc(h)}</h3><div class="split">${s.replace(/\//g,' / ')}</div>${sbar(s)}${t.map(x=>{const m=/^(.+? \d+): ?(.*)$/.exec(x);return m?`<p class="tree"><b>${esc(m[1])}</b><br>${esc(m[2])}</p>`:`<p class="tree">${esc(x)}</p>`}).join('')}${sub?`<p class="hint">${sub}</p>`:''}</div>`;
+function viewTal(){return head('Elemental','Talenty','Na dungeony, sólo a farmenie ostaň pri 33/7/11. Respec rob až pred raidom.')+`</div><div class="grid">
+ ${build('Teraz: dungeony, sólo, farmenie','33/7/11',['Elemental 33: Convection 5, Concussion 5, Elemental Alacrity 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2, Eye of the Storm 3, Earthbound 1, Call of Thunder 1, Lightning Overload 3, Elemental Fury 5, Lightning Mastery 1','Enhancement 7: Thundering Strikes 5, Ancestral Knowledge 2','Restoration 11: Tidal Focus 5, Mindfulness 3, Totemic Focus 2, Water Shield 1'])}
+ ${build('Raid s Water Shieldom','31/9/11',['Elemental 31: ako 33/7/11, ale bez Earthbound a Trial by Fire len 1','Enhancement 9: Thundering Strikes 5, Ancestral Knowledge 4','Restoration 11: bez zmeny'],'Tvoj pôvodný plán na raid. Presné rozdelenie je dopočítané.')}
+ ${build('Raid podľa Timesaveru','32/11/8',SPECS['shaman/elemental'].b[0][2],'Od 16. 12. ho Timesaver odporúča pre raid aj dungeony. Namiesto Water Shieldu má Shamanistic Focus (shocky o 45 % lacnejšie).')}
+ ${build('Raid bez Resto shamana','31/4/16',['Restoration 16: Mana Tide Totem, Totemic Focus 5, Water Shield 1','Pre skupinu casterov, ktorej nemá kto dať Mana Tide.'])}</div>
+ <div class="card full"><h3>Na čo myslieť</h3><p><b>Hit cap na raid bossov je 17 %.</b> Tidal Focus dá 5 %, z gearu potrebuješ 12 %.</p><p><b>31/9/11 alebo 32/11/8?</b> Zdroje sa nezhodujú a porovnanie DPS chýba. Ak ti dochádza mana medzi pullmi, nechaj si Water Shield.</p><p><b>Nebrať:</b> Reverberation, Elemental Devastation, Elemental Warding.</p></div>
+ <div class="hrow"><button class="btn ghost small" data-go="spec:shaman/enhancement">Enhancement build</button><button class="btn ghost small" data-go="spec:shaman/restoration">Restoration build</button></div>`}
+const GF=[['all','Všetko'],['me','Pre mňa'],['moby','Moby'],['dungeon','Sólo dungeony'],['skupina','Skupina'],['týždenne','Týždenne'],['výroba','Výroba'],['iná profesia','Iná profesia']];
+function farm(f){const c={test:'<span class="c good">odmerané hráčom</span>',odhad:'<span class="c">odhad z dropov</span>',classic:'<span class="c low">len z Classicu</span>'}[f.c]||'';
+ return `<article class="card farm"><div class="gh"><h3>${esc(f.n)}</h3><span class="gph">${f.g?`${f.g} g<small>/h</small>`:`<small>${c?'bez čísla':esc(f.c)}</small>`}</span></div><div class="chips"><span class="c s">${esc(f.sp)}</span><span class="c">lvl ${esc(f.lv)}</span>${c}${f.me?'<span class="c me">pre mňa</span>':''}</div><p><b>${esc(f.w)}</b></p><p>${esc(f.how)}</p>${f.earn?`<p><span class="k">Zisk</span> ${esc(f.earn)}</p>`:''}${f.need?`<p><span class="k">Treba</span> ${esc(f.need)}</p>`:''}${f.warn?`<p><span class="k">Pozor</span> ${esc(f.warn)}</p>`:''}${f.way?`<button class="way" data-way="/way ${esc(f.way)}">/way ${esc(f.way)}</button>`:''}<p class="hint"><a href="${f.src}" target="_blank" rel="noopener">Zdroj</a></p></article>`}
+function viewGold(){const a=GOLD.filter(f=>st.gf==='all'||(st.gf==='me'?f.me:f.ty===st.gf)),r=f=>(f.ty==='iná profesia'?-1000:0)+(f.g||0);a.sort((x,y)=>r(y)-r(x));
+ return head('Shaman na 60','Gold farmy','Čísla sú odhady za hodinu, nie sľub. Pri každej farme vidíš, či ju niekto odmeral.')+`</div><div class="cur"><h2>Začni týmto</h2><ul class="start"><li><b>Elitní čierni dragonkini</b> v Burning Steppes. Hodia sa pre Elemental aj Skinning a sú odmerané.</li><li><b>Týždenný quest od Pix Xizzix</b>. 10 až 100 g a popri tom prebis z dungeonov.</li><li><b>Blue Dragonscale Helm</b>. Prvý pre seba, ďalšie na predaj.</li></ul></div>
+ <div class="fil" role="group" aria-label="Filter">${GF.map(([k,n])=>`<button data-gf="${k}" aria-pressed="${st.gf===k}">${n}</button>`).join('')}</div><div class="grid">${a.map(farm).join('')}</div>
+ <div class="card full"><p>Do jedného dungeonu sa dá vojsť najviac 5-krát za hodinu, preto striedaj dva.</p><p>Odhady z WarcraftMaps rátajú s cenami EU PvP Horde, ostatné prevažne s US Alliance. Pred farmou pozri svoj AH.</p></div>`}
+function viewCls(){return head('WoW Forever','Všetky classy','Deväť class, 27 specov. V každom nájdeš talenty, poradie statov a prebis pre Hordu.')+`</div><div class="grid">${Object.entries(CLS).map(([c,[n,col,sp]])=>`<section class="card cls" style="--cc:${col}"><h2><img src="${img('icons/classicon_'+c)}" alt="">${n}</h2>${sp.map(s=>`<button class="sp" data-go="spec:${c}/${slug(s)}">${s}<span>${SPECS[c+'/'+slug(s)].b[0][1]}</span></button>`).join('')}</section>`).join('')}</div>`}
+function viewSpec(k){const o=SPECS[k],[c,s]=k.split('/'),[cn,col,sp]=CLS[c],sn=sp.find(x=>slug(x)===s);
+ return `<div class="lh"><div class="crumb">${cn}</div><h1>${sn}</h1></div><div class="fil" role="group" aria-label="Spec">${sp.map(x=>`<button data-go="spec:${c}/${slug(x)}" aria-pressed="${x===sn}">${x}</button>`).join('')}<button data-go="cls">Všetky classy</button></div>
+ <div class="card full"><h3>Poradie statov</h3><p>${esc(o.st)}</p></div>
+ <div class="grid">${o.b.map(([kd,sp2,t,d])=>build(kd,sp2,t,'Overené '+esc(d.replace(/ (\w{3}) /,(m,x)=>'. '+({Nov:11,Dec:12}[x]||x)+'. ')))).join('')}</div>
+ <div class="card full"><h3>Prebis pre Hordu</h3><table class="gt"><thead><tr><th>Slot</th><th>Najlepší kus</th><th>Náhrada</th></tr></thead><tbody>${o.r.map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b><small>${esc(r[2])}</small></td><td><small>${esc(r[3])}</small></td></tr>`).join('')}</tbody></table></div>
+ <p class="hint">Zdroj: <a href="https://timesaver.gg/tools/wow-forever/bis/${k}" target="_blank" rel="noopener">Timesaver – gear</a>, <a href="https://timesaver.gg/guides/wow-forever/${k}/talents" target="_blank" rel="noopener">talenty</a>. Jeden zdroj, bez porovnania s inými.</p>`}
 
+/* ---------- NA RADE + ZOZNAMY ---------- */
+function newsHTML(){const un=NEWS.filter(n=>!st.seen.includes(n.id)).slice(0,2);
+ return un.length?`<section class="news" aria-label="Novinky">${un.map(n=>{const d=n.date.split('-');return `<article class="nw ${n.mood}"><img src="${img('icons/classicon_shaman')}" alt="" width="44" height="44" style="border-radius:4px"><div><span class="say">${n.mood==='nerf'?'Nerf':'Buff'}${n.spec?': '+esc(n.spec):''}</span><b class="t">${esc(n.title)}</b><ul>${n.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul><span class="meta">${+d[2]}. ${+d[1]}. ${d[0]} · <a href="${esc(n.src)}" target="_blank" rel="noopener">Blizzard</a></span></div><button class="btn ghost small x" data-seen="${esc(n.id)}">Prečítané</button></article>`}).join('')}</section>`:''}
+const nextQ=()=>QL.filter(L=>['talenty','dalej'].includes(L.sec.id)).flatMap(L=>L.rows).filter(r=>!isOn(r.id)&&!later(r));
+function viewNext(){const gear=LISTS.find(L=>L.id==='prebis-0'),miss=gear.rows.filter(r=>!isOn(r.id)),q=nextQ();
+ return head('Prehľad','Na rade')+`</div>${newsHTML()}<div class="cur"><div class="crumb">Elemental</div><h2>Prebis na 60</h2>${prog(gear.rows.length-miss.length,gear.rows.length,'q','mám')}</div>${miss.length?ul(miss.slice(0,5)):''}<button class="nextl" data-go="arm"><b>Celá výbava</b><span>→</span></button>
+ <div class="sub"><span>Úlohy a questy</span></div>${q.length?ul(q.slice(0,6),true):'<div class="tasks"><div class="empty"><b>Všetko hotové</b></div></div>'}
+ <button class="nextl" data-go="gold"><b>Kde zarobiť gold</b><span>→</span></button>`}
+function viewList(L){const s=L.sec,open=L.rows.filter(r=>!isOn(r.id)&&!later(r)),dn=L.rows.filter(r=>isOn(r.id));
+ return head(esc(s.h),esc(label(L)),esc(s.lead))+prog(dn.length,L.rows.length)+tips(s.notes)+'</div>'+(open.length?ul(open):'<div class="tasks"><div class="empty"><b>Hotovo</b></div></div>')+fold(L.id+':later','Neskôr, na vyšší level',L.rows.filter(later))+fold(L.id+':done','Hotové',dn)}
+function sideHTML(){const cur=st.list,ic=n=>`<img src="${img('icons/'+n)}" alt="" style="width:18px;height:18px;border-radius:4px">`;
+ const it=(id,i,n,c='',on=cur===id)=>`<button class="li" data-go="${id}" aria-current="${on}"><span class="ic">${i}</span><span class="nm">${esc(n)}</span>${c}</button>`;
+ const ct=n=>n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>';
+ let h=it('next',ic('inv_bannerpvp_01'),'Na rade')+it('arm',ic('classicon_shaman'),'Výbava',ct(openCount(LISTS.find(L=>L.id==='prebis-0'))))+it('tal',ic(IT.extra['spec-ele']),'Talenty')+it('gold',ic('inv_misc_coin_02'),'Gold farmy')+it('cls',ic(IT.extra['spec-lvl']),'Všetky classy','',cur==='cls'||cur.startsWith('spec:'));
+ for(const [t,secs] of NAV)h+=`<h3>${t}</h3>`+secs.flatMap(x=>QL.filter(L=>L.sec.id===x)).map(L=>it(L.id,'<span class="dot"></span>',label(L),ct(openCount(L)))).join('');
+ return h}
 function render(){
- const GL=LISTS.find(x=>x.id===st.list);if(GL&&GL.owner){st.armSet[GL.owner]=GL.id;st.list='arm-'+GL.owner}
- const isArm=st.list==='arm-s'||st.list==='arm-d';
- if(st.list!=='next'&&st.list!=='split'&&!isArm&&!LISTS.find(L=>L.id===st.list))st.list='next';
- const L=LISTS.find(x=>x.id===st.list);
- $('view').innerHTML=st.list==='next'?viewNext():st.list==='split'?viewSplit():isArm?viewArmory(st.list.slice(4)):viewList(L);
- $('view').classList.toggle('wide',isArm);
+ const L=QL.find(x=>x.id===st.list),sp=/^spec:(.+)$/.exec(st.list||'');
+ const V={next:viewNext,arm:viewArmory,tal:viewTal,gold:viewGold,cls:viewCls};
+ if(!V[st.list]&&!L&&!(sp&&SPECS[sp[1]]))st.list='next';
+ $('view').innerHTML=V[st.list]?V[st.list]():L?viewList(L):viewSpec(sp[1]);
+ $('view').classList.toggle('wide',!L&&st.list!=='next');
  if($('itemDlg').open)slotDialog();
  $('side').innerHTML=sideHTML();
- const fa=document.activeElement;
- if(!(fa&&fa.dataset&&fa.dataset.lvl))$('party').innerHTML=partyHTML();
- else{const tmp=document.createElement('div');tmp.innerHTML=partyHTML();$('party').querySelectorAll('.pb').forEach((x,i)=>x.innerHTML=tmp.querySelectorAll('.pb')[i].innerHTML)}
- document.querySelectorAll('.who-s').forEach(x=>x.textContent=st.names.s);document.querySelectorAll('.who-d').forEach(x=>x.textContent=st.names.d);
- for(const p of ['s','d']){$('me').querySelector(`option[value="${p}"]`).textContent=st.names[p];if(document.activeElement!==$('nm-'+p))$('nm-'+p).value=st.names[p]}
- $('me').value=ME()||'';
- document.title=`${L?label(L):isArm?'Výbava – '+st.names[st.list.slice(4)]:(st.list==='next'?'Na rade':'Rozbehnuté')} · Duo plán`;
+ const d=ROWS.filter(r=>isOn(r.id)).length,t=ROWS.length;
+ if(!(document.activeElement&&document.activeElement.id==='lvl'))$('party').innerHTML=`<div class="pc s"><span class="av">De</span><span class="nm">Deveol</span><label class="lv"><span>lvl</span><input id="lvl" type="number" min="1" max="60" inputmode="numeric" value="${st.lvl}" aria-label="Level"></label><div class="pb"><div class="bar"><i style="width:${Math.round(d/t*100)}%"></i></div>${d}/${t}</div></div>`;
 }
 
 /* ---------- AKCIE ---------- */
 let undo=null,toastT=null;
-function toast(msg,undoFn){$('toastTxt').textContent=msg;undo=undoFn||null;$('toastUndo').hidden=!undoFn;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),4200)}
-$('toastUndo').addEventListener('click',()=>{if(undo){undo();undo=null}$('toast').classList.remove('on')});
-const reduce=matchMedia('(prefers-reduced-motion:reduce)');
-function refocus(id,p){const b=document.querySelector(`#view [data-id="${id}"][data-p="${p}"]`);if(b)b.focus({preventScroll:true})}
-function toggle(id,p,btn){
- const r=ROWS.find(x=>x.id===id),was=isOn(id,p);
- setOn(id,p,!was);save();
- const li=btn&&btn.closest('.task');
- const leaving=!was&&btn.classList.contains('ck')&&done(r)&&!reduce.matches&&li&&!li.closest('details.fold');
- if(leaving){li.classList.add('leaving');setTimeout(()=>{render();refocus(id,p)},230)}else{render();refocus(id,p)}
- const whose=prim(r)&&p!==prim(r)?` (${st.names[p]})`:'';
- toast(`${was?'Zrušené':'✓ Hotové'}: ${r.n}${whose}`,()=>{setOn(id,p,was);save();render()});
-}
-function go(id){st.list=id;save();render();closeDrawer();window.scrollTo({top:0});const h=$('view').querySelector('h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
-$('view').addEventListener('click',e=>{
- const t=e.target.closest('.ck,.mate');if(t){toggle(t.dataset.id,t.dataset.p,t);return}
- const x=e.target.closest('[data-exp]');if(x){const id=x.dataset.exp;openRows.has(id)?openRows.delete(id):openRows.add(id);render();const b=document.querySelector(`#view [data-exp="${id}"]`);if(b)b.focus({preventScroll:true});return}
- const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
- const c=e.target.closest('[data-cmp]');if(c){openCmp(c.dataset.cmp);return}
- const ns=e.target.closest('[data-seen]');if(ns){const id=ns.dataset.seen;st.seen.push(id);save();render();toast('Novinka skrytá',()=>{st.seen=st.seen.filter(x=>x!==id);save();render()});return}
- if(e.target.closest('[data-newsall]')){newsAll=true;render();return}
- const sb=e.target.closest('[data-set]');if(sb){st.armSet[st.list.slice(4)]=sb.dataset.set;save();render();const n=document.querySelector(`#view [data-set="${sb.dataset.set}"]`);if(n)n.focus({preventScroll:true});return}
- const mb=e.target.closest('[data-armmode]');if(mb){st.armMode=mb.dataset.armmode;save();render();return}
- const sl=e.target.closest('[data-slot]');if(sl){slotOpen={p:st.list.slice(4),key:sl.dataset.slot,rowId:sl.dataset.row||null};slotDialog();$('itemDlg').showModal()}
-});
-$('itemBody').addEventListener('click',e=>{const b=e.target.closest('[data-have]');if(!b||!slotOpen)return;const id=b.dataset.have,p=slotOpen.p,was=isOn(id,p),r=ROWS.find(x=>x.id===id);
- setOn(id,p,!was);save();render();const nb=document.querySelector(`#itemBody [data-have="${id}"]`);if(nb)nb.focus();
- toast(`${was?'Zrušené':'✓ Mám'}: ${r.n}`,()=>{setOn(id,p,was);save();render()})});
-$('view').addEventListener('toggle',e=>{const f=e.target.dataset&&e.target.dataset.fold;if(f){e.target.open?openFolds.add(f):openFolds.delete(f)}},true);
+function toast(m,f){$('toastTxt').textContent=m;undo=f||null;$('toastUndo').hidden=!f;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),4200)}
+$('toastUndo').addEventListener('click',()=>{if(undo)undo();undo=null;$('toast').classList.remove('on')});
+function toggle(id,root){const was=isOn(id),r=ROWS.find(x=>x.id===id);setOn(id,!was);save();render();document.querySelector(`${root} [data-id="${id}"],${root} [data-have="${id}"]`)?.focus({preventScroll:true});
+ toast(`${was?'Zrušené':'✓ Hotové'}: ${r.n}`,()=>{setOn(id,was);save();render()})}
+function go(id){st.list=id;save();render();closeDrawer();window.scrollTo(0,0);const h=$('view').querySelector('h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+$('view').addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+ if(b=q('.ck'))return toggle(b.dataset.id,'#view');
+ if(b=q('[data-exp]')){const id=b.dataset.exp;openRows.has(id)?openRows.delete(id):openRows.add(id);render();document.querySelector(`#view [data-exp="${id}"]`)?.focus({preventScroll:true});return}
+ if(b=q('[data-go]'))return go(b.dataset.go);
+ if(b=q('[data-cmp]'))return openCmp(b.dataset.cmp);
+ if(b=q('[data-way]')){const w=b.dataset.way;navigator.clipboard?.writeText(w).then(()=>toast('Skopírované: '+w),()=>toast(w));return}
+ if(b=q('[data-gf]')){st.gf=b.dataset.gf;save();render();document.querySelector(`[data-gf="${st.gf}"]`).focus({preventScroll:true});return}
+ if(b=q('[data-seen]')){st.seen.push(b.dataset.seen);save();render();return}
+ if(b=q('[data-set]')){st.armSet=b.dataset.set;save();render();document.querySelector(`[data-set="${st.armSet}"]`).focus({preventScroll:true});return}
+ if(b=q('[data-armmode]')){st.armMode=b.dataset.armmode;save();render();return}
+ if(b=q('[data-slot]')){slotOpen={key:b.dataset.slot,rowId:b.dataset.row||null};slotDialog();$('itemDlg').showModal()}});
+$('itemBody').addEventListener('click',e=>{const b=e.target.closest('[data-have]');if(b)toggle(b.dataset.have,'#itemBody')});
+$('view').addEventListener('toggle',e=>{const f=e.target.dataset&&e.target.dataset.fold;if(f)e.target.open?openFolds.add(f):openFolds.delete(f)},true);
 $('side').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
-$('party').addEventListener('change',e=>{const p=e.target.dataset.lvl;if(!p)return;const v=parseInt(e.target.value,10);st.lvl[p]=v>=1&&v<=60?v:'';save();e.target.blur();render()});
-/* mobil: vysúvacie menu */
-function openDrawer(){$('side').classList.add('open');$('scrim').classList.add('on');$('drawerBtn').setAttribute('aria-expanded','true');const a=$('side').querySelector('[aria-current=true]');if(a)a.focus()}
+$('party').addEventListener('change',e=>{st.lvl=lvNum(e.target.value);save();e.target.blur();render()});
+function openDrawer(){$('side').classList.add('open');$('scrim').classList.add('on');$('drawerBtn').setAttribute('aria-expanded','true');$('side').querySelector('[aria-current=true]')?.focus()}
 function closeDrawer(){$('side').classList.remove('open');$('scrim').classList.remove('on');$('drawerBtn').setAttribute('aria-expanded','false')}
 $('drawerBtn').addEventListener('click',openDrawer);$('scrim').addEventListener('click',closeDrawer);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('side').classList.contains('open'))closeDrawer()});
-/* dialógy */
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
-document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d&&d.id!=='whoDlg')d.close()}));
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
 $('moreBtn').addEventListener('click',()=>$('moreDlg').showModal());
-$('me').addEventListener('change',e=>{st.me=e.target.value;st.asked=true;save();render()});
-for(const p of ['s','d'])$('nm-'+p).addEventListener('change',e=>{st.names[p]=e.target.value.trim().slice(0,24)||(p==='s'?'Deveol':'Dreamer');save();render()});
-document.querySelectorAll('[data-who]').forEach(b=>b.addEventListener('click',()=>{st.me=b.dataset.who;st.asked=true;$('whoDlg').close();save();render();setTimeout(handleIncoming,0)}));
-function openCmp(cid){const c=CMP.find(x=>x.id===cid);if(!c)return;
- const head=`<tr><th>Slot</th>${c.cols.map(x=>`<th>${esc(x)}</th>`).join('')}<th>Odporúčanie</th></tr>`;
- const body=c.rows.map(r=>{const rec=new Set(r[5]);const cells=r.slice(1,5).map(v=>{const hit=v.split(' / ').some(i=>rec.has(i.trim()));return `<td class="${hit?'hit':''}">${esc(v)}</td>`}).join('');
-  return `<tr><td class="slot">${esc(r[0])}</td>${cells}<td class="rec"><b>${esc(r[6])}</b><span>${esc(r[7])}</span></td></tr>`}).join('');
- $('cmpTitle').textContent=c.h;$('cmpBody').innerHTML=`${c.note?`<p class="hint">${esc(c.note)}</p>`:''}<div class="scroll"><table class="cmp">${head}${body}</table></div>`;$('cmpDlg').showModal()}
-
-/* ---------- KÓD POSTUPU (rovnaký formát ako addon) ---------- */
-const AL='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
-const VER=(()=>{let h=0;for(const [id,p] of PAIRS){const s=id+p+',';for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%2147483647}return h.toString(36)})();
-function makeCode(){let out='';for(let i=0;i<PAIRS.length;i+=6){let v=0;for(let j=0;j<6;j++){const pr=PAIRS[i+j];v=v*2+(pr&&isOn(pr[0],pr[1])?1:0)}out+=AL[v]}return `DUO2.${VER}.${out}`}
-function readCode(c){const m=/^DUO([12])\.([0-9a-z]+)\.([A-Za-z0-9_-]+)$/.exec(c.replace(/\s/g,''));if(!m)return null;
- if((m[1]==='2'&&m[2]!==VER)||(m[1]==='1'&&parseInt(m[2],36)!==PAIRS.length))return 'ver';const bits=[];
- for(const ch of m[3]){const v=AL.indexOf(ch);for(let j=5;j>=0;j--)bits.push((v>>j)&1)}return bits}
-function applyCode(all){const b=readCode($('inCode').value);
- if(!b){$('codeMsg').textContent='Toto nie je platný kód (má začínať DUO2. alebo DUO1.).';return}
- if(b==='ver'){$('codeMsg').textContent='Kód je z inej verzie zoznamu – obaja potrebujete rovnakú verziu stránky aj addonu.';return}
- if(!all&&!ME()){$('codeMsg').textContent='Najprv vyber v menu ⋯ „Som“, aby som vedel, ktorý stĺpec je kamošov.';return}
- PAIRS.forEach(([id,p],i)=>{if(all||p!==st.me)setOn(id,p,b[i])});
- save();render();$('codeMsg').textContent='Načítané.';$('myCode').value=makeCode();
- toast(all?'Postup prepísaný':`Načítaný postup – ${st.names[other(st.me)]}`)}
-async function copy(text,btn,fallbackEl){try{await navigator.clipboard.writeText(text);btn.textContent='Skopírované'}catch(err){fallbackEl.select();btn.textContent='Označené – Ctrl+C'}}
-$('codeBtn').addEventListener('click',()=>{$('moreDlg').close();$('myCode').value=makeCode();$('copyCode').textContent='Kopírovať kód';$('codeDlg').showModal()});
-$('copyCode').addEventListener('click',e=>copy($('myCode').value,e.target,$('myCode')));
-$('impOther').addEventListener('click',()=>applyCode(false));
-$('impAll').addEventListener('click',()=>applyCode(true));
-
-function exportText(){
- const me=ME(),out=[];
- for(const L of LISTS){const lines=[];
-  for(const r of L.rows){const open=owners(r).filter(p=>(!me||r.k==='g'||p===me)&&!isOn(r.id,p));if(!open.length)continue;
-   const who=r.k==='g'?` (${st.names[r.o]}, ${r.sp})`:(open.length===2?'':` (${st.names[open[0]]})`);
-   lines.push(r.k==='q'?`⬜ ${r.n}${r.lv&&r.lv!=='—'?' ['+r.lv+']':''}${r.e?' ELITE':''} – ${r.w}${who}`:`⬜ ${r.n} · ${r.sl} – ${r.src}${who}`)}
-  if(lines.length)out.push(`**${label(L)}**\n`+lines.join('\n'))}
- out.push('Kód postupu: '+makeCode());
- const chunks=[];let cur='';
- for(const block of out){for(const ln of block.split('\n')){if((cur+'\n'+ln).length>1900){chunks.push(cur);cur=ln}else cur=cur?cur+'\n'+ln:ln}cur+='\n'}
- if(cur.trim())chunks.push(cur.trim());
- $('chunks').innerHTML=chunks.map((c,i)=>`<div class="chunk"><div class="h"><span>Správa ${i+1} z ${chunks.length} · ${c.length} znakov</span><button class="btn ghost small" data-c="${i}">Kopírovať</button></div><textarea readonly id="ch${i}">${esc(c)}</textarea></div>`).join('');
- $('moreDlg').close();$('dlg').showModal()}
-$('exportBtn').addEventListener('click',exportText);
-$('chunks').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const ta=$('ch'+b.dataset.c);copy(ta.value,b,ta)});
-
-/* ---------- ODKAZ S POSTUPOM ---------- */
-const base=()=>location.protocol.startsWith('http')?location.origin+location.pathname:ONLINE;
-if(!location.protocol.startsWith('http'))$('dlAddon').href=ONLINE+'DuoPlan.zip';
-$('shareBtn').addEventListener('click',async()=>{
- const me=ME()?st.names[st.me]:'';const url=base()+'#kod='+makeCode();
- if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:'Duo plán 48–60',text:(me?me+' – ':'')+'môj postup v duo pláne (klikni a načítaj si ho):',url});return}catch(err){if(err&&err.name==='AbortError')return}}
- try{await navigator.clipboard.writeText(url);toast('Odkaz skopírovaný – pošli ho kamošovi')}catch(err){prompt('Skopíruj odkaz:',url)}});
-let incoming=(/^#kod=(DUO[12]\.[0-9a-z]+\.[A-Za-z0-9_-]+)/.exec(location.hash)||[])[1]||null;
-function handleIncoming(){
- if(!incoming)return;
- $('inCode').value=incoming;$('myCode').value=makeCode();$('copyCode').textContent='Kopírovať kód';
- $('codeMsg').textContent=ME()?`Prišiel ti postup od kamoša. „Načítať jeho postup“ prepíše len stĺpec ${st.names[other(st.me)]}, tvoje odškrtnutia ostanú.`:'Prišiel ti postup od kamoša. Najprv vyber v menu ⋯ „Som“, potom klikni „Načítať jeho postup“.';
- incoming=null;history.replaceState(null,'',location.pathname+location.search);
- $('codeDlg').showModal()}
-window.addEventListener('hashchange',()=>{const m=/^#kod=(DUO[12]\.[0-9a-z]+\.[A-Za-z0-9_-]+)/.exec(location.hash);if(m){incoming=m[1];if($('whoDlg').open)return;if($('codeDlg').open)$('codeDlg').close();handleIncoming()}});
-
-render();loadNews();
-if(!st.asked&&!st.me)$('whoDlg').showModal();else handleIncoming();
+function openCmp(id){const c=CMP.find(x=>x.id===id),n=c.cols.length;
+ $('cmpTitle').textContent=c.h;$('cmpBody').innerHTML=`<div class="scroll"><table class="cmp"><tr><th>Slot</th>${c.cols.map(x=>`<th>${esc(x)}</th>`).join('')}<th>Odporúčanie</th></tr>${c.rows.map(r=>`<tr><td class="slot">${esc(r[0])}</td>${r.slice(1,n+1).map(v=>`<td class="${v.split(' / ').some(i=>r[n+1].includes(i.trim()))?'hit':''}">${esc(v)}</td>`).join('')}<td class="rec"><b>${esc(r[n+2])}</b><span>${esc(r[n+3])}</span></td></tr>`).join('')}</table></div>`;$('cmpDlg').showModal()}
+$('exportBtn').addEventListener('click',async e=>{const t=LISTS.map(L=>{const a=L.rows.filter(r=>!isOn(r.id));return a.length?`${label(L)}\n`+a.map(r=>`- ${r.n} (${r.k==='q'?r.w:r.sl+', '+r.src})`).join('\n'):''}).filter(Boolean).join('\n\n');try{await navigator.clipboard.writeText(t);e.target.textContent='Skopírované'}catch(x){e.target.textContent='Kopírovanie sa nepodarilo'}});
+render();
+(async()=>{try{const db=await window.claude?.use?.('db');if(!db)return;ref=db.doc('progress/main');
+ ref.onSnapshot(s=>{const d=s&&(typeof s.data==='function'?s.data():s);if(d&&d.checks&&!timer){st.checks=d.checks;st.lvl=lvNum(d.lvl);render();$('syncTxt').textContent='Odškrtnutia sú uložené v tvojom účte.'}},()=>{})}catch(e){}})();
 }
 </script>
 </body>

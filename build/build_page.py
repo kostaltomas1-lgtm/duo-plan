@@ -1,9 +1,19 @@
-# Vlozi data do sablony stranky: build_page.py sablona S.json CMP.json items.json vystup.html
-import json,sys
-tpl,S,C,IT,out=sys.argv[1:6]
-s=open(tpl).read()
-dump=lambda p: json.dumps(json.load(open(p)),ensure_ascii=False).replace('</','<\\/')
-for k,p in (('__S__',S),('__CMP__',C),('__IT__',IT)):
-    assert s.count(k)==1,k
-    s=s.replace(k,dump(p),1)
-open(out,'w').write(s); print('ok',len(s))
+# Postavi stranku z build/page.tpl.html a data/*.json.
+#   python build/build_page.py              -> index.html (GitHub Pages, obrazky z img/)
+#   python build/build_page.py samostatna.html -> jeden subor s vlozenymi obrazkami
+import base64, json, pathlib, sys
+R = pathlib.Path(__file__).resolve().parent.parent
+rd = lambda n: json.loads((R / "data" / n).read_text(encoding="utf-8"))
+dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+imgs = None
+if len(sys.argv) > 1:
+    imgs = {p.relative_to(R / "img").with_suffix("").as_posix(): "data:image/png;base64," + base64.b64encode(p.read_bytes()).decode()
+            for p in sorted((R / "img").rglob("*.png"))}
+s = (R / "build/page.tpl.html").read_text(encoding="utf-8")
+for k, v in {"S": rd("S.json"), "CMP": rd("CMP.json"), "IT": rd("items.json"), "SPECS": rd("specs.json"),
+             "GOLD": rd("gold.json"), "NEWS": rd("news.json")["items"], "IMGS": imgs}.items():
+    assert s.count(f"__{k}__") == 1, k
+    s = s.replace(f"__{k}__", dump(v))
+out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / "index.html"
+out.write_text(s, encoding="utf-8", newline="\n")
+print(out, len(s))

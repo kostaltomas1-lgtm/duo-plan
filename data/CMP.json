@@ -1,9 +1,207 @@
 [
  {
+  "id": "el",
+  "sp": "Ele",
+  "h": "Elemental",
+  "cols": [
+   "Timesaver",
+   "Method",
+   "Rankedboost"
+  ],
+  "rows": [
+   [
+    "Hlava",
+    "Blue Dragonscale Helm",
+    "Coif of the Five Thunders",
+    "Blue Dragonscale Helm",
+    [
+     "Blue Dragonscale Helm"
+    ],
+    "Blue Dragonscale Helm",
+    "Leatherworking (BoE)"
+   ],
+   [
+    "Krk",
+    "Orb of the Darkmoon",
+    "Nacreous Shell Necklace",
+    "Nacreous Shell Necklace",
+    [
+     "Nacreous Shell Necklace"
+    ],
+    "Nacreous Shell Necklace",
+    "Stratholme – Cannon Master Willey, ~17 %"
+   ],
+   [
+    "Plecia",
+    "Spiritcaller Mantle",
+    "Pauldrons of the Five Thunders",
+    "Pauldrons of the Five Thunders",
+    [
+     "Pauldrons of the Five Thunders"
+    ],
+    "Pauldrons of the Five Thunders",
+    "Tier 0.5 questy"
+   ],
+   [
+    "Plášť",
+    "Cloak of Earth and Sky",
+    "Arcanoweave Cloak",
+    "Arcanoweave Cloak",
+    [
+     "Arcanoweave Cloak"
+    ],
+    "Arcanoweave Cloak",
+    "Pix Xizzix, Booty Bay – 75 Tarnished Undermine Real"
+   ],
+   [
+    "Hruď",
+    "Tunic of the Crescent Moon",
+    "Vest of the Five Thunders",
+    "Robes of Dark Summons",
+    [
+     "Tunic of the Crescent Moon"
+    ],
+    "Tunic of the Crescent Moon",
+    "Stratholme – Baron Rivendare, ~17 %"
+   ],
+   [
+    "Zápästie",
+    "Brazecore Armguards",
+    "Bindings of the Five Thunders",
+    "Brazecore Armguards",
+    [
+     "Brazecore Armguards"
+    ],
+    "Brazecore Armguards",
+    "Blackrock Spire – War Master Voone, ~15 %"
+   ],
+   [
+    "Ruky",
+    "Skyfury Gauntlets",
+    "Gauntlets of the Five Thunders",
+    "Gauntlets of the Five Thunders",
+    [
+     "Gauntlets of the Five Thunders"
+    ],
+    "Gauntlets of the Five Thunders",
+    "Tier 0.5 questy"
+   ],
+   [
+    "Pás",
+    "Barrage Girdle",
+    "Belt of the Archmage",
+    "Sash of the Windreaver",
+    [
+     "Barrage Girdle"
+    ],
+    "Barrage Girdle",
+    "Stratholme – Cannon Master Willey, ~17 %"
+   ],
+   [
+    "Nohy",
+    "Ironfeather Leggings",
+    "Ironfeather Leggings",
+    "Ironfeather Leggings",
+    [
+     "Ironfeather Leggings"
+    ],
+    "Ironfeather Leggings",
+    "Leatherworking"
+   ],
+   [
+    "Topánky",
+    "Spiritcaller Boots",
+    "Slippers of the Five Thunders",
+    "Spiritcaller Boots",
+    [
+     "Spiritcaller Boots"
+    ],
+    "Spiritcaller Boots",
+    "Leatherworking"
+   ],
+   [
+    "Prsteň 1",
+    "Rune Band of Wizardry",
+    "Rune Band of Wizardry",
+    "Eye of Orgrimmar",
+    [
+     "Rune Band of Wizardry"
+    ],
+    "Rune Band of Wizardry",
+    "Blackrock Spire – Lord Valthalak, ~25 %"
+   ],
+   [
+    "Prsteň 2",
+    "Don Mauricio's Band of Domination",
+    "Channeler's Ring",
+    "Channeler's Ring",
+    [
+     "Channeler's Ring"
+    ],
+    "Channeler's Ring",
+    "Pix Xizzix, Booty Bay – 75 Tarnished Undermine Real"
+   ],
+   [
+    "Trinket 1",
+    "Royal Seal of Eldre'Thalas",
+    "Royal Seal of Eldre'Thalas",
+    "Royal Seal of Eldre'Thalas",
+    [
+     "Royal Seal of Eldre'Thalas"
+    ],
+    "Royal Seal of Eldre'Thalas",
+    "Quest Frost Shock and You (Dire Maul)"
+   ],
+   [
+    "Trinket 2",
+    "Jewel of the Guard Captain",
+    "Weakness Analyzer",
+    "Jewel of the Guard Captain",
+    [
+     "Jewel of the Guard Captain"
+    ],
+    "Jewel of the Guard Captain",
+    "Quest Job Opening (Hinterlands, Revantusk)"
+   ],
+   [
+    "Zbraň",
+    "Mastersmith's Hammer",
+    "Hand of Edward the Odd / Mastersmith's Hammer",
+    "Persuader",
+    [
+     "Mastersmith's Hammer"
+    ],
+    "Mastersmith's Hammer",
+    "Blackrock Spire – Goraluk Anvilcrack, ~22 %"
+   ],
+   [
+    "Off-hand",
+    "Draconian Aegis of the Legion",
+    "Therazane's Touch / Obsidian Bauble",
+    "Obsidian Bauble",
+    [
+     "Draconian Aegis of the Legion"
+    ],
+    "Draconian Aegis of the Legion",
+    "Blackrock Spire – Lord Valthalak, ~24 %"
+   ],
+   [
+    "Totem",
+    "—",
+    "Totem of the Storm",
+    "Totem of the Storm",
+    [
+     "Totem of the Storm"
+    ],
+    "Totem of the Storm",
+    "World drop, pozri AH"
+   ]
+  ]
+ },
+ {
   "id": "e",
-  "o": "s",
   "sp": "Enh",
-  "h": "Shaman – Enhancement",
+  "h": "Enhancement",
   "cols": [
    "Timesaver",
    "ConquestCapped",
@@ -209,9 +407,8 @@
  },
  {
   "id": "r",
-  "o": "s",
   "sp": "Resto",
-  "h": "Shaman – Restoration",
+  "h": "Restoration",
   "cols": [
    "Timesaver",
    "ConquestCapped",
@@ -423,413 +620,6 @@
     [],
     "Totem of Sustaining",
     "Scholomance; alt. Totem of Tides (DM East – Isalien)"
-   ]
-  ]
- },
- {
-  "id": "t",
-  "o": "d",
-  "sp": "Tank",
-  "h": "Dreamer – Feral tank",
-  "cols": [
-   "ConquestCapped",
-   "Method",
-   "Rankedboost",
-   "Timesaver*"
-  ],
-  "note": "* Timesaver nemá zoznam pre tanka, len pre cat DPS – stĺpec je len orientačný.",
-  "rows": [
-   [
-    "Hlava",
-    "Feralheart Faceguard",
-    "Feralheart Faceguard",
-    "Outlaw's Collar",
-    "Mask of the Unforgiven",
-    [
-     "Feralheart Faceguard"
-    ],
-    "Feralheart Faceguard",
-    "T0.5 tank verzia; dovtedy Outlaw's Collar (LW)"
-   ],
-   [
-    "Krk",
-    "Horn of Ve'han",
-    "Horn of Ve'han",
-    "Onyxia Tooth Pendant (od 9. 12.)",
-    "Beads of Ogre Might",
-    [
-     "Horn of Ve'han"
-    ],
-    "Horn of Ve'han",
-    "Quest Work Well Done (Mount Hyjal)"
-   ],
-   [
-    "Plecia",
-    "Feralheart Pauldrons",
-    "Feralheart Pauldrons",
-    "Golden Mantle of the Dawn",
-    "Truestrike Shoulders",
-    [
-     "Feralheart Pauldrons"
-    ],
-    "Feralheart Pauldrons",
-    "T0.5; dovtedy Golden Mantle of the Dawn (LW)"
-   ],
-   [
-    "Plášť",
-    "Stalwart Cloak",
-    "Stalwart Cloak",
-    "Fel Cape",
-    "Cape of the Black Baron",
-    [
-     "Stalwart Cloak"
-    ],
-    "Stalwart Cloak",
-    "Pix Xizzix, 75 Real"
-   ],
-   [
-    "Hruď",
-    "Feralheart Armor",
-    "Feralheart Armor",
-    "Warbear Harness",
-    "Dawn Armor",
-    [
-     "Feralheart Armor"
-    ],
-    "Feralheart Armor",
-    "T0.5; dovtedy Dire Warbear Harness (LW)"
-   ],
-   [
-    "Zápästie",
-    "Feralheart Wristguards",
-    "Feralheart Wristguards",
-    "—",
-    "Blackmist Armguards",
-    [
-     "Feralheart Wristguards"
-    ],
-    "Feralheart Wristguards",
-    "T0.5, 1. krok"
-   ],
-   [
-    "Ruky",
-    "Goo-Covered Demonic Gauntlet",
-    "Slaghide Gauntlets of the Bear",
-    "Timbermaw Brawlers",
-    "Timbermaw Brawlers",
-    [
-     "Timbermaw Brawlers"
-    ],
-    "Timbermaw Brawlers",
-    "LW (Meilosh); alt. Slaghide Gauntlets of the Bear (LBRS – Urok Doomhowl)"
-   ],
-   [
-    "Pás",
-    "Feralheart Waistguard",
-    "Dinosaur Hide Belt",
-    "Hivethrasher's Girdle",
-    "Might of the Timbermaw",
-    [],
-    "Dinosaur Hide Belt",
-    "Shaper's Terrace trash / AH; zdroje sa nezhodujú (CC má aj ako alt)"
-   ],
-   [
-    "Nohy",
-    "Feralheart Legguards",
-    "Feralheart Legguards",
-    "Elderwild Pants",
-    "Plaguehound Leggings",
-    [
-     "Feralheart Legguards"
-    ],
-    "Feralheart Legguards",
-    "T0.5; dovtedy Dire Warbear Woolies (LW)"
-   ],
-   [
-    "Topánky",
-    "Feralheart Treads",
-    "Feralheart Treads",
-    "Dawn Treaders",
-    "Grovekeeper Sandals",
-    [
-     "Feralheart Treads"
-    ],
-    "Feralheart Treads",
-    "T0.5; dovtedy Dawn Treaders (LW)"
-   ],
-   [
-    "Prsteň 1",
-    "Ouroboros Ring",
-    "Ouroboros Ring",
-    "—",
-    "Blackstone Ring",
-    [
-     "Ouroboros Ring"
-    ],
-    "Ouroboros Ring",
-    "Quest Blackmaw Reclamation"
-   ],
-   [
-    "Prsteň 2",
-    "Ring of Protection",
-    "Ring of Protection",
-    "Dragonslayer's Signet (od 9. 12.)",
-    "Venomvessel Ring",
-    [
-     "Ring of Protection"
-    ],
-    "Ring of Protection",
-    "Quest Hidden Treasures (EPL)"
-   ],
-   [
-    "Trinket 1",
-    "Mark of the Chosen",
-    "Glimmering Mithril Insignia",
-    "—",
-    "Smolderweb's Eye",
-    [],
-    "Mark of the Chosen",
-    "Quest The Pariah's Instructions – máš ho z Maraudonu"
-   ],
-   [
-    "Trinket 2",
-    "Adaptive Combat Assistant",
-    "Adaptive Combat Assistant",
-    "—",
-    "Rune of the Guard Captain",
-    [
-     "Adaptive Combat Assistant"
-    ],
-    "Adaptive Combat Assistant",
-    "Pix Xizzix, 125 Real"
-   ],
-   [
-    "Zbraň",
-    "Unyielding Maul",
-    "Unyielding Maul",
-    "Thorium Greatmace",
-    "Blackfury",
-    [
-     "Unyielding Maul"
-    ],
-    "Unyielding Maul",
-    "Dire Maul North – tribute"
-   ],
-   [
-    "Idol",
-    "Idol of Brutality",
-    "Idol of Brutality",
-    "—",
-    "—",
-    [
-     "Idol of Brutality"
-    ],
-    "Idol of Brutality",
-    "Stratholme – Magistrate Barthilas"
-   ]
-  ]
- },
- {
-  "id": "b",
-  "o": "d",
-  "sp": "Balance",
-  "h": "Dreamer – Balance",
-  "cols": [
-   "ConquestCapped",
-   "Method",
-   "Timesaver",
-   "Rankedboost"
-  ],
-  "rows": [
-   [
-    "Hlava",
-    "Feralheart Cowl",
-    "Feralheart Cowl",
-    "Mask of the Unforgiven",
-    "Living Crown",
-    [
-     "Feralheart Cowl"
-    ],
-    "Feralheart Cowl",
-    "T0.5 Balance verzia; dovtedy Living Crown (LW)"
-   ],
-   [
-    "Krk",
-    "Nacreous Shell Necklace",
-    "Orb of the Darkmoon / Nacreous Shell Necklace",
-    "Orb of the Darkmoon",
-    "—",
-    [
-     "Nacreous Shell Necklace",
-     "Orb of the Darkmoon"
-    ],
-    "Nacreous Shell Necklace",
-    "Stratholme – Cannon Master Willey; alt. Orb of the Darkmoon (Darkmoon Faire)"
-   ],
-   [
-    "Plecia",
-    "Feralheart Spaulders",
-    "Feralheart Spaulders",
-    "Ironfeather Shoulders",
-    "Stormshroud Shoulders",
-    [
-     "Feralheart Spaulders"
-    ],
-    "Feralheart Spaulders",
-    "T0.5 Balance verzia"
-   ],
-   [
-    "Plášť",
-    "Arcanoweave Cloak",
-    "Arcanoweave Cloak",
-    "Cloak of Earth and Sky",
-    "Cloak of Earth and Sky",
-    [
-     "Arcanoweave Cloak",
-     "Cloak of Earth and Sky"
-    ],
-    "Arcanoweave Cloak",
-    "Pix Xizzix, 75 Real; alt. Cloak of Earth and Sky (Tailoring) – remíza 2:2"
-   ],
-   [
-    "Hruď",
-    "Feralheart Vest",
-    "Feralheart Vest",
-    "Chestplate of Tranquility",
-    "Ironfeather Breastplate",
-    [
-     "Feralheart Vest"
-    ],
-    "Feralheart Vest",
-    "T0.5 Balance verzia"
-   ],
-   [
-    "Zápästie",
-    "Feralheart Wraps",
-    "Mighty Armsplints of Magic",
-    "Skycaller's Leather Bracers",
-    "—",
-    [],
-    "Feralheart Wraps",
-    "T0.5, 1. krok; zdroje sa nezhodujú"
-   ],
-   [
-    "Ruky",
-    "Feralheart Hands",
-    "Feralheart Hands",
-    "Grovekeeper Grips",
-    "Skycaller's Leather Gauntlets",
-    [
-     "Feralheart Hands"
-    ],
-    "Feralheart Hands",
-    "T0.5; dovtedy Grovekeeper Grips (LW)"
-   ],
-   [
-    "Pás",
-    "Belt of the Archmage",
-    "Feralheart Sash",
-    "Girdle of Insight",
-    "Girdle of Insight",
-    [
-     "Girdle of Insight"
-    ],
-    "Girdle of Insight",
-    "Leatherworking"
-   ],
-   [
-    "Nohy",
-    "Ironfeather Leggings",
-    "Ironfeather Leggings",
-    "Ironfeather Leggings",
-    "Ironfeather Leggings",
-    [
-     "Ironfeather Leggings"
-    ],
-    "Ironfeather Leggings",
-    "Leatherworking (pattern UBRS)"
-   ],
-   [
-    "Topánky",
-    "Feralheart Galoshes",
-    "Feralheart Galoshes",
-    "Grovekeeper Stompers",
-    "Bileblister Boots",
-    [
-     "Feralheart Galoshes"
-    ],
-    "Feralheart Galoshes",
-    "T0.5; dovtedy Grovekeeper Stompers (LW)"
-   ],
-   [
-    "Prsteň 1",
-    "Rune Band of Wizardry",
-    "Rune Band of Wizardry",
-    "Rune Band of Wizardry",
-    "—",
-    [
-     "Rune Band of Wizardry"
-    ],
-    "Rune Band of Wizardry",
-    "UBRS – Lord Valthalak"
-   ],
-   [
-    "Prsteň 2",
-    "Channeler's Ring",
-    "Channeler's Ring / Eye of Orgrimmar",
-    "Don Mauricio's Band of Domination",
-    "Dragonslayer's Signet (od 9. 12.)",
-    [
-     "Channeler's Ring"
-    ],
-    "Channeler's Ring",
-    "Pix Xizzix, 75 Real"
-   ],
-   [
-    "Trinket 1",
-    "Eye of the Beast",
-    "Eye of the Beast",
-    "Heart of the Primeval",
-    "—",
-    [
-     "Eye of the Beast"
-    ],
-    "Eye of the Beast",
-    "Quest For The Horde! (UBRS)"
-   ],
-   [
-    "Trinket 2",
-    "Weakness Analyzer",
-    "Weakness Analyzer",
-    "Jewel of the Guard Captain",
-    "—",
-    [
-     "Weakness Analyzer"
-    ],
-    "Weakness Analyzer",
-    "Pix Xizzix, 125 Real; alt. Jewel of the Guard Captain (Hinterlands)"
-   ],
-   [
-    "Zbraň",
-    "Witchblade + Obsidian Bauble",
-    "Headmaster's Charge",
-    "Mastersmith's Hammer + Tome of the Lost",
-    "Persuader",
-    [],
-    "Witchblade + Obsidian Bauble",
-    "Gandling (Scholo) dáva Witchblade aj Headmaster's Charge; Bauble z DM – Pusillin"
-   ],
-   [
-    "Idol",
-    "Swarming Idol",
-    "Swarming Idol",
-    "—",
-    "—",
-    [
-     "Swarming Idol"
-    ],
-    "Swarming Idol",
-    "Pix Xizzix, 50 Real"
    ]
   ]
  }
