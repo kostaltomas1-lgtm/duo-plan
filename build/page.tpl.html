@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#140b09">
-<title>Deveol – shaman vo WoW Forever</title>
-<meta name="claude:search" content="Stránka pre orc shamana Deveola vo WoW Forever na level 60. Má Elemental talenty, výbavu so slotmi pre Elemental, Enhancement a Restoration, zoznam gold fariem s odhadom za hodinu a questy na odškrtávanie. Obsahuje aj talenty, poradie statov a prebis pre všetkých deväť class a 27 specov. Tmavá hordská téma, krvavočervená a zlatá.">
+<title>Deveol Tootems – Elemental Shaman</title>
+<meta name="claude:search" content="Stránka pre orc shamana Deveola Tootemsa vo WoW Forever na level 60, EU PvP Horda. Výbava, talenty, profesie a mestské reputácie sú z Blizzard armory. Porovnáva nosený Elemental gear s najlepším pred raidom aj z raidu, má reputácie, postup Tier 0.5, enchanty, Onyxiu, gold farmy a gear pre všetkých 27 specov.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -398,17 +398,45 @@ table.gt{border-collapse:collapse;width:100%;font-size:15px}
 @media(max-width:900px){.party{grid-column:auto;grid-row:auto;justify-content:end}.top{grid-template-columns:auto auto minmax(0,1fr) auto}.brand b{font-size:18px}}
 @media(max-width:560px){.brand small{display:none}.pc .nm,.pc .av{display:none}.pc{grid-template-columns:auto;padding:4px 8px;width:auto}.pc .pb{grid-column:1}
  .gt thead{display:none}.gt tr{display:block;border-bottom:1px solid #3d2a20;padding:8px 0}.gt td{display:block;border:0;padding:1px 4px}}
+
+/* ================= ARMORY, VÝBAVA, REPUTÁCIE ================= */
+.main h2.sec{font:700 20px Cinzel,serif;color:var(--gold);margin:26px 0 0;background:none;filter:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.tile{background:#140c09;border:1px solid #3d2a20;border-radius:4px;padding:10px 12px}
+.tile b{display:block;font:900 24px/1.15 Cinzel,serif;color:var(--ink)}.tile span{color:var(--mute);font-size:13px}
+.hero{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.hero .av2{width:84px;height:84px;border-radius:50%;border:3px solid #000;box-shadow:0 0 0 2px var(--bronze);object-fit:cover;background:#000}
+.hero h2{margin:0;font:900 26px Cinzel,serif;color:var(--gold);background:none;filter:none}.hero p{margin:2px 0 0;color:var(--mute)}
+.hero>div{flex:1;min-width:200px}
+.ups{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.up{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--iron);border:1px solid #4a3122;border-radius:var(--r);padding:8px 12px 8px 8px}
+.up .inm{white-space:normal;font-size:16px}.up .isrc{white-space:normal;display:block;font-size:14px}
+.up .ico{width:44px;height:44px}.up button.ub{all:unset;cursor:pointer;display:block}.up button.ub:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.dl{font:900 20px Cinzel,serif;color:#b8e08a;white-space:nowrap;text-align:right}.dl.neg{color:var(--mute)}.dl small{display:block;font:500 12px "Alegreya Sans",sans-serif;color:var(--mute)}
+.sl .ico img{filter:none!important}
+.sl .gain{position:absolute;right:-6px;bottom:-6px;background:#3d6b1e;color:#fff;border:1px solid #000;border-radius:3px;font:700 12px/1 "Alegreya Sans",sans-serif;padding:2px 4px}
+.sl .best{position:absolute;right:-6px;bottom:-6px;background:#7a5a24;color:#fff;border:1px solid #000;border-radius:3px;font:700 12px/1 "Alegreya Sans",sans-serif;padding:2px 4px}
+.stl{color:var(--ink);font-size:14px}
+.repc h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.repc ul{margin:8px 0 0;padding-left:18px;font-size:15px}.repc li{margin:3px 0}
+.repb{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:14px;color:var(--mute)}.repb .bar{height:10px}
+.repb .bar i{background:linear-gradient(90deg,#3f6b1a,#9fd35f)}
+.repf{display:flex;gap:8px;margin-top:8px}.repf select,.repf input{background:#0e0806;border:1px solid #3d2a20;color:var(--ink);border-radius:4px;padding:6px 8px;min-height:40px;font:inherit;min-width:0}
+.repf select{flex:1}.repf input{width:96px}
+.yes{color:#b8e08a}.no{color:#ff9d8f}
+@media(max-width:560px){.sl .isrc{display:none}.hero .av2{width:64px;height:64px}.up{gap:10px}.dl{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="top">
- <button class="ib" id="drawerBtn" aria-label="Zoznamy" aria-controls="side" aria-expanded="false">☰</button>
- <div class="brand"><img id="brandImg" alt="" width="34" height="34"><b>Deveol</b><small>shaman</small></div>
+ <button class="ib" id="drawerBtn" aria-label="Menu" aria-controls="side" aria-expanded="false">☰</button>
+ <div class="brand"><img id="brandImg" alt="" width="34" height="34"><b>Deveol</b><small>Tootems</small></div>
  <div class="party" id="party"></div>
- <button class="ib" id="moreBtn" aria-label="Viac možností">⋯</button>
+ <button class="ib" id="moreBtn" aria-label="O stránke">⋯</button>
 </header>
 <div class="shell">
- <aside class="side" id="side" aria-label="Zoznamy"></aside>
+ <aside class="side" id="side" aria-label="Menu"></aside>
  <main class="main" id="main"><div class="wrapm" id="view"></div></main>
 </div>
 <div class="scrim" id="scrim"></div>
@@ -417,174 +445,215 @@ table.gt{border-collapse:collapse;width:100%;font-size:15px}
  <button class="ib x" data-close aria-label="Zavrieť">✕</button>
  <h2>O stránke</h2>
  <p class="hint" id="syncTxt">Odškrtnutia sa ukladajú v tomto prehliadači.</p>
- <div class="menu"><button class="btn ghost" id="exportBtn">Kopírovať neodškrtnuté ako text</button></div>
- <p class="hint">Talenty a gear pre všetky classy: Timesaver, k 22. 12. 2026, výber pre Hordu. Gold farmy: Foreverstacks, WarcraftMaps a Rankedboost, k 22. 12. 2026. Questy a Enh/Resto porovnanie: k 3. 12. 2026. Drop šance, levely a ceny over v hre.</p>
+ <p><b>Armory.</b> Výbava, talenty, profesie a mestské reputácie sú z oficiálnej armory Blizzardu. Zmenia sa až po odhlásení z hry.</p>
+ <p><b>Body.</b> Každý kus má jedno číslo, aby sa dal porovnať: 1 SP = 1, Nature SP 0,9, Fire SP 0,25, 1 % hit = 9, 1 % crit = 7, Int 0,2, mp5 0,5. Je to odhad pre Elemental, nie simulácia. Set bonusy, proc a Use efekty sa nerátajú.</p>
+ <p><b>Zdroje.</b> <a href="https://warcraftmaps.com/bis/shaman/elemental" target="_blank" rel="noopener">WarcraftMaps</a> (staty, loot, enchanty), <a href="https://timesaver.gg/tools/wow-forever/bis" target="_blank" rel="noopener">Timesaver</a> (zdroje predmetov, talenty), <a href="https://www.method.gg/wow-forever/guardians-of-hyjal-reputation-guide-and-all-item-rewards-in-wow-forever" target="_blank" rel="noopener">Method</a> (Hyjal). Údaje sú k 22. 12. 2026, raidový loot je z herných súborov.</p>
 </div></dialog>
 <dialog id="itemDlg"><div class="dlg"><button class="ib x" data-close aria-label="Zavrieť">✕</button><span class="slab" id="itemSlot"></span><div id="itemBody"></div></div></dialog>
-<dialog id="cmpDlg" class="wide"><div class="dlg"><button class="ib x" data-close aria-label="Zavrieť">✕</button><h2 id="cmpTitle"></h2><p class="hint">Čo radí každý web pre daný slot. Zvýraznené = zhoda s odporúčaním.</p><div id="cmpBody"></div></div></dialog>
 <script>
 {
-const S=__S__;
-const CMP=__CMP__;
-const IT=__IT__;
+let DEV=__DEV__;
+const GEAR=__GEAR__;
+const REP=__REP__;
+const STEPS=__STEPS__;
+const PREP=__PREP__;
 const SPECS=__SPECS__;
+const BIS=__BIS__;
 const GOLD=__GOLD__;
 const NEWS=__NEWS__;
+const HAVE=new Set(__HAVE__);
 const DATA=__IMGS__;
+const LIVE=['https://raw.githubusercontent.com/kostaltomas1-lgtm/duo-plan/main/data/deveol.json'];
 const img=n=>DATA?DATA[n]:'img/'+n+'.png';
-const LABEL={'talenty-0':'Príprava na raid','teraz-0':'Maraudon','hinterlands-0':'Hinterlands: pred cestou','hinterlands-1':'Revantusk Village','hinterlands-2':"Jintha'Alor (elity)",'dalej-0':'Alcaz Prison','dalej-1':"Zul'Farrak a Sunken Temple",'dalej-2':'Triedne questy','dalej-3':'Blackmaw Hold + Timbermaw','dalej-4':'Ostatné 52–60','lw-0':'Leatherworking patterny','lw-1':'Reputácie a meny'};
-const NAV=[['Na 60',['talenty']],['Profesie a reputácie',['lw']],['Questy',['dalej','hinterlands','teraz']]];
-const LISTS=[],LIST_OF={};
-for(const s of S)s.groups.forEach((g,gi)=>{const L={id:`${s.id}-${gi}`,sec:s,g,rows:g.rows};LISTS.push(L);for(const r of g.rows)LIST_OF[r.id]=L});
-const ROWS=LISTS.flatMap(L=>L.rows),QL=LISTS.filter(L=>L.sec.id!=='prebis'&&L.sec.id!=='leveling');
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>n.toLocaleString('sk-SK',{maximumFractionDigits:1});
 const CLS={warrior:['Warrior','#c69b6d',['Arms','Fury','Protection']],paladin:['Paladin','#f48cba',['Holy','Protection','Retribution']],hunter:['Hunter','#aad372',['Beast Mastery','Marksmanship','Survival']],rogue:['Rogue','#fff468',['Assassination','Combat','Subtlety']],priest:['Priest','#ffffff',['Discipline','Holy','Shadow']],shaman:['Shaman','#4ea2f2',['Elemental','Enhancement','Restoration']],mage:['Mage','#3fc7eb',['Arcane','Fire','Frost']],warlock:['Warlock','#a9a0f5',['Affliction','Demonology','Destruction']],druid:['Druid','#ff8f2e',['Balance','Feral','Restoration']]};
 const slug=s=>s.toLowerCase().replace(/ /g,'-');
 
-/* ---------- STAV (rovnaký kľúč a tvar odškrtnutí ako stará stránka) ---------- */
-const KEY='wowduo-v1';
-let st={checks:{},lvl:60,list:'next',armSet:'prebis-0',armMode:'doll',seen:[],gf:'all'};
-const lvNum=l=>{const v=parseInt(l&&typeof l==='object'?l.s:l,10);return v>0?Math.min(v,60):60};
-try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st.checks=j.checks;st.lvl=lvNum(j.lvl);st.seen=j.seen||[];if(j.v===3){st.list=j.list;st.armSet=j.armSet;st.armMode=j.armMode;st.gf=j.gf||'all'}}}catch(e){}
-const $=id=>document.getElementById(id);
+/* ---------- STAV ---------- */
+const KEY='wowduo-v1',OLD={next:'home',arm:'gear'};
+let st={checks:{},rep:{},list:'home',seen:[],gf:'me'};
+try{const j=JSON.parse(localStorage.getItem(KEY)||'null');if(j&&j.checks){st.checks=j.checks;st.seen=j.seen||[];st.rep=j.rep||{};st.gf=j.gf||'me';st.list=OLD[j.list]||j.list||'home'}}catch(e){}
 $('brandImg').src=img('icons/classicon_shaman');
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let ref=null,timer=null;
-async function push(){timer=null;try{await ref.set({checks:st.checks,lvl:{s:st.lvl},names:{s:'Deveol'},at:Date.now()});$('syncTxt').textContent='Odškrtnutia sú uložené v tvojom účte.'}catch(e){$('syncTxt').textContent='Odškrtnutia sa ukladajú len v tomto prehliadači.'}}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({...st,v:3}))}catch(e){}if(ref){clearTimeout(timer);timer=setTimeout(push,700)}};
+async function push(){timer=null;try{await ref.set({checks:st.checks,rep:st.rep,names:{s:'Deveol'},at:Date.now()});$('syncTxt').textContent='Odškrtnutia sú uložené v tvojom účte.'}catch(e){$('syncTxt').textContent='Odškrtnutia sa ukladajú len v tomto prehliadači.'}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({...st,v:4}))}catch(e){}if(ref){clearTimeout(timer);timer=setTimeout(push,700)}};
 const isOn=id=>!!(st.checks[id]&&st.checks[id].s);
 const setOn=(id,v)=>{st.checks[id]={s:!!v}};
-const minLv=r=>{const m=/\d+/.exec(r.lv||'');return m?+m[0]:0};
-const later=r=>r.k==='q'&&!isOn(r.id)&&minLv(r)>st.lvl;
-const label=L=>LABEL[L.id]||L.g.h;
-const openCount=L=>L.rows.filter(r=>!isOn(r.id)).length;
-const openRows=new Set(),openFolds=new Set();
 
+/* ---------- PREDMETY ---------- */
+const W={sp:1,nat:.9,fire:.25,hit:9,crit:7,int:.2,mp5:.5};
+const score=s=>Object.keys(W).reduce((a,k)=>a+W[k]*(s&&s[k]||0),0);
+const SK={head:'Hlava',neck:'Krk',shoulder:'Plecia',back:'Plášť',chest:'Hruď',wrist:'Zápästie',hands:'Ruky',waist:'Pás',legs:'Nohy',feet:'Topánky',finger1:'Prsteň',finger2:'Prsteň',trinket1:'Trinket',trinket2:'Trinket',main:'Zbraň',off:'Druhá ruka',relic:'Totem'};
+const LEFT=['head','neck','shoulder','back','chest','wrist'],RIGHT=['hands','waist','legs','feet','finger1','finger2','trinket1','trinket2'],BOTTOM=['main','off','relic'];
+const QN={2:'Uncommon',3:'Rare',4:'Epic',5:'Legendary'};
+const BYID={};for(const k in GEAR)for(const o of GEAR[k])BYID[o.id]=o;
+const wornAll=()=>new Set(Object.values(DEV.gear).map(x=>x.id));
+/* staty noseného kusu: z tabuľky (vrátane Nature SP a procov), inak z armory */
+const wst=x=>BYID[x.id]?BYID[x.id].st:x.st;
+const wsc=k=>DEV.gear[k]?score(wst(DEV.gear[k])):0;
+/* porovnávaj s najslabším z dvojice prsteňov alebo trinketov */
+function rival(sl){const ks=Object.keys(SK).filter(k=>SK[k]===sl);return ks.reduce((a,b)=>wsc(b)<wsc(a)?b:a)}
+const gain=(o,sl,k)=>score(o.st)-wsc(k||rival(sl));
+const SN={sp:'SP',nat:'Nature SP',fire:'Fire SP',hit:'% hit',crit:'% crit',int:'Int',mp5:'mp5',sta:'Sta'};
+const stl=s=>Object.keys(SN).filter(k=>s&&s[k]).map(k=>num(s[k])+' '+SN[k]).join(', ').replace(/ %/g,' %')||'bez statov pre Elemental';
+const Q=()=>img('icons/inv_misc_questionmark');
+function pic(id,remote,size=48){const src=HAVE.has(id)?(DATA?DATA['gear/'+id]:`img/gear/${id}.jpg`):remote||Q();return `<img src="${esc(src)}" alt="" width="${size}" height="${size}" data-fb="q">`}
+document.addEventListener('error',e=>{const t=e.target;if(t.dataset&&t.dataset.fb){const f=t.dataset.fb;delete t.dataset.fb;t.src=f==='q'?Q():img('icons/classicon_shaman')}},true);
+const pre=sl=>GEAR[sl].filter(o=>!o.raid&&!o.late);
+/* najlepší dostupný kus na slot pred raidom, ktorý ešte nenosíš */
+function upgrades(){const worn=wornAll(),out=[];
+ for(const sl of new Set(Object.values(SK))){const n=sl==='Prsteň'||sl==='Trinket'?2:1;
+  const c=pre(sl).filter(o=>!worn.has(o.id)&&!isOn('own-'+o.id)&&!(o.th)).sort((a,b)=>score(b.st)-score(a.st)),ks=Object.keys(SK).filter(k=>SK[k]===sl).sort((a,b)=>wsc(a)-wsc(b));
+  /* druhý prsteň či trinket sa meria s druhým najslabším, ktorý nosíš */
+  c.slice(0,n).forEach((o,i)=>{const g=gain(o,sl,ks[i]);if(g>=1)out.push({o,sl,g,k:ks[i]})})}
+ return out.sort((a,b)=>b.g-a.g)}
+const upRow=({o,sl,g,k},w='')=>`<li class="up q-${QN[o.q]}"><span class="ico">${pic(o.id,'',44)}</span><button class="ub" data-slot="${k||rival(sl)}"><span class="slab">${esc(w||sl)}</span><span class="inm">${esc(o.n)}</span>${w?'':`<span class="isrc">${esc(o.src)}</span>`}</button><span class="dl${g<1?' neg':''}">${g>=0?'+':''}${Math.round(g)}<small>bodov</small></span></li>`;
+
+/* ---------- SPOLOČNÉ ---------- */
 const CHECK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const ck=r=>`<button class="ck s${later(r)?' low':''}" data-id="${r.id}" aria-pressed="${isOn(r.id)}" aria-label="${esc(r.n)}">${CHECK}</button>`;
-function chips(r,ctx){let h=ctx?`<span class="c lst">${esc(label(LIST_OF[r.id]))}</span>`:'';
- if(r.k==='g')return h+`<span class="c">${esc(r.sl)}</span>`;
- if(r.lv&&r.lv!=='—')h+=`<span class="c">lvl ${esc(r.lv)}</span>`;
- if(r.e)h+='<span class="c el">elite</span>';
- return h}
-const details=r=>r.k==='q'?`<div class="det">${r.t?`<p>${esc(r.t)}</p>`:''}<p><span class="k">Kde</span> ${esc(r.w)}</p>${r.r?`<p><span class="k">Odmena</span> ${esc(r.r)}</p>`:''}</div>`:`<div class="det"><p><span class="k">Zdroj</span> ${esc(r.src)}</p>${r.alt?`<p>${esc(r.alt)}</p>`:''}</div>`;
-function taskHTML(r,ctx){const x=openRows.has(r.id);
- return `<li class="task${isOn(r.id)?' done':''}${x?' open':''}"><div class="cks">${ck(r)}</div><button class="tb" data-exp="${r.id}" aria-expanded="${x}"><span class="tt">${r.k==='g'?itemImg(r,'ti'):''}${esc(r.n)}</span><span class="chips">${chips(r,ctx)}</span><span class="meta">${esc(r.k==='q'?r.w:r.src)}</span></button><div class="side2"><span class="exp" aria-hidden="true">▾</span></div>${x?details(r):''}</li>`}
-const ul=(rows,ctx)=>`<ul class="tasks">${rows.map(r=>taskHTML(r,ctx)).join('')}</ul>`;
-const fold=(key,title,rows)=>rows.length?`<details class="fold" data-fold="${key}"${openFolds.has(key)?' open':''}><summary>${title} (${rows.length})</summary>${ul(rows)}</details>`:'';
-const prog=(d,t,c='q',w='hotové')=>`<div class="lprog"><div class="bar ${c}"><i style="width:${t?Math.round(d/t*100):0}%"></i></div><span>${d} / ${t} ${w}</span></div>`;
-const tips=n=>n&&n.length?`<details class="tips"><summary>Tipy k tejto časti (${n.length})</summary>${n.map(([c,t])=>`<div class="note ${c}">${t}</div>`).join('')}</details>`:'';
-const head=(cr,h,lead='')=>`<div class="lh"><div class="crumb">${cr}</div><h1>${h}</h1>${lead?`<p class="lead">${lead}</p>`:''}`;
+const head=(cr,h,lead='')=>`<div class="lh"><div class="crumb">${cr}</div><h1>${h}</h1>${lead?`<p class="lead">${lead}</p>`:''}</div>`;
+const wayBtn=w=>w?`<button class="way" data-way="/way ${esc(w)}">/way ${esc(w)}</button>`:'';
+const task=([id,n,t,w])=>`<li class="task${isOn(id)?' done':''}"><div class="cks"><button class="ck s" data-id="${id}" aria-pressed="${isOn(id)}" aria-label="${esc(n)}">${CHECK}</button></div><div class="tb"><span class="tt">${esc(n)}</span><span class="meta" style="white-space:normal">${esc(t)}</span>${wayBtn(w)}</div></li>`;
+const stepsHTML=k=>{const s=STEPS[k],d=s.rows.filter(r=>isOn(r[0])).length;return `<h2 class="sec">${esc(s.h)}</h2>${s.lead?`<p class="lead">${esc(s.lead)}</p>`:''}<div class="lprog" style="margin-top:10px"><div class="bar q"><i style="width:${d/s.rows.length*100}%"></i></div><span>${d} / ${s.rows.length} hotové</span></div><ul class="tasks">${s.rows.map(task).join('')}</ul>`};
+const prof=n=>(DEV.prof.find(p=>p[0]===n)||[n,0,300]);
+const when=()=>{const d=new Date(DEV.at);return isNaN(d)?DEV.at:d.toLocaleString('sk-SK',{day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit'})};
+const rank=(s,t)=>((DEV.spec.find(x=>x[0]===s)||[0,0,[]])[2].find(x=>x[0]===t)||[0,0])[1];
+const hitNow=()=>Object.values(DEV.gear).reduce((a,x)=>a+(wst(x).hit||0),0)+rank('Restoration','Tidal Focus');
+const split=()=>DEV.spec.map(s=>s[1]).join('/');
+const setN=()=>Object.values(DEV.gear).filter(x=>x.id>=227001&&x.id<=227008).length;
+const tile=(b,s)=>`<div class="tile"><b>${b}</b><span>${s}</span></div>`;
+
+/* ---------- PREHĽAD ---------- */
+function newsHTML(){const un=NEWS.filter(n=>!st.seen.includes(n.id)).slice(0,1);
+ return un.map(n=>{const d=n.date.split('-');return `<section class="news"><article class="nw ${n.mood}"><img src="${img('icons/classicon_shaman')}" alt="" width="44" height="44" style="border-radius:4px"><div><span class="say">${n.mood==='nerf'?'Nerf':'Buff'}${n.spec?': '+esc(n.spec):''}</span><b class="t">${esc(n.title)}</b><ul>${n.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul><span class="meta">${+d[2]}. ${+d[1]}. ${d[0]} · <a href="${esc(n.src)}" target="_blank" rel="noopener">Blizzard</a></span></div><button class="btn ghost small x" data-seen="${esc(n.id)}">Prečítané</button></article></section>`}).join('')}
+const missEnch=()=>PREP.ench.filter(([k])=>DEV.gear[k]&&!DEV.gear[k].ench.length&&k!=='off'&&k!=='main');
+function viewHome(){const u=upgrades(),m=missEnch(),s=DEV.stats;
+ return `<div class="cur" style="margin-top:0"><div class="hero"><img class="av2" src="${esc(DEV.avatar)}" alt="" data-fb="c"><div><h2>${esc(DEV.name)} ${esc(DEV.surname)}</h2><p>Level ${DEV.level} ${esc(DEV.race)} ${esc(DEV.cls)}, EU ${esc(DEV.realm)}${DEV.guild?`, ${esc(DEV.guild)}`:''}</p><p>Armory: ${when()}</p></div><div class="hrow" style="flex:none;margin:0"><button class="btn ghost small" data-refresh>Obnoviť</button><a class="btn ghost small" href="${esc(DEV.url)}" target="_blank" rel="noopener">Armory</a></div></div>
+ <div class="tiles">${tile(s.sp,'spell power')}${tile(num(hitNow())+' %','spell hit, cap 16–17 %')}${tile(num(s.hp),'život')}${tile(num(s.mana),'mana')}${tile(split(),'talenty')}${tile(setN()+' / 8','The Five Thunders')}</div></div>${newsHTML()}
+ <h2 class="sec">Najväčšie upgrady</h2><ul class="ups">${u.slice(0,6).map(x=>upRow(x)).join('')||'<li class="up">Pred raidom už nemáš čo zlepšiť.</li>'}</ul><button class="nextl" data-go="gear"><b>Celá výbava</b><span>→</span></button>
+ ${m.length?`<h2 class="sec">Chýbajúce enchanty</h2><p class="lead">Bez enchantu máš: ${m.map(([k])=>SK[k].toLowerCase()).join(', ')}. Začni zápästím (+16 SP) a rukami (+20 Nature SP), hruď a topánky si spravíš sám.</p><button class="nextl" data-go="prep"><b>Enchanty a príprava na raid</b><span>→</span></button>`:''}
+ <h2 class="sec">Reputácie, na ktorých záleží</h2><div class="grid">${REP.filter(r=>r.pri===1).map(r=>`<article class="card repc"><h3>${esc(r.n)}</h3><p>${esc(r.why)}</p>${repBar(r)}</article>`).join('')}</div><button class="nextl" data-go="rep"><b>Všetky reputácie</b><span>→</span></button>`}
 
 /* ---------- VÝBAVA ---------- */
-const itm=r=>IT.rows[r.id]||{i:IT.extra.unknown,q:null};
-const qcls=r=>'q-'+(itm(r).q||'unk');
-const ico=r=>img('icons/'+itm(r).i);
-const itemImg=(r,c)=>`<img class="${c} ${qcls(r)}" src="${ico(r)}" alt="" width="26" height="26">`;
-const SETS={'prebis-0':['Elemental','spec-ele'],'prebis-1':['Enhancement','spec-enh'],'prebis-2':['Restoration','spec-resto'],'leveling-0':['Leveling','spec-lvl']};
-const SLOTMAP={'Hlava':'head','Krk':'neck','Plecia':'shoulder','Plášť':'back','Hruď':'chest','Zápästie':'wrist','Ruky':'hands','Pás':'waist','Nohy':'legs','Topánky':'feet','Prsteň':'finger','Trinket':'trinket','Zbraň':'main','2H':'main','Off-hand':'off','Totem':'relic','Set':'extra'};
-const SLOTNAME={head:'Hlava',neck:'Krk',shoulder:'Plecia',back:'Plášť',chest:'Hruď',wrist:'Zápästie',hands:'Ruky',waist:'Pás',legs:'Nohy',feet:'Topánky',finger1:'Prsteň',finger2:'Prsteň',trinket1:'Trinket',trinket2:'Trinket',main:'Hlavná ruka',off:'Druhá ruka',relic:'Totem'};
-const LEFT=['head','neck','shoulder','back','chest','wrist'],RIGHT=['hands','waist','legs','feet','finger1','finger2','trinket1','trinket2'],BOTTOM=['main','off','relic'];
-function buckets(L){const b={extra:[]},cnt={finger:0,trinket:0};
- for(const r of L.rows){const m=/^(.*?)\s*(?:(\d)|\(.*\))?\s*$/.exec(r.sl);let key=SLOTMAP[m[1].trim()]||'extra';
-  if(key==='finger'||key==='trinket')key+=(m[2]||String(1+(cnt[key]++%2)));(b[key]=b[key]||[]).push(r)}
- return b}
-function slotHTML(key,rows){
- if(!rows||!rows.length)return `<div class="sl empty"><span class="ico"><img src="${img('slots/'+key.replace(/\d/,''))}" alt="" width="48" height="48"></span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">—</span></span></div>`;
- const open=rows.filter(r=>!isOn(r.id)),show=open[0]||rows[rows.length-1],have=!open.length;
- return `<button class="sl ${qcls(show)}${have?' have':''}" data-slot="${key}" aria-label="${esc(SLOTNAME[key]+': '+show.n+(have?', mám':''))}"><span class="ico"><img src="${ico(show)}" alt="" width="48" height="48"><i class="chk">✓</i>${rows.length>1?`<b class="more">+${rows.length-1}</b>`:''}</span><span><span class="slab">${SLOTNAME[key]}</span><span class="inm">${esc(show.n)}</span><span class="isrc">${esc(show.src)}</span></span></button>`}
-const setList=()=>LISTS.find(x=>x.id===(SETS[st.armSet]?st.armSet:'prebis-0'));
-function viewArmory(){
- const L=setList(),b=buckets(L),rows=L.rows,have=rows.filter(r=>isOn(r.id)).length,[sn,si]=SETS[L.id];
- const tabs=Object.entries(SETS).map(([id,[n,ic]])=>`<button data-set="${id}" aria-pressed="${id===L.id}"><img src="${img('icons/'+IT.extra[ic])}" alt="">${n}</button>`).join('');
- const cmp=L.sec.id==='prebis'&&CMP.find(c=>c.h===L.g.h);
- let h=head('Výbava','Deveol')+`<div class="ahead"><div class="seg" role="group" aria-label="Sada">${tabs}</div><div class="seg" role="group" aria-label="Zobrazenie"><button data-armmode="doll" aria-pressed="${st.armMode!=='list'}">Postava</button><button data-armmode="list" aria-pressed="${st.armMode==='list'}">Zoznam</button></div></div>${tips(L.sec.notes)}${cmp?`<div class="hrow"><button class="btn ghost small" data-cmp="${cmp.id}">Porovnať zdroje</button></div>`:''}</div>`;
- if(st.armMode==='list'){const open=rows.filter(r=>!isOn(r.id));return h+prog(have,rows.length,'s','mám')+(open.length?ul(open):'<div class="tasks"><div class="empty"><b>Všetko máš</b></div></div>')+fold(L.id+':done','Mám',rows.filter(r=>isOn(r.id)))}
- const extras=(b.extra||[]).map(r=>`<button class="sl ${qcls(r)}${isOn(r.id)?' have':''}" data-slot="extra" data-row="${r.id}"><span class="ico"><img src="${ico(r)}" alt="" width="36" height="36"><i class="chk">✓</i></span><span><span class="slab">${esc(r.sl)}</span><span class="inm">${esc(r.n)}</span></span></button>`).join('');
- return h+`<div class="arm s"><div class="col l">${LEFT.map(k=>slotHTML(k,b[k])).join('')}</div>
- <div class="center"><div class="emb"><img src="${img('icons/classicon_shaman')}" alt=""></div><div class="cname">Deveol</div><div class="csub">Level ${st.lvl} · Orc Shaman · Horde</div><div class="cspec"><img src="${img('icons/'+IT.extra[si])}" alt="">${sn}</div>${prog(have,rows.length,'s','mám')}${extras?`<div class="extras">${extras}</div>`:''}</div>
- <div class="col r">${RIGHT.map(k=>slotHTML(k,b[k])).join('')}</div><div class="col b">${BOTTOM.map(k=>slotHTML(k,b[k])).join('')}</div></div>
- <p class="hint">Klikni na slot a uvidíš zdroj aj náhradu. Sivý rámik má ilustračnú ikonu, lebo predmet je nový vo WoW Forever.</p>`}
+function slotHTML(k){const x=DEV.gear[k],sl=SK[k],worn=wornAll();
+ const c=pre(sl).filter(o=>!worn.has(o.id)&&!o.th).map(o=>gain(o,sl,k)).sort((a,b)=>b-a),g=c.length?Math.round(c[0]):0;
+ const two=k==='off'&&!x&&DEV.gear.main&&DEV.gear.main.t==='TWOHWEAPON';
+ const tag=g>=1?`<b class="gain">+${g}</b>`:x?'<b class="best">max</b>':'';
+ if(!x)return `<button class="sl empty" data-slot="${k}"><span class="ico"><img src="${img('slots/'+k.replace(/\d/,''))}" alt="" width="48" height="48">${tag}</span><span><span class="slab">${sl}</span><span class="inm">${two?'obojručná zbraň':'prázdne'}</span></span></button>`;
+ return `<button class="sl q-${x.q}" data-slot="${k}" aria-label="${esc(sl+': '+x.n)}"><span class="ico">${pic(x.id,x.ic)}${tag}</span><span><span class="slab">${sl}</span><span class="inm">${esc(x.n)}</span><span class="isrc">${esc(x.ench[0]||stl(x.st))}</span></span></button>`}
+function viewGear(){const u=upgrades(),by={};
+ for(const x of u){const p=x.o.src.split(' – ')[0].replace(/^Upper /,'').replace(/ East$/,'').replace(/ \(.*/,'').replace(/ \d+$/,'');(by[p]=by[p]||[]).push(x)}
+ const places=Object.entries(by).map(([p,a])=>[p,a,a.reduce((s,x)=>s+x.g,0)]).sort((a,b)=>b[2]-a[2]);
+ return head('Podľa armory, '+when(),'Výbava','Vidíš, čo máš na sebe. Zelené číslo je, o koľko bodov sa dá slot zlepšiť ešte pred raidom.')+`<div class="arm s"><div class="col l">${LEFT.map(slotHTML).join('')}</div>
+ <div class="center"><div class="emb"><img src="${esc(DEV.avatar)}" alt="" data-fb="c"></div><div class="cname">${esc(DEV.name)}</div><div class="csub">${esc(DEV.race)} ${esc(DEV.cls)} ${DEV.level}</div><div class="cspec"><img src="${img('icons/spell_nature_lightning')}" alt="">Elemental ${split()}</div><div class="csub">${DEV.stats.sp} SP, ${num(hitNow())} % hit</div></div>
+ <div class="col r">${RIGHT.map(slotHTML).join('')}</div><div class="col b">${BOTTOM.map(slotHTML).join('')}</div></div>
+ <p class="hint">Klikni na slot a uvidíš všetky možnosti aj z raidu.</p>
+ ${DEV.gear.main&&DEV.gear.main.t==='TWOHWEAPON'?`<div class="card full"><h3>Začni zbraňou</h3><p>${esc(DEV.gear.main.n)} dáva ${DEV.gear.main.st.sp||0} spell power. Jednoručka z dungeonu má 66 až 72 a druhá ruka ďalších 15 až 18.</p></div>`:''}
+ <h2 class="sec">Kam ísť</h2><div class="grid">${places.map(([p,a,t])=>`<section class="card"><div class="gh"><h3>${esc(p)}</h3><span class="gph">+${Math.round(t)}</span></div><ul class="ups">${a.map(x=>`<li class="up q-${QN[x.o.q]}"><span class="ico">${pic(x.o.id,'',44)}</span><button class="ub" data-slot="${x.k}"><span class="slab">${x.sl}</span><span class="inm">${esc(x.o.n)}</span><span class="isrc">${esc(x.o.src.split(' – ').slice(1).join(' – ')||x.o.src)}</span></button><span class="dl">+${Math.round(x.g)}</span></li>`).join('')}</ul></section>`).join('')}</div>
+ <h2 class="sec">The Five Thunders: ${setN()} z 8</h2><div class="card full"><p>${[[2,'+8 na všetky odolnosti'],[3,'8 mp5'],[4,'šanca na +65 SP na 10 s'],[5,'odzbrojenie útočníka'],[6,'+23 SP']].map(([n,t])=>`<span class="${setN()>=n?'yes':'no'}">${n} kusy: ${t}</span>`).join('<br>').replace(/([56]) kusy/g,'$1 kusov')}</p><p class="hint">Body kusov tieto bonusy nerátajú. Keď si mieriš na 6 kusov, nemeň zápästie, ruky ani pás.</p></div><button class="nextl" data-go="t05"><b>Postup Tier 0.5</b><span>→</span></button>`}
 let slotOpen=null;
-function slotDialog(){if(!slotOpen)return;const L=setList(),{key,rowId}=slotOpen,rows=rowId?ROWS.filter(r=>r.id===rowId):buckets(L)[key]||[];
- $('itemSlot').textContent=`${SLOTNAME[key]||'Ďalšie'} · ${SETS[L.id][0]}`;
- $('itemBody').innerHTML=rows.map(r=>{const it=itm(r),hv=isOn(r.id);return `<div class="itm ${qcls(r)}"><span class="ico"><img src="${ico(r)}" alt="" width="56" height="56"></span><div><b class="inm">${esc(r.n)}</b><p>${esc(r.src)}</p>${r.alt?`<p class="hint">${esc(r.alt)}</p>`:''}<div class="btns"><button class="btn${hv?'':' ghost'}" data-have="${r.id}" aria-pressed="${hv}">${hv?'✓ Mám':'Označiť: mám'}</button>${it.id?`<a class="btn ghost" href="https://www.wowhead.com/classic/item=${it.id}" target="_blank" rel="noopener">Wowhead (Classic)</a>`:''}</div></div></div>`}).join('')}
+function slotDialog(){if(!slotOpen)return;const k=slotOpen,sl=SK[k],x=DEV.gear[k],worn=wornAll(),en=PREP.ench.find(e=>e[0]===k);
+ $('itemSlot').textContent=sl;
+ const row=o=>{const g=gain(o,sl,k),on=worn.has(o.id),own=isOn('own-'+o.id);return `<div class="itm q-${QN[o.q]}"><span class="ico">${pic(o.id,'',56)}</span><div><b class="inm">${esc(o.n)}</b><span class="dl${g<1?' neg':''}" style="text-align:left">${on?'nosíš':(g>=0?'+':'')+Math.round(g)}</span><p class="stl">${stl(o.st)}</p><p>${esc(o.src)}</p>${o.note?`<p class="hint">${esc(o.note)}</p>`:''}<div class="btns">${on?'':`<button class="btn${own?'':' ghost'} small" data-own="${o.id}" aria-pressed="${own}">${own?'✓ Mám v batohu':'Mám'}</button>`}<a class="btn ghost small" href="https://warcraftmaps.com/item/${o.id}" target="_blank" rel="noopener">Detail</a></div></div></div>`};
+ const srt=a=>a.sort((a,b)=>score(b.st)-score(a.st)),sec=(t,a)=>a.length?`<h3 class="slab" style="margin-top:18px;font-size:13px">${t}</h3>${srt(a).map(row).join('')}`:'';
+ const L=GEAR[sl];
+ $('itemBody').innerHTML=(x?`<div class="itm q-${x.q}"><span class="ico">${pic(x.id,x.ic,56)}</span><div><b class="inm">${esc(x.n)}</b><p class="stl">Nosíš: ${stl(wst(x))}</p>${x.fx.map(f=>`<p class="hint">${esc(f)}</p>`).join('')}<p>${x.ench.length?`Enchant: ${esc(x.ench.join(', '))}`:en&&k!=='main'?`<span class="no">Bez enchantu.</span> ${esc(en[1])} (${esc(en[2])})`:''}</p></div></div>`:'<p>Slot je prázdny.</p>')
+ +sec('Pred raidom',L.filter(o=>!o.raid&&!o.late))+sec('Dlhší cieľ',L.filter(o=>o.late))+sec('Raid',L.filter(o=>o.raid))}
+
+/* ---------- REPUTÁCIE ---------- */
+const STD=['Neutral','Friendly','Honored','Revered','Exalted'],MAX=[3000,6000,12000,21000,1000];
+function repNow(r){if(r.arm&&DEV.rep[r.arm]){const [,s,v,m]=DEV.rep[r.arm];return {s,v,m,live:true}}const x=st.rep[r.id];return x?{s:STD[x[0]],v:x[1],m:MAX[x[0]]}:null}
+function repBar(r){const n=repNow(r);if(!n)return '<p class="hint">Stupeň zatiaľ nie je vyplnený.</p>';
+ return `<div class="repb"><b class="yes">${esc(n.s)}</b><div class="bar"><i style="width:${Math.min(100,n.v/n.m*100)}%"></i></div><span>${num(n.v)} / ${num(n.m)}</span></div>`}
+function repCard(r){const n=repNow(r),i=n?STD.indexOf(n.s):-1,left=n?n.m-n.v:0,x=st.rep[r.id]||[0,0];let nx='';
+ if(n&&i>=0&&i<4){nx=`<p>Do ${STD[i+1]} chýba <b>${num(left)}</b>.${r.cloth?` To je ${Math.ceil(left/50)}-krát odovzdať 20 Runecloth, spolu ${num(Math.ceil(left/50)*20)} kusov (${esc(r.cloth)}).`:''}</p>`}
+ const goal=r.id==='argent'&&n?(i>=2?'<p class="yes">Honored máš, 4. časť Tier 0.5 je odomknutá.</p>':''):'';
+ return `<article class="card repc"><h3>${esc(r.n)}${n&&n.live?'<span class="c good">z armory</span>':''}</h3><p>${esc(r.why)}</p>${repBar(r)}${nx}${goal}
+ ${r.arm?'':`<div class="repf"><select data-reps="${r.id}" aria-label="Stupeň, ${esc(r.n)}">${st.rep[r.id]?'':'<option value="">Vyber stupeň</option>'}${STD.map((s,j)=>`<option value="${j}"${st.rep[r.id]&&x[0]===j?' selected':''}>${s}</option>`).join('')}</select><input data-repv="${r.id}" type="number" inputmode="numeric" min="0" max="${MAX[x[0]]}" value="${x[1]}" aria-label="Body, ${esc(r.n)}"></div>`}
+ ${r.how.length?`<p class="k" style="margin-top:12px">Ako na to</p><ul>${r.how.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}
+ ${r.rew.length?`<p class="k" style="margin-top:12px">Odmeny</p><ul>${r.rew.map(([a,b])=>`<li><b>${esc(a)}:</b> ${esc(b)}</li>`).join('')}</ul>`:''}
+ ${r.warn?`<p class="hint">${esc(r.warn)}</p>`:''}${wayBtn(r.way)}<p class="hint"><a href="${r.src}" target="_blank" rel="noopener">Zdroj</a></p></article>`}
+function viewRep(){const g=(t,p)=>`<h2 class="sec">${t}</h2><div class="grid">${REP.filter(r=>r.pri===p).map(repCard).join('')}</div>`;
+ return head('Hyjal, Plaguelands a mestá','Reputácie','Mestá sa berú z armory. Ostatné frakcie armory neukazuje, tie si vyplň podľa hry.')+g('Dajú ti gear',1)+g('Oplatí sa popri tom',2)+g('Pre Elemental netreba',3)}
+
+/* ---------- TIER 0.5, PRÍPRAVA, RAID, LW ---------- */
+function viewT05(){const g=DEV.gear,H={227001:'Bindings',227006:'Gauntlets',227008:'Cord'};const have=new Set(Object.values(g).map(x=>x.id));
+ return head('The Five Thunders','Tier 0.5',`Máš na sebe ${setN()} z 8 kusov. Po 3. časti ich bude 6 a s nimi bonus +23 SP.`)+`<div class="card full"><p>${[227001,227008,227006,227007,227005,227003,227002,227004].map(i=>{const o=BYID[i];return o?`<span class="${have.has(i)?'yes':'no'}">${have.has(i)?'✓':'○'} ${esc(o.n)}</span>`:''}).filter(Boolean).join('<br>')}</p></div>${stepsHTML('t3')}${stepsHTML('t4')}<p class="hint"><a href="https://warcraftmaps.com/guides/tier-0-5/shaman" target="_blank" rel="noopener">Celý postup na WarcraftMaps</a></p>`}
+function viewPrep(){const h=hitNow(),need=Math.max(0,16-h);
+ return head('Hyjal Summit, Barrow Deeps, Onyxia','Príprava na raid','Hyjal Summit ani Barrow Deeps nemajú kľúč. Reset je v stredu o 5:00.')+`<div class="card full"><h3>Spell hit</h3><div class="repb"><b class="${need?'no':'yes'}">${num(h)} %</b><div class="bar"><i style="width:${Math.min(100,h/16*100)}%"></i></div><span>cap 16–17 %</span></div><p>${need?`Na bossov chýba aspoň ${num(need)} %. ${rank('Restoration','Tidal Focus')} % máš z talentu Tidal Focus, zvyšok je výbava.`:'Cap máš.'}</p><p class="hint">Hit nájdeš napríklad na Robes of Dark Summons, Mastersmith's Hammer a Gauntlets of The Five Thunders.</p></div>
+ <h2 class="sec">Enchanty</h2><table class="gt"><thead><tr><th>Slot</th><th>Enchant</th><th>Teraz máš</th></tr></thead><tbody>${PREP.ench.map(([k,n,e,hw])=>{const x=DEV.gear[k];return `<tr><td>${SK[k]}</td><td><b>${esc(n)}</b><small>${esc(e)}. ${esc(hw)}</small></td><td>${!x?'<small>prázdny slot</small>':x.ench.length?`<span class="yes">✓ ${esc(x.ench[0])}</span>`:'<span class="no">nič</span>'}</td></tr>`}).join('')}</tbody></table>
+ <h2 class="sec">Flašky, jedlo a oleje</h2><table class="gt"><tbody>${PREP.cons.map(([n,e,w])=>`<tr><td>${esc(w)}</td><td><b>${esc(n)}</b><small>${esc(e)}</small></td></tr>`).join('')}</tbody></table>
+ <h2 class="sec">Profesie</h2><div class="tiles">${DEV.prof.map(p=>tile(`${p[1]} / ${Math.max(300,p[2])}`,esc(p[0]))).join('')}</div>${prof('First Aid')[1]<290?'<p class="lead">Dotiahni First Aid, v raide sa hodí Heavy Runecloth Bandage.</p>':''}
+ ${stepsHTML('ony')}<p class="hint"><a href="https://warcraftmaps.com/guides/onyxia-attunement" target="_blank" rel="noopener">Celý postup na WarcraftMaps</a></p>`}
+function viewRaid(){const R={};for(const sl in GEAR)for(const o of GEAR[sl])if(o.raid){const g=gain(o,sl),b=pre(sl).reduce((a,p)=>p.th?a:Math.max(a,score(p.st)),0);((R[o.raid[0]]=R[o.raid[0]]||{})[o.raid[1]]=R[o.raid[0]][o.raid[1]]||[]).push({o,sl,g,top:score(o.st)>b})}
+ return head('Loot pre Elemental','Raidy','Číslo je zisk oproti tomu, čo práve nosíš. Hviezdička znamená, že kus porazí aj najlepší kus spred raidu.')+Object.entries(R).map(([r,B])=>`<h2 class="sec">${esc(r)}</h2><div class="grid">${Object.entries(B).map(([b,a])=>[b,a.filter(x=>x.g>=1).sort((x,y)=>y.g-x.g)]).filter(x=>x[1].length).sort((x,y)=>y[1][0].g-x[1][0].g).map(([b,a])=>`<section class="card"><h3>${esc(b)}</h3><ul class="ups">${a.map(x=>upRow(x,x.sl+(x.top?' ★':''))).join('')}</ul></section>`).join('')}</div>`).join('')
+ +`<div class="card full"><h3>Tier 1: The Spiritcaller's Storm</h3><p>6 kusov, bonusy za 2 až 5. Token na plecia padá z Kathris the Haunted, na topánky z Tracker Stillwind.</p><p class="hint">Loot je vytiahnutý z herných súborov, drop šance ešte nikto nepotvrdil. Obojručné palice a kusy bez statov pre Elemental tu nie sú. <a href="https://warcraftmaps.com/raids/loot" target="_blank" rel="noopener">Celý loot</a></p></div>`}
+function viewLw(){const p=prof('Leatherworking');return head('Profesia','Leatherworking',`Máš ${p[1]} z 300.${p[1]<300?` Chýba ${300-p[1]}.`:''}`)+`<div class="lprog"><div class="bar q"><i style="width:${p[1]/3}%"></i></div><span>${p[1]} / 300</span></div>`+stepsHTML('lw').replace(/<h2 class="sec">.*?<\/h2>/,'')+`<button class="nextl" data-go="gold"><b>Čo sa dá predať</b><span>→</span></button>`}
 
 /* ---------- TALENTY, GOLD, CLASSY ---------- */
-const TR=['Elemental','Enhancement','Restoration'];
 const sbar=s=>`<div class="sbar" aria-hidden="true">${s.split('/').map((n,i)=>`<i class="t${i}" style="flex:${n}"></i>`).join('')}</div>`;
 const build=(h,s,t,sub='')=>`<div class="card"><h3>${esc(h)}</h3><div class="split">${s.replace(/\//g,' / ')}</div>${sbar(s)}${t.map(x=>{const m=/^(.+? \d+): ?(.*)$/.exec(x);return m?`<p class="tree"><b>${esc(m[1])}</b><br>${esc(m[2])}</p>`:`<p class="tree">${esc(x)}</p>`}).join('')}${sub?`<p class="hint">${sub}</p>`:''}</div>`;
-function viewTal(){return head('Elemental','Talenty','Na dungeony, sólo a farmenie ostaň pri 33/7/11. Respec rob až pred raidom.')+`</div><div class="grid">
- ${build('Teraz: dungeony, sólo, farmenie','33/7/11',['Elemental 33: Convection 5, Concussion 5, Elemental Alacrity 3, Call of Flame 3, Elemental Focus 1, Trial by Fire 2, Eye of the Storm 3, Earthbound 1, Call of Thunder 1, Lightning Overload 3, Elemental Fury 5, Lightning Mastery 1','Enhancement 7: Thundering Strikes 5, Ancestral Knowledge 2','Restoration 11: Tidal Focus 5, Mindfulness 3, Totemic Focus 2, Water Shield 1'])}
+function viewTal(){return head('Elemental','Talenty','Prvá karta je tvoj build z armory. Respec rob až pred raidom.')+`<div class="grid">
+ ${build('Tvoj build',split(),DEV.spec.map(s=>`${s[0]} ${s[1]}: ${s[2].map(t=>t.join(' ')).join(', ')}`),'Dobrý na dungeony, sólo aj farmenie.')}
  ${build('Raid s Water Shieldom','31/9/11',['Elemental 31: ako 33/7/11, ale bez Earthbound a Trial by Fire len 1','Enhancement 9: Thundering Strikes 5, Ancestral Knowledge 4','Restoration 11: bez zmeny'],'Tvoj pôvodný plán na raid. Presné rozdelenie je dopočítané.')}
  ${build('Raid podľa Timesaveru','32/11/8',SPECS['shaman/elemental'].b[0][2],'Od 16. 12. ho Timesaver odporúča pre raid aj dungeony. Namiesto Water Shieldu má Shamanistic Focus (shocky o 45 % lacnejšie).')}
  ${build('Raid bez Resto shamana','31/4/16',['Restoration 16: Mana Tide Totem, Totemic Focus 5, Water Shield 1','Pre skupinu casterov, ktorej nemá kto dať Mana Tide.'])}</div>
- <div class="card full"><h3>Na čo myslieť</h3><p><b>Hit cap na raid bossov je 17 %.</b> Tidal Focus dá 5 %, z gearu potrebuješ 12 %.</p><p><b>31/9/11 alebo 32/11/8?</b> Zdroje sa nezhodujú a porovnanie DPS chýba. Ak ti dochádza mana medzi pullmi, nechaj si Water Shield.</p><p><b>Nebrať:</b> Reverberation, Elemental Devastation, Elemental Warding.</p></div>
+ <div class="card full"><h3>Na čo myslieť</h3><p><b>31/9/11 alebo 32/11/8?</b> Zdroje sa nezhodujú a porovnanie DPS chýba. Ak ti dochádza mana medzi pullmi, nechaj si Water Shield.</p><p><b>Nebrať:</b> Reverberation, Elemental Devastation, Elemental Warding.</p></div>
  <div class="hrow"><button class="btn ghost small" data-go="spec:shaman/enhancement">Enhancement build</button><button class="btn ghost small" data-go="spec:shaman/restoration">Restoration build</button></div>`}
-const GF=[['all','Všetko'],['me','Pre mňa'],['moby','Moby'],['dungeon','Sólo dungeony'],['skupina','Skupina'],['týždenne','Týždenne'],['výroba','Výroba'],['iná profesia','Iná profesia']];
+const GF=[['me','Pre mňa'],['all','Všetko'],['moby','Moby'],['dungeon','Sólo dungeony'],['skupina','Skupina'],['týždenne','Týždenne'],['výroba','Výroba'],['iná profesia','Iná profesia']];
 function farm(f){const c={test:'<span class="c good">odmerané hráčom</span>',odhad:'<span class="c">odhad z dropov</span>',classic:'<span class="c low">len z Classicu</span>'}[f.c]||'';
- return `<article class="card farm"><div class="gh"><h3>${esc(f.n)}</h3><span class="gph">${f.g?`${f.g} g<small>/h</small>`:`<small>${c?'bez čísla':esc(f.c)}</small>`}</span></div><div class="chips"><span class="c s">${esc(f.sp)}</span><span class="c">lvl ${esc(f.lv)}</span>${c}${f.me?'<span class="c me">pre mňa</span>':''}</div><p><b>${esc(f.w)}</b></p><p>${esc(f.how)}</p>${f.earn?`<p><span class="k">Zisk</span> ${esc(f.earn)}</p>`:''}${f.need?`<p><span class="k">Treba</span> ${esc(f.need)}</p>`:''}${f.warn?`<p><span class="k">Pozor</span> ${esc(f.warn)}</p>`:''}${f.way?`<button class="way" data-way="/way ${esc(f.way)}">/way ${esc(f.way)}</button>`:''}<p class="hint"><a href="${f.src}" target="_blank" rel="noopener">Zdroj</a></p></article>`}
+ return `<article class="card farm"><div class="gh"><h3>${esc(f.n)}</h3><span class="gph">${f.g?`${f.g} g<small>/h</small>`:`<small>${c?'bez čísla':esc(f.c)}</small>`}</span></div><div class="chips"><span class="c s">${esc(f.sp)}</span><span class="c">lvl ${esc(f.lv)}</span>${c}${f.me?'<span class="c me">pre mňa</span>':''}</div><p><b>${esc(f.w)}</b></p><p>${esc(f.how)}</p>${f.earn?`<p><span class="k">Zisk</span> ${esc(f.earn)}</p>`:''}${f.need?`<p><span class="k">Treba</span> ${esc(f.need)}</p>`:''}${f.warn?`<p><span class="k">Pozor</span> ${esc(f.warn)}</p>`:''}${wayBtn(f.way)}<p class="hint"><a href="${f.src}" target="_blank" rel="noopener">Zdroj</a></p></article>`}
 function viewGold(){const a=GOLD.filter(f=>st.gf==='all'||(st.gf==='me'?f.me:f.ty===st.gf)),r=f=>(f.ty==='iná profesia'?-1000:0)+(f.g||0);a.sort((x,y)=>r(y)-r(x));
- return head('Shaman na 60','Gold farmy','Čísla sú odhady za hodinu, nie sľub. Pri každej farme vidíš, či ju niekto odmeral.')+`</div><div class="cur"><h2>Začni týmto</h2><ul class="start"><li><b>Elitní čierni dragonkini</b> v Burning Steppes. Hodia sa pre Elemental aj Skinning a sú odmerané.</li><li><b>Týždenný quest od Pix Xizzix</b>. 10 až 100 g a popri tom prebis z dungeonov.</li><li><b>Blue Dragonscale Helm</b>. Prvý pre seba, ďalšie na predaj.</li></ul></div>
+ return head('Shaman na 60','Gold farmy','Čísla sú odhady za hodinu, nie sľub. Pri každej farme vidíš, či ju niekto odmeral.')+`<div class="cur"><h2>Začni týmto</h2><ul class="start"><li><b>Elitní čierni dragonkini</b> v Burning Steppes. Hodia sa pre Elemental aj Skinning a sú odmerané.</li><li><b>Týždenný quest od Pix Xizzix</b>. 10 až 100 g a popri tom gear z dungeonov.</li><li><b>Blue Dragonscale Helm</b>. Prvý pre seba, ďalšie na predaj.</li></ul></div>
  <div class="fil" role="group" aria-label="Filter">${GF.map(([k,n])=>`<button data-gf="${k}" aria-pressed="${st.gf===k}">${n}</button>`).join('')}</div><div class="grid">${a.map(farm).join('')}</div>
  <div class="card full"><p>Do jedného dungeonu sa dá vojsť najviac 5-krát za hodinu, preto striedaj dva.</p><p>Odhady z WarcraftMaps rátajú s cenami EU PvP Horde, ostatné prevažne s US Alliance. Pred farmou pozri svoj AH.</p></div>`}
-function viewCls(){return head('WoW Forever','Všetky classy','Deväť class, 27 specov. V každom nájdeš talenty, poradie statov a prebis pre Hordu.')+`</div><div class="grid">${Object.entries(CLS).map(([c,[n,col,sp]])=>`<section class="card cls" style="--cc:${col}"><h2><img src="${img('icons/classicon_'+c)}" alt="">${n}</h2>${sp.map(s=>`<button class="sp" data-go="spec:${c}/${slug(s)}">${s}<span>${SPECS[c+'/'+slug(s)].b[0][1]}</span></button>`).join('')}</section>`).join('')}</div>`}
-function viewSpec(k){const o=SPECS[k],[c,s]=k.split('/'),[cn,col,sp]=CLS[c],sn=sp.find(x=>slug(x)===s);
- return `<div class="lh"><div class="crumb">${cn}</div><h1>${sn}</h1></div><div class="fil" role="group" aria-label="Spec">${sp.map(x=>`<button data-go="spec:${c}/${slug(x)}" aria-pressed="${x===sn}">${x}</button>`).join('')}<button data-go="cls">Všetky classy</button></div>
+function viewCls(){return head('WoW Forever','Všetky classy','Deväť class, 27 specov. V každom nájdeš talenty, poradie statov a najlepší gear pred raidom.')+`<div class="grid">${Object.entries(CLS).map(([c,[n,col,sp]])=>`<section class="card cls" style="--cc:${col}"><h2><img src="${img('icons/classicon_'+c)}" alt="">${n}</h2>${sp.map(s=>`<button class="sp" data-go="spec:${c}/${slug(s)}">${s}<span>${SPECS[c+'/'+slug(s)].b[0][1]}</span></button>`).join('')}</section>`).join('')}</div>`}
+function viewSpec(k){const o=SPECS[k],[c,s]=k.split('/'),[cn,,sp]=CLS[c],sn=sp.find(x=>slug(x)===s),wm=k==='druid/feral'?'druid/feral-combat':k;
+ return head(cn,sn)+`<div class="fil" role="group" aria-label="Spec">${sp.map(x=>`<button data-go="spec:${c}/${slug(x)}" aria-pressed="${x===sn}">${x}</button>`).join('')}<button data-go="cls">Všetky classy</button></div>
  <div class="card full"><h3>Poradie statov</h3><p>${esc(o.st)}</p></div>
  <div class="grid">${o.b.map(([kd,sp2,t,d])=>build(kd,sp2,t,'Overené '+esc(d.replace(/ (\w{3}) /,(m,x)=>'. '+({Nov:11,Dec:12}[x]||x)+'. ')))).join('')}</div>
- <div class="card full"><h3>Prebis pre Hordu</h3><table class="gt"><thead><tr><th>Slot</th><th>Najlepší kus</th><th>Náhrada</th></tr></thead><tbody>${o.r.map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b><small>${esc(r[2])}</small></td><td><small>${esc(r[3])}</small></td></tr>`).join('')}</tbody></table></div>
- <p class="hint">Zdroj: <a href="https://timesaver.gg/tools/wow-forever/bis/${k}" target="_blank" rel="noopener">Timesaver – gear</a>, <a href="https://timesaver.gg/guides/wow-forever/${k}/talents" target="_blank" rel="noopener">talenty</a>. Jeden zdroj, bez porovnania s inými.</p>`}
+ <h2 class="sec">Gear pred raidom, Horda</h2><table class="gt"><thead><tr><th>Slot</th><th>Najlepší kus</th><th>Ďalšie možnosti</th></tr></thead><tbody>${BIS[k].map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b><small>${esc(r[2])}</small></td><td><small>${esc(r[3].join(', '))}</small></td></tr>`).join('')}</tbody></table>
+ <p class="hint">Gear: <a href="https://warcraftmaps.com/bis/${wm}" target="_blank" rel="noopener">WarcraftMaps</a> z herných dát, medzi ďalšími možnosťami sú aj raidové kusy. Talenty: <a href="https://timesaver.gg/guides/wow-forever/${k}/talents" target="_blank" rel="noopener">Timesaver</a>.</p>`}
 
-/* ---------- NA RADE + ZOZNAMY ---------- */
-function newsHTML(){const un=NEWS.filter(n=>!st.seen.includes(n.id)).slice(0,2);
- return un.length?`<section class="news" aria-label="Novinky">${un.map(n=>{const d=n.date.split('-');return `<article class="nw ${n.mood}"><img src="${img('icons/classicon_shaman')}" alt="" width="44" height="44" style="border-radius:4px"><div><span class="say">${n.mood==='nerf'?'Nerf':'Buff'}${n.spec?': '+esc(n.spec):''}</span><b class="t">${esc(n.title)}</b><ul>${n.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul><span class="meta">${+d[2]}. ${+d[1]}. ${d[0]} · <a href="${esc(n.src)}" target="_blank" rel="noopener">Blizzard</a></span></div><button class="btn ghost small x" data-seen="${esc(n.id)}">Prečítané</button></article>`}).join('')}</section>`:''}
-const nextQ=()=>QL.filter(L=>['talenty','dalej'].includes(L.sec.id)).flatMap(L=>L.rows).filter(r=>!isOn(r.id)&&!later(r));
-function viewNext(){const gear=LISTS.find(L=>L.id==='prebis-0'),miss=gear.rows.filter(r=>!isOn(r.id)),q=nextQ();
- return head('Prehľad','Na rade')+`</div>${newsHTML()}<div class="cur"><div class="crumb">Elemental</div><h2>Prebis na 60</h2>${prog(gear.rows.length-miss.length,gear.rows.length,'q','mám')}</div>${miss.length?ul(miss.slice(0,5)):''}<button class="nextl" data-go="arm"><b>Celá výbava</b><span>→</span></button>
- <div class="sub"><span>Úlohy a questy</span></div>${q.length?ul(q.slice(0,6),true):'<div class="tasks"><div class="empty"><b>Všetko hotové</b></div></div>'}
- <button class="nextl" data-go="gold"><b>Kde zarobiť gold</b><span>→</span></button>`}
-function viewList(L){const s=L.sec,open=L.rows.filter(r=>!isOn(r.id)&&!later(r)),dn=L.rows.filter(r=>isOn(r.id));
- return head(esc(s.h),esc(label(L)),esc(s.lead))+prog(dn.length,L.rows.length)+tips(s.notes)+'</div>'+(open.length?ul(open):'<div class="tasks"><div class="empty"><b>Hotovo</b></div></div>')+fold(L.id+':later','Neskôr, na vyšší level',L.rows.filter(later))+fold(L.id+':done','Hotové',dn)}
-function sideHTML(){const cur=st.list,ic=n=>`<img src="${img('icons/'+n)}" alt="" style="width:18px;height:18px;border-radius:4px">`;
- const it=(id,i,n,c='',on=cur===id)=>`<button class="li" data-go="${id}" aria-current="${on}"><span class="ic">${i}</span><span class="nm">${esc(n)}</span>${c}</button>`;
- const ct=n=>n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>';
- let h=it('next',ic('inv_bannerpvp_01'),'Na rade')+it('arm',ic('classicon_shaman'),'Výbava',ct(openCount(LISTS.find(L=>L.id==='prebis-0'))))+it('tal',ic(IT.extra['spec-ele']),'Talenty')+it('gold',ic('inv_misc_coin_02'),'Gold farmy')+it('cls',ic(IT.extra['spec-lvl']),'Všetky classy','',cur==='cls'||cur.startsWith('spec:'));
- for(const [t,secs] of NAV)h+=`<h3>${t}</h3>`+secs.flatMap(x=>QL.filter(L=>L.sec.id===x)).map(L=>it(L.id,'<span class="dot"></span>',label(L),ct(openCount(L)))).join('');
- return h}
-function render(){
- const L=QL.find(x=>x.id===st.list),sp=/^spec:(.+)$/.exec(st.list||'');
- const V={next:viewNext,arm:viewArmory,tal:viewTal,gold:viewGold,cls:viewCls};
- if(!V[st.list]&&!L&&!(sp&&SPECS[sp[1]]))st.list='next';
- $('view').innerHTML=V[st.list]?V[st.list]():L?viewList(L):viewSpec(sp[1]);
- $('view').classList.toggle('wide',!L&&st.list!=='next');
+/* ---------- MENU A VYKRESLENIE ---------- */
+const V={home:viewHome,gear:viewGear,rep:viewRep,t05:viewT05,prep:viewPrep,raid:viewRaid,tal:viewTal,lw:viewLw,gold:viewGold,cls:viewCls};
+function sideHTML(){const ic=n=>`<img src="${img('icons/'+n)}" alt="" style="width:18px;height:18px;border-radius:4px">`,ct=n=>n?`<span class="ct">${n}</span>`:'<span class="ct ok">✓</span>',op=(...k)=>k.flatMap(x=>STEPS[x].rows).filter(r=>!isOn(r[0])).length;
+ const it=(id,i,n,c='')=>`<button class="li" data-go="${id}" aria-current="${st.list===id||id==='cls'&&st.list.startsWith('spec:')}"><span class="ic">${ic(i)}</span><span class="nm">${n}</span>${c}</button>`;
+ return it('home','inv_bannerpvp_01','Prehľad')+it('gear','classicon_shaman','Výbava',ct(upgrades().length))+it('rep','inv_jewelry_talisman_07','Reputácie')+`<h3>Pred raidom</h3>`+it('t05','inv_helmet_04','Tier 0.5',ct(op('t3','t4')))+it('prep','inv_misc_rune_07','Príprava na raid',ct(op('ony')))+it('raid','inv_hammer_06','Raidový loot')+`<h3>Postava</h3>`+it('tal','spell_nature_lightning','Talenty')+it('lw','inv_chest_leather_08','Leatherworking',ct(op('lw')))+it('gold','inv_misc_coin_02','Gold farmy')+it('cls','inv_misc_book_09','Všetky classy')}
+function render(){const sp=/^spec:(.+)$/.exec(st.list||'');
+ if(!V[st.list]&&!(sp&&SPECS[sp[1]]))st.list='home';
+ $('view').innerHTML=V[st.list]?V[st.list]():viewSpec(sp[1]);
+ $('view').classList.toggle('wide',st.list!=='lw'&&st.list!=='t05');
  if($('itemDlg').open)slotDialog();
  $('side').innerHTML=sideHTML();
- const d=ROWS.filter(r=>isOn(r.id)).length,t=ROWS.length;
- if(!(document.activeElement&&document.activeElement.id==='lvl'))$('party').innerHTML=`<div class="pc s"><span class="av">De</span><span class="nm">Deveol</span><label class="lv"><span>lvl</span><input id="lvl" type="number" min="1" max="60" inputmode="numeric" value="${st.lvl}" aria-label="Level"></label><div class="pb"><div class="bar"><i style="width:${Math.round(d/t*100)}%"></i></div>${d}/${t}</div></div>`;
-}
+ $('party').innerHTML=`<div class="pc s"><span class="av">De</span><span class="nm">Deveol</span><span class="lv">lvl ${DEV.level}</span><div class="pb">${DEV.stats.sp} SP</div></div>`}
+
+/* ---------- ARMORY NAŽIVO ---------- */
+async function pull(say){for(const u of LIVE){try{const r=await fetch(u+'?t='+Math.floor(Date.now()/3e5),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();if(!d.gear||!d.rep)throw 0;
+   const nw=d.at!==DEV.at;if(d.at>=DEV.at&&nw){DEV=d;render()}if(say)toast(nw?'Načítané z armory: '+when():'Novšie údaje armory ešte nemá');return}catch(e){}}
+ if(say)toast('Odtiaľto sa armory načítať nedá, údaje sú z '+when())}
 
 /* ---------- AKCIE ---------- */
 let undo=null,toastT=null;
 function toast(m,f){$('toastTxt').textContent=m;undo=f||null;$('toastUndo').hidden=!f;$('toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('on'),4200)}
 $('toastUndo').addEventListener('click',()=>{if(undo)undo();undo=null;$('toast').classList.remove('on')});
-function toggle(id,root){const was=isOn(id),r=ROWS.find(x=>x.id===id);setOn(id,!was);save();render();document.querySelector(`${root} [data-id="${id}"],${root} [data-have="${id}"]`)?.focus({preventScroll:true});
- toast(`${was?'Zrušené':'✓ Hotové'}: ${r.n}`,()=>{setOn(id,was);save();render()})}
-function go(id){st.list=id;save();render();closeDrawer();window.scrollTo(0,0);const h=$('view').querySelector('h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+function toggle(id,sel){const was=isOn(id);setOn(id,!was);save();render();document.querySelector(sel)?.focus({preventScroll:true});toast(was?'Zrušené':'✓ Uložené',()=>{setOn(id,was);save();render()})}
+function go(id){st.list=id;save();render();closeDrawer();window.scrollTo(0,0);const h=$('view').querySelector('h1,h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
 $('view').addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
- if(b=q('.ck'))return toggle(b.dataset.id,'#view');
- if(b=q('[data-exp]')){const id=b.dataset.exp;openRows.has(id)?openRows.delete(id):openRows.add(id);render();document.querySelector(`#view [data-exp="${id}"]`)?.focus({preventScroll:true});return}
+ if(b=q('.ck'))return toggle(b.dataset.id,`#view [data-id="${b.dataset.id}"]`);
  if(b=q('[data-go]'))return go(b.dataset.go);
- if(b=q('[data-cmp]'))return openCmp(b.dataset.cmp);
+ if(b=q('[data-refresh]'))return pull(true);
  if(b=q('[data-way]')){const w=b.dataset.way;navigator.clipboard?.writeText(w).then(()=>toast('Skopírované: '+w),()=>toast(w));return}
  if(b=q('[data-gf]')){st.gf=b.dataset.gf;save();render();document.querySelector(`[data-gf="${st.gf}"]`).focus({preventScroll:true});return}
  if(b=q('[data-seen]')){st.seen.push(b.dataset.seen);save();render();return}
- if(b=q('[data-set]')){st.armSet=b.dataset.set;save();render();document.querySelector(`[data-set="${st.armSet}"]`).focus({preventScroll:true});return}
- if(b=q('[data-armmode]')){st.armMode=b.dataset.armmode;save();render();return}
- if(b=q('[data-slot]')){slotOpen={key:b.dataset.slot,rowId:b.dataset.row||null};slotDialog();$('itemDlg').showModal()}});
-$('itemBody').addEventListener('click',e=>{const b=e.target.closest('[data-have]');if(b)toggle(b.dataset.have,'#itemBody')});
-$('view').addEventListener('toggle',e=>{const f=e.target.dataset&&e.target.dataset.fold;if(f)e.target.open?openFolds.add(f):openFolds.delete(f)},true);
+ if(b=q('[data-slot]')){slotOpen=b.dataset.slot;slotDialog();$('itemDlg').showModal();$('itemDlg').scrollTop=0}});
+$('view').addEventListener('change',e=>{const s=e.target.dataset.reps,v=e.target.dataset.repv;if(!s&&!v)return;const id=s||v,x=st.rep[id]||[0,0];
+ if(s){if(e.target.value==='')return;x[0]=+e.target.value;x[1]=Math.min(x[1],MAX[x[0]])}else x[1]=Math.max(0,Math.min(MAX[x[0]],parseInt(e.target.value,10)||0));
+ st.rep[id]=x;save();render();document.querySelector(s?`[data-reps="${id}"]`:`[data-repv="${id}"]`)?.focus({preventScroll:true})});
+$('itemBody').addEventListener('click',e=>{const b=e.target.closest('[data-own]');if(b)toggle('own-'+b.dataset.own,`#itemBody [data-own="${b.dataset.own}"]`)});
 $('side').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)go(g.dataset.go)});
-$('party').addEventListener('change',e=>{st.lvl=lvNum(e.target.value);save();e.target.blur();render()});
 function openDrawer(){$('side').classList.add('open');$('scrim').classList.add('on');$('drawerBtn').setAttribute('aria-expanded','true');$('side').querySelector('[aria-current=true]')?.focus()}
 function closeDrawer(){$('side').classList.remove('open');$('scrim').classList.remove('on');$('drawerBtn').setAttribute('aria-expanded','false')}
 $('drawerBtn').addEventListener('click',openDrawer);$('scrim').addEventListener('click',closeDrawer);
@@ -592,12 +661,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer()});
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
 $('moreBtn').addEventListener('click',()=>$('moreDlg').showModal());
-function openCmp(id){const c=CMP.find(x=>x.id===id),n=c.cols.length;
- $('cmpTitle').textContent=c.h;$('cmpBody').innerHTML=`<div class="scroll"><table class="cmp"><tr><th>Slot</th>${c.cols.map(x=>`<th>${esc(x)}</th>`).join('')}<th>Odporúčanie</th></tr>${c.rows.map(r=>`<tr><td class="slot">${esc(r[0])}</td>${r.slice(1,n+1).map(v=>`<td class="${v.split(' / ').some(i=>r[n+1].includes(i.trim()))?'hit':''}">${esc(v)}</td>`).join('')}<td class="rec"><b>${esc(r[n+2])}</b><span>${esc(r[n+3])}</span></td></tr>`).join('')}</table></div>`;$('cmpDlg').showModal()}
-$('exportBtn').addEventListener('click',async e=>{const t=LISTS.map(L=>{const a=L.rows.filter(r=>!isOn(r.id));return a.length?`${label(L)}\n`+a.map(r=>`- ${r.n} (${r.k==='q'?r.w:r.sl+', '+r.src})`).join('\n'):''}).filter(Boolean).join('\n\n');try{await navigator.clipboard.writeText(t);e.target.textContent='Skopírované'}catch(x){e.target.textContent='Kopírovanie sa nepodarilo'}});
-render();
+render();pull(false);
 (async()=>{try{const db=await window.claude?.use?.('db');if(!db)return;ref=db.doc('progress/main');
- ref.onSnapshot(s=>{const d=s&&(typeof s.data==='function'?s.data():s);if(d&&d.checks&&!timer){st.checks=d.checks;st.lvl=lvNum(d.lvl);render();$('syncTxt').textContent='Odškrtnutia sú uložené v tvojom účte.'}},()=>{})}catch(e){}})();
+ ref.onSnapshot(s=>{const d=s&&(typeof s.data==='function'?s.data():s);if(d&&d.checks&&!timer){st.checks=d.checks;st.rep=d.rep||st.rep;render();$('syncTxt').textContent='Odškrtnutia sú uložené v tvojom účte.'}},()=>{})}catch(e){}})();
 }
 </script>
 </body>

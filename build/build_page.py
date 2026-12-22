@@ -7,11 +7,12 @@ rd = lambda n: json.loads((R / "data" / n).read_text(encoding="utf-8"))
 dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 imgs = None
 if len(sys.argv) > 1:
-    imgs = {p.relative_to(R / "img").with_suffix("").as_posix(): "data:image/png;base64," + base64.b64encode(p.read_bytes()).decode()
-            for p in sorted((R / "img").rglob("*.png"))}
+    imgs = {p.relative_to(R / "img").with_suffix("").as_posix(): f"data:image/{'jpeg' if p.suffix == '.jpg' else 'png'};base64," + base64.b64encode(p.read_bytes()).decode()
+            for p in sorted((R / "img").rglob("*.*g"))}
 s = (R / "build/page.tpl.html").read_text(encoding="utf-8")
-for k, v in {"S": rd("S.json"), "CMP": rd("CMP.json"), "IT": rd("items.json"), "SPECS": rd("specs.json"),
-             "GOLD": rd("gold.json"), "NEWS": rd("news.json")["items"], "IMGS": imgs}.items():
+for k, v in {"DEV": rd("deveol.json"), "GEAR": rd("gear.json"), "REP": rd("rep.json"), "STEPS": rd("steps.json"), "PREP": rd("prep.json"),
+             "SPECS": {k: {"b": x["b"], "st": x["st"]} for k, x in rd("specs.json").items()}, "BIS": rd("bis.json"), "GOLD": rd("gold.json"),
+             "NEWS": rd("news.json")["items"], "HAVE": sorted(int(p.stem) for p in (R / "img/gear").glob("*.jpg")), "IMGS": imgs}.items():
     assert s.count(f"__{k}__") == 1, k
     s = s.replace(f"__{k}__", dump(v))
 out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else R / "index.html"

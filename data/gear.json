@@ -1,0 +1,1927 @@
+{
+"Hruď": [
+{
+"id": 280057,
+"n": "Robes of Dark Summons",
+"q": 3,
+"st": {
+"sp": 21.0,
+"hit": 1.8,
+"sta": 14
+},
+"src": "Blackmaw Hold – Impaan the Imprisoner",
+"mat": "Cloth",
+"note": "Látka s 1,8 % hitu. Boss je z datamine."
+},
+{
+"id": 16666,
+"n": "Vest of Elements",
+"q": 3,
+"st": {
+"sp": 23.0,
+"int": 20,
+"sta": 13
+},
+"src": "Blackrock Spire – General Drakkisath",
+"mat": "Mail"
+},
+{
+"id": 18373,
+"n": "Chestplate of Tranquility",
+"q": 3,
+"st": {
+"sp": 23.0,
+"int": 20,
+"sta": 10
+},
+"src": "Dire Maul – Prince Tortheldrin",
+"mat": "Leather"
+},
+{
+"id": 22409,
+"n": "Tunic of the Crescent Moon",
+"q": 3,
+"st": {
+"sp": 15.0,
+"crit": 1.0,
+"int": 12,
+"sta": 14
+},
+"src": "Stratholme – Baron Rivendare",
+"mat": "Leather"
+},
+{
+"id": 15066,
+"n": "Ironfeather Breastplate",
+"q": 3,
+"st": {
+"sp": 21.0,
+"int": 12
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Leather"
+},
+{
+"id": 227004,
+"n": "Vest of The Five Thunders",
+"q": 4,
+"st": {
+"sp": 16.0,
+"int": 25,
+"sta": 14
+},
+"src": "Tier 0.5 – 4. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 278307,
+"n": "Starshaper Vestments",
+"q": 4,
+"st": {
+"sp": 36.0,
+"crit": 1.0,
+"int": 21,
+"sta": 15
+},
+"src": "Hyjal Summit – Anara Chillwind",
+"mat": "Leather",
+"raid": [
+"Hyjal Summit",
+"Anara Chillwind"
+]
+},
+{
+"id": 278251,
+"n": "Blightbark Hauberk",
+"q": 4,
+"st": {
+"sp": 27.0,
+"hit": 1.6,
+"int": 14,
+"sta": 16
+},
+"src": "Hyjal Summit – Ancient of Decay",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Ancient of Decay"
+]
+},
+{
+"id": 278931,
+"n": "Breastplate of the Drowned Moon",
+"q": 4,
+"st": {
+"sp": 27.0,
+"crit": 1.5,
+"int": 23,
+"sta": 12
+},
+"src": "Barrow Deeps – Well of Sorrow",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Well of Sorrow"
+]
+},
+{
+"id": 278314,
+"n": "Chain of the Dark Elder",
+"q": 4,
+"st": {
+"sp": 19.0,
+"int": 17
+},
+"src": "Hyjal Summit – Elder Minderel",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Elder Minderel"
+]
+}
+],
+"Plášť": [
+{
+"id": 272411,
+"n": "Arcanoweave Cloak",
+"q": 3,
+"st": {
+"sp": 16.0,
+"hit": 1.0,
+"int": 8
+},
+"src": "Pix Xizzix, Booty Bay – 75 Tarnished Undermine Real",
+"mat": "Cloth",
+"note": "Zdroje sa líšia: predajca Pix Xizzix alebo world drop."
+},
+{
+"id": 279270,
+"n": "Cloak of Earth and Sky",
+"q": 4,
+"st": {
+"nat": 15.0,
+"fire": 15.0,
+"sta": 16
+},
+"src": "Tailoring (vyrobiť alebo AH)",
+"mat": "Cloth"
+},
+{
+"id": 18510,
+"n": "Hide of the Wild",
+"q": 4,
+"st": {
+"sp": 14.0,
+"int": 10,
+"sta": 8
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": ""
+},
+{
+"id": 11623,
+"n": "Spritecaster Cape",
+"q": 3,
+"st": {
+"sp": 14.0,
+"int": 6,
+"sta": 5
+},
+"src": "Blackrock Depths – Houndmaster Grebmar",
+"mat": "Cloth"
+},
+{
+"id": 18350,
+"n": "Amplifying Cloak",
+"q": 3,
+"st": {
+"sp": 15.0
+},
+"src": "Dire Maul – Magister Kalendris",
+"mat": ""
+},
+{
+"id": 15421,
+"n": "Shroud of the Exile",
+"q": 3,
+"st": {
+"sp": 12.0,
+"int": 10,
+"sta": 7
+},
+"src": "Western Plaguelands – quest In Dreams",
+"mat": ""
+},
+{
+"id": 278539,
+"n": "Astral Veil",
+"q": 4,
+"st": {
+"sp": 19.0,
+"hit": 1.1,
+"int": 10,
+"sta": 10
+},
+"src": "Hyjal Summit – Time-Lost Battalion",
+"mat": "Cloth",
+"raid": [
+"Hyjal Summit",
+"Time-Lost Battalion"
+]
+},
+{
+"id": 278270,
+"n": "Decayer's Drape",
+"q": 4,
+"st": {
+"sp": 16.0,
+"hit": 1.0,
+"sta": 8
+},
+"src": "Hyjal Summit – Ancient of Decay",
+"mat": "Cloth",
+"raid": [
+"Hyjal Summit",
+"Ancient of Decay"
+]
+},
+{
+"id": 17078,
+"n": "Sapphiron Drape",
+"q": 4,
+"st": {
+"sp": 18.0,
+"crit": 0.5,
+"int": 11,
+"sta": 9
+},
+"src": "Onyxia's Lair – Onyxia",
+"mat": "Cloth",
+"raid": [
+"Onyxia's Lair",
+"Onyxia"
+]
+},
+{
+"id": 278514,
+"n": "Shroud of Bygone Thrones",
+"q": 4,
+"st": {
+"int": 11,
+"sta": 12
+},
+"src": "Hyjal Summit – Old Gloomlurker",
+"mat": "Cloth",
+"raid": [
+"Hyjal Summit",
+"Old Gloomlurker"
+]
+}
+],
+"Trinket": [
+{
+"id": 18471,
+"n": "Royal Seal of Eldre'Thalas",
+"q": 3,
+"st": {
+"sp": 18.0
+},
+"src": "Dire Maul – quest Frost Shock and You",
+"mat": "",
+"note": "Druhý trinket k Weakness Analyzeru."
+},
+{
+"id": 272438,
+"n": "Weakness Analyzer",
+"q": 3,
+"st": {
+"sp": 18.0
+},
+"src": "Pix Xizzix, Booty Bay – 125 Tarnished Undermine Real",
+"mat": "",
+"note": "Predajcu potvrdil zatiaľ jeden zdroj. Pri použití +5 % crit na 20 s alebo do prvého critu."
+},
+{
+"id": 270225,
+"n": "Jewel of the Guard Captain",
+"q": 2,
+"st": {
+"sp": 8,
+"crit": 0.5
+},
+"src": "The Hinterlands – quest Job Opening: Guard Captain of Revantusk Village",
+"mat": ""
+},
+{
+"id": 276744,
+"n": "Zarla's Snack Pouch",
+"q": 3,
+"st": {
+"sp": 11.0
+},
+"src": "Alcaz Prison – Blazeroar",
+"mat": ""
+},
+{
+"id": 13213,
+"n": "Smolderweb's Eye",
+"q": 3,
+"st": {
+"hit": 1.0
+},
+"src": "Blackrock Spire – Mother Smolderweb",
+"mat": ""
+},
+{
+"id": 249469,
+"n": "Frozen Heart of the Mountain",
+"q": 3,
+"st": {
+"hit": 0.9
+},
+"src": "Enchanting (vyrobiť alebo AH)",
+"mat": ""
+},
+{
+"id": 219345,
+"n": "Infernal Lasso",
+"q": 3,
+"st": {
+"sp": 8.0
+},
+"src": "Blasted Lands – quest Brought to Heel",
+"mat": ""
+},
+{
+"id": 19120,
+"n": "Rune of the Guard Captain",
+"q": 2,
+"st": {
+"hit": 0.7
+},
+"src": "The Hinterlands – quest Job Opening: Guard Captain of Revantusk Village",
+"mat": ""
+},
+{
+"id": 278304,
+"n": "Prism of Duality",
+"q": 4,
+"st": {
+"hit": 1.2
+},
+"src": "Hyjal Summit – Anara Chillwind",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Anara Chillwind"
+]
+},
+{
+"id": 17064,
+"n": "Shard of the Scale",
+"q": 4,
+"st": {
+"mp5": 8.0
+},
+"src": "Onyxia's Lair – Onyxia",
+"mat": "",
+"raid": [
+"Onyxia's Lair",
+"Onyxia"
+]
+}
+],
+"Zbraň": [
+{
+"id": 18048,
+"n": "Mastersmith's Hammer",
+"q": 3,
+"st": {
+"sp": 68.0,
+"hit": 1.0,
+"sta": 10
+},
+"src": "Blackrock Spire – Goraluk Anvilcrack",
+"mat": "Mace"
+},
+{
+"id": 13964,
+"n": "Witchblade",
+"q": 3,
+"st": {
+"sp": 72.0,
+"int": 8
+},
+"src": "Scholomance – Darkmaster Gandling",
+"mat": "Dagger"
+},
+{
+"id": 281586,
+"n": "Elderwild Construction Hammer",
+"q": 3,
+"st": {
+"sp": 68.0,
+"int": 10,
+"sta": 8
+},
+"src": "Mount Hyjal – quest Head Scratcher",
+"mat": "Mace"
+},
+{
+"id": 18321,
+"n": "Energetic Rod",
+"q": 3,
+"st": {
+"sp": 68.0,
+"int": 5
+},
+"src": "Dire Maul – Alzzin the Wildshaper",
+"mat": "Mace"
+},
+{
+"id": 11922,
+"n": "Blood-Etched Blade",
+"q": 3,
+"st": {
+"sp": 66.0,
+"sta": 12
+},
+"src": "Blackrock Depths – Hate'rel",
+"mat": "Dagger"
+},
+{
+"id": 13360,
+"n": "Gift of the Elven Magi",
+"q": 3,
+"st": {
+"sp": 45.0,
+"int": 10,
+"sta": 6
+},
+"src": "Stratholme – Grand Crusader Dathrohan",
+"mat": "Dagger"
+},
+{
+"id": 278209,
+"n": "Bandalar's Grasp",
+"q": 4,
+"st": {
+"hit": 1.1,
+"sta": 6
+},
+"src": "Hyjal Summit – Bandalar",
+"mat": "Fist Weapon",
+"raid": [
+"Hyjal Summit",
+"Bandalar"
+]
+},
+{
+"id": 13937,
+"n": "Headmaster's Charge",
+"q": 4,
+"st": {
+"sp": 65,
+"sta": 30
+},
+"src": "Scholomance – Darkmaster Gandling",
+"mat": "Staff",
+"th": 1,
+"note": "Obojručná palica. Jednoručka s druhou rukou dá viac."
+}
+],
+"Plecia": [
+{
+"id": 227003,
+"n": "Pauldrons of The Five Thunders",
+"q": 3,
+"st": {
+"sp": 19.0,
+"hit": 1.0,
+"int": 12,
+"sta": 11
+},
+"src": "Tier 0.5 – 3. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 276540,
+"n": "Spiritcaller Mantle",
+"q": 4,
+"st": {
+"sp": 12.0,
+"crit": 1.0,
+"int": 13,
+"sta": 15
+},
+"src": "Leatherworking 300 – treba Malleable Essence of Nature z raidov",
+"mat": "Mail",
+"late": 1
+},
+{
+"id": 18494,
+"n": "Denwatcher's Shoulders",
+"q": 3,
+"st": {
+"sp": 18.0,
+"int": 10,
+"sta": 10
+},
+"src": "Dire Maul – Guard Mol'dar",
+"mat": "Mail"
+},
+{
+"id": 15067,
+"n": "Ironfeather Shoulders",
+"q": 3,
+"st": {
+"sp": 15.0,
+"int": 20
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Leather"
+},
+{
+"id": 279904,
+"n": "Crystalline Pauldrons",
+"q": 3,
+"st": {
+"sp": 15.0,
+"crit": 0.5,
+"sta": 19
+},
+"src": "The Shaper's Terrace – quest Crystalline Elements",
+"mat": "Mail"
+},
+{
+"id": 12082,
+"n": "Wyrmhide Spaulders",
+"q": 2,
+"st": {
+"hit": 1.5
+},
+"src": "Blackrock Depths – quest A Taste of Flame",
+"mat": "Leather"
+},
+{
+"id": 278959,
+"n": "Skyhowl Spaulder",
+"q": 4,
+"st": {
+"sp": 28.0,
+"hit": 1.0,
+"int": 11
+},
+"src": "Barrow Deeps – Elder Tangleclaw",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Elder Tangleclaw"
+]
+},
+{
+"id": 278431,
+"n": "Pauldrons of the Hollow God",
+"q": 4,
+"st": {
+"sp": 18.0,
+"hit": 1.5,
+"int": 22,
+"sta": 10
+},
+"src": "Hyjal Summit – Gharalis the Abyssal",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Gharalis the Abyssal"
+]
+},
+{
+"id": 278481,
+"n": "Final Bloom Spaulders",
+"q": 4,
+"st": {
+"sp": 18.0,
+"int": 20,
+"mp5": 4.0
+},
+"src": "Hyjal Summit – The Wild King",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"The Wild King"
+]
+},
+{
+"id": 278942,
+"n": "Gravesilk Mantle",
+"q": 4,
+"st": {
+"sp": 11.0,
+"int": 15,
+"mp5": 4.0,
+"sta": 21
+},
+"src": "Barrow Deeps – Khalith the Dreadspinner",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Khalith the Dreadspinner"
+]
+}
+],
+"Prsteň": [
+{
+"id": 275969,
+"n": "Initiate's Signet of Brilliance",
+"q": 3,
+"st": {
+"sp": 8,
+"crit": 1,
+"sta": 6
+},
+"src": "The Watchers – Friendly",
+"mat": "",
+"late": 1,
+"note": "Dá sa nosiť len jeden Watcher's Ring. Ako ho získaš, databáza zatiaľ nepotvrdila."
+},
+{
+"id": 275973,
+"n": "Tracker's Signet of Brilliance",
+"q": 3,
+"st": {
+"sp": 10,
+"crit": 1,
+"sta": 8
+},
+"src": "The Watchers – Honored",
+"mat": "",
+"late": 1,
+"note": "Dá sa nosiť len jeden Watcher's Ring. Ako ho získaš, databáza zatiaľ nepotvrdila."
+},
+{
+"id": 275977,
+"n": "Watcher's Signet of Brilliance",
+"q": 4,
+"st": {
+"sp": 15,
+"crit": 1,
+"sta": 10
+},
+"src": "The Watchers – Revered",
+"mat": "",
+"late": 1,
+"note": "Dá sa nosiť len jeden Watcher's Ring. Ako ho získaš, databáza zatiaľ nepotvrdila."
+},
+{
+"id": 275982,
+"n": "Warden's Signet of Brilliance",
+"q": 4,
+"st": {
+"sp": 18,
+"crit": 1.1,
+"sta": 12
+},
+"src": "The Watchers – Exalted",
+"mat": "",
+"late": 1,
+"note": "Dá sa nosiť len jeden Watcher's Ring. Ako ho získaš, databáza zatiaľ nepotvrdila."
+},
+{
+"id": 22339,
+"n": "Rune Band of Wizardry",
+"q": 3,
+"st": {
+"sp": 13.0,
+"hit": 1.0,
+"sta": 7
+},
+"src": "Upper Blackrock Spire – Lord Valthalak",
+"mat": ""
+},
+{
+"id": 272406,
+"n": "Channeler's Ring",
+"q": 3,
+"st": {
+"sp": 9.0,
+"hit": 1.0,
+"int": 14
+},
+"src": "Pix Xizzix, Booty Bay – 75 Tarnished Undermine Real",
+"mat": "",
+"note": "Predajcu potvrdil zatiaľ jeden zdroj."
+},
+{
+"id": 12545,
+"n": "Eye of Orgrimmar",
+"q": 3,
+"st": {
+"sp": 18.0,
+"int": 7
+},
+"src": "Blackrock Depths – quest The Princess Saved?",
+"mat": ""
+},
+{
+"id": 22433,
+"n": "Don Mauricio's Band of Domination",
+"q": 3,
+"st": {
+"sp": 11.0,
+"crit": 1.0,
+"sta": 10
+},
+"src": "Scholomance – Darkmaster Gandling",
+"mat": ""
+},
+{
+"id": 275738,
+"n": "Jereman's Bauble",
+"q": 3,
+"st": {
+"sp": 15.0,
+"int": 11
+},
+"src": "Mount Hyjal – quest Return to Jereman",
+"mat": ""
+},
+{
+"id": 276073,
+"n": "Band of the Damned",
+"q": 3,
+"st": {
+"sp": 15.0,
+"int": 11
+},
+"src": "Scholomance – Vectus",
+"mat": ""
+},
+{
+"id": 17045,
+"n": "Blood of the Martyr",
+"q": 3,
+"st": {
+"sp": 12.0,
+"int": 10,
+"sta": 10
+},
+"src": "Stratholme – quest Aurius' Reckoning",
+"mat": ""
+},
+{
+"id": 13392,
+"n": "The Postmaster's Seal",
+"q": 3,
+"st": {
+"sp": 13.0,
+"int": 3,
+"sta": 6
+},
+"src": "Stratholme – Postmaster Malown",
+"mat": ""
+},
+{
+"id": 278547,
+"n": "Nighthunt Signet",
+"q": 4,
+"st": {
+"sp": 14.0,
+"int": 8,
+"sta": 10
+},
+"src": "Hyjal Summit – Sylvestris Dusksong",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Sylvestris Dusksong"
+]
+},
+{
+"id": 280213,
+"n": "Darkened Apotheosis Signet",
+"q": 4,
+"st": {
+"sp": 13.0,
+"int": 9,
+"sta": 10
+},
+"src": "Hyjal Summit – The Wild King",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"The Wild King"
+]
+},
+{
+"id": 278311,
+"n": "Ring of Last Light",
+"q": 4,
+"st": {
+"hit": 0.8,
+"crit": 1.0,
+"sta": 10
+},
+"src": "Hyjal Summit – Anara Chillwind",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Anara Chillwind"
+]
+},
+{
+"id": 278426,
+"n": "Gloomrunner's Ring",
+"q": 4,
+"st": {
+"hit": 1.5,
+"sta": 13
+},
+"src": "Hyjal Summit – Old Gloomlurker",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Old Gloomlurker"
+]
+},
+{
+"id": 278519,
+"n": "Votive Ring",
+"q": 4,
+"st": {
+"sp": 11.0,
+"int": 10,
+"sta": 10
+},
+"src": "Hyjal Summit – Bandalar",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Bandalar"
+]
+},
+{
+"id": 278927,
+"n": "Purified Loop",
+"q": 4,
+"st": {
+"int": 8,
+"sta": 13
+},
+"src": "Barrow Deeps – Well of Sorrow",
+"mat": "",
+"raid": [
+"Barrow Deeps",
+"Well of Sorrow"
+]
+}
+],
+"Pás": [
+{
+"id": 18676,
+"n": "Sash of the Windreaver",
+"q": 3,
+"st": {
+"nat": 30.0,
+"int": 7,
+"sta": 6
+},
+"src": "World drop (BoE, pozri AH)",
+"mat": "Mail",
+"note": "Bonus platí len na Nature: Lightning Bolt, Chain Lightning, Earth Shock."
+},
+{
+"id": 18721,
+"n": "Barrage Girdle",
+"q": 3,
+"st": {
+"sp": 23.0,
+"int": 8,
+"sta": 8
+},
+"src": "Stratholme – Cannon Master Willey",
+"mat": "Mail"
+},
+{
+"id": 11662,
+"n": "Ban'thok Sash",
+"q": 3,
+"st": {
+"sp": 12.0,
+"hit": 1.0,
+"int": 10,
+"sta": 10
+},
+"src": "Blackrock Depths – Ring of Law",
+"mat": "Cloth"
+},
+{
+"id": 275741,
+"n": "Ketharas' Linked Belt",
+"q": 3,
+"st": {
+"sp": 20.0,
+"int": 13,
+"sta": 10
+},
+"src": "Mount Hyjal – quest Work Well Done",
+"mat": "Mail"
+},
+{
+"id": 227008,
+"n": "Cord of The Five Thunders",
+"q": 3,
+"st": {
+"sp": 11.0,
+"crit": 1.0,
+"int": 14,
+"sta": 10
+},
+"src": "Tier 0.5 – 2. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 18504,
+"n": "Girdle of Insight",
+"q": 3,
+"st": {
+"sp": 15.0,
+"int": 23,
+"sta": 9
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Leather"
+},
+{
+"id": 278320,
+"n": "Waistband of Ala'ro",
+"q": 4,
+"st": {
+"sp": 20.0,
+"hit": 1.0,
+"int": 14,
+"sta": 19
+},
+"src": "Hyjal Summit – Elder Minderel",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Elder Minderel"
+]
+},
+{
+"id": 279489,
+"n": "Starcaller Cord",
+"q": 4,
+"st": {
+"sp": 25.0,
+"int": 15,
+"sta": 17
+},
+"src": "Hyjal Summit – Time-Lost Battalion",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Time-Lost Battalion"
+]
+},
+{
+"id": 278295,
+"n": "Girdle of Soothing Winds",
+"q": 4,
+"st": {
+"sp": 12.0,
+"crit": 1.0,
+"int": 21,
+"sta": 16
+},
+"src": "Hyjal Summit – Sylvestris Dusksong",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Sylvestris Dusksong"
+]
+}
+],
+"Ruky": [
+{
+"id": 17721,
+"n": "Gloves of the Greatfather",
+"q": 2,
+"st": {
+"sp": 24.0,
+"nat": 10.0
+},
+"src": "Leatherworking 165 (BoE, pozri AH)",
+"mat": "Leather",
+"note": "Pattern je vzácny drop (Southsea Freebooter, Tanaris), preto najprv pozri AH. Prerušia ti bonus za 3 kusy setu."
+},
+{
+"id": 20133,
+"n": "Skyfury Gauntlets",
+"q": 4,
+"st": {
+"sp": 14.0,
+"hit": 1.0,
+"crit": 1.0,
+"sta": 12
+},
+"src": "Scholomance – quest The Darkreaver Menace (shaman)",
+"mat": "Mail",
+"note": "Odmena je len pre Shamana."
+},
+{
+"id": 12632,
+"n": "Storm Gauntlets",
+"q": 3,
+"st": {
+"sp": 18.0,
+"hit": 1.0,
+"sta": 7
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Mail"
+},
+{
+"id": 227006,
+"n": "Gauntlets of The Five Thunders",
+"q": 4,
+"st": {
+"sp": 12.0,
+"hit": 1.0,
+"int": 14,
+"sta": 12
+},
+"src": "Tier 0.5 – 2. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 276539,
+"n": "Spiritcaller Gloves",
+"q": 4,
+"st": {
+"sp": 13.0,
+"hit": 0.9,
+"int": 12,
+"sta": 14
+},
+"src": "Leatherworking 300 – treba Malleable Essence of Nature z raidov",
+"mat": "Mail",
+"late": 1
+},
+{
+"id": 20296,
+"n": "Green Dragonscale Gauntlets",
+"q": 3,
+"st": {
+"sp": 14.0,
+"sta": 5
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Mail"
+},
+{
+"id": 278510,
+"n": "Thunderwake Handguards",
+"q": 4,
+"st": {
+"sp": 20.0,
+"hit": 1.4,
+"int": 10,
+"sta": 18
+},
+"src": "Hyjal Summit – Old Gloomlurker",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Old Gloomlurker"
+]
+},
+{
+"id": 278496,
+"n": "Starbreaker Gauntlets",
+"q": 4,
+"st": {
+"nat": 19.0,
+"crit": 1.0,
+"int": 15,
+"sta": 10
+},
+"src": "Hyjal Summit – Bandalar",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Bandalar"
+]
+},
+{
+"id": 278918,
+"n": "Gemcutter's Grips",
+"q": 4,
+"st": {
+"crit": 1.0,
+"sta": 12
+},
+"src": "Barrow Deeps – Amethrax",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Amethrax"
+]
+}
+],
+"Nohy": [
+{
+"id": 252486,
+"n": "Ironfeather Leggings",
+"q": 4,
+"st": {
+"sp": 38.0,
+"crit": 1.0,
+"int": 18
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Leather"
+},
+{
+"id": 252606,
+"n": "Pristine Scorpid Leggings",
+"q": 4,
+"st": {
+"sp": 38.0,
+"crit": 1.0
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Mail"
+},
+{
+"id": 227005,
+"n": "Kilt of The Five Thunders",
+"q": 3,
+"st": {
+"sp": 19.0,
+"hit": 1.0,
+"int": 16,
+"sta": 13
+},
+"src": "Tier 0.5 – 3. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 12756,
+"n": "Leggings of Arcana",
+"q": 4,
+"st": {
+"sp": 27.0,
+"int": 20
+},
+"src": "Winterspring – quest Leggings of Arcana",
+"mat": "Leather"
+},
+{
+"id": 276538,
+"n": "Spiritcaller Kilt",
+"q": 4,
+"st": {
+"sp": 27.0,
+"int": 19,
+"sta": 20
+},
+"src": "Leatherworking 300 – treba Malleable Essence of Nature z raidov",
+"mat": "Mail",
+"late": 1
+},
+{
+"id": 12945,
+"n": "Legplates of the Chromatic Defier",
+"q": 4,
+"st": {
+"sp": 15.0,
+"int": 16,
+"sta": 14
+},
+"src": "Western Plaguelands – quest Legplates of the Chromatic Defier",
+"mat": "Mail"
+},
+{
+"id": 278309,
+"n": "Starfall Leggings",
+"q": 4,
+"st": {
+"sp": 13.0,
+"int": 12,
+"sta": 15
+},
+"src": "Hyjal Summit – Anara Chillwind",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Anara Chillwind"
+]
+},
+{
+"id": 278611,
+"n": "Legguards of Bitter Cold",
+"q": 4,
+"st": {
+"crit": 1.0,
+"int": 17,
+"sta": 18
+},
+"src": "Barrow Deeps – Chillhowl",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Chillhowl"
+]
+}
+],
+"Hlava": [
+{
+"id": 22267,
+"n": "Spellweaver's Turban",
+"q": 3,
+"st": {
+"sp": 33.0,
+"hit": 1.0
+},
+"src": "Upper Blackrock Spire – General Drakkisath",
+"mat": "Cloth"
+},
+{
+"id": 252604,
+"n": "Blue Dragonscale Helm",
+"q": 4,
+"st": {
+"sp": 25.0,
+"hit": 1.0,
+"int": 18
+},
+"src": "Leatherworking 300 (BoE, pozri AH)",
+"mat": "Mail"
+},
+{
+"id": 227002,
+"n": "Coif of The Five Thunders",
+"q": 4,
+"st": {
+"sp": 21.0,
+"crit": 1.0,
+"int": 25,
+"sta": 12
+},
+"src": "Tier 0.5 – 4. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 252561,
+"n": "Living Crown",
+"q": 4,
+"st": {
+"sp": 25.0,
+"int": 18
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Leather"
+},
+{
+"id": 18479,
+"n": "Carrion Scorpid Helm",
+"q": 2,
+"st": {
+"sp": 18.0,
+"hit": 1.0,
+"sta": 14
+},
+"src": "Dire Maul – Cho'Rush the Observer",
+"mat": "Mail"
+},
+{
+"id": 22407,
+"n": "Helm of the New Moon",
+"q": 3,
+"st": {
+"sp": 23.0,
+"int": 14,
+"sta": 14
+},
+"src": "Stratholme – Cannon Master Willey",
+"mat": "Leather"
+},
+{
+"id": 278417,
+"n": "Helm of the Murkwatch",
+"q": 4,
+"st": {
+"sp": 23.0,
+"hit": 1.2,
+"int": 17,
+"sta": 23
+},
+"src": "Hyjal Summit – Old Gloomlurker",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Old Gloomlurker"
+]
+},
+{
+"id": 278450,
+"n": "Phantomspeaker Mask",
+"q": 4,
+"st": {
+"sp": 18.0,
+"crit": 1.0,
+"int": 24,
+"sta": 19
+},
+"src": "Hyjal Summit – Kathris the Haunted",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Kathris the Haunted"
+]
+},
+{
+"id": 278914,
+"n": "Crystalheart Skullcap",
+"q": 4,
+"st": {
+"sp": 18.0,
+"int": 24
+},
+"src": "Barrow Deeps – Amethrax",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Amethrax"
+]
+},
+{
+"id": 278206,
+"n": "Dreamcaller's Visage",
+"q": 4,
+"st": {
+"sp": 13.0,
+"int": 13,
+"mp5": 8.0,
+"sta": 27
+},
+"src": "Hyjal Summit – Bandalar",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Bandalar"
+]
+},
+{
+"id": 278524,
+"n": "Moon Guard Warhelm",
+"q": 4,
+"st": {
+"crit": 0.5,
+"sta": 20
+},
+"src": "Hyjal Summit – Anara Chillwind",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Anara Chillwind"
+]
+}
+],
+"Zápästie": [
+{
+"id": 18458,
+"n": "Modest Armguards",
+"q": 2,
+"st": {
+"sp": 12.0,
+"int": 10
+},
+"src": "Dire Maul – Guard Mol'dar",
+"mat": "Mail"
+},
+{
+"id": 13969,
+"n": "Loomguard Armbraces",
+"q": 3,
+"st": {
+"sp": 10.0,
+"int": 7,
+"sta": 6
+},
+"src": "Scholomance – Kirtonos the Herald",
+"mat": "Mail"
+},
+{
+"id": 252571,
+"n": "Skycaller's Mail Bracers",
+"q": 3,
+"st": {
+"sp": 10.0,
+"int": 7,
+"sta": 6
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Mail"
+},
+{
+"id": 227001,
+"n": "Bindings of The Five Thunders",
+"q": 3,
+"st": {
+"sp": 8.0,
+"int": 11,
+"sta": 8
+},
+"src": "Tier 0.5 – 1. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 13179,
+"n": "Brazecore Armguards",
+"q": 3,
+"st": {
+"sp": 8.0,
+"int": 8,
+"sta": 10
+},
+"src": "Blackrock Spire – War Master Voone",
+"mat": "Mail"
+},
+{
+"id": 12966,
+"n": "Blackmist Armguards",
+"q": 3,
+"st": {
+"hit": 1.0,
+"sta": 13
+},
+"src": "Blackrock Spire – The Beast",
+"mat": "Leather"
+},
+{
+"id": 279494,
+"n": "Vambraces of Echoing Stone",
+"q": 4,
+"st": {
+"sp": 23.0,
+"crit": 1.0,
+"int": 7,
+"sta": 8
+},
+"src": "Barrow Deeps – Amethrax",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Amethrax"
+]
+},
+{
+"id": 278213,
+"n": "Stormroot Bindings",
+"q": 4,
+"st": {
+"sp": 21.0,
+"int": 7,
+"sta": 10
+},
+"src": "Hyjal Summit – Bandalar",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Bandalar"
+]
+},
+{
+"id": 278321,
+"n": "Snowdrift Bindings",
+"q": 4,
+"st": {
+"sp": 6.0,
+"crit": 0.5,
+"int": 19,
+"sta": 12
+},
+"src": "Hyjal Summit – Elder Minderel",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Elder Minderel"
+]
+},
+{
+"id": 278257,
+"n": "Spiritbound Wristguards",
+"q": 4,
+"st": {
+"sp": 10.0,
+"int": 9,
+"sta": 10
+},
+"src": "Hyjal Summit – Time-Lost Battalion",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Time-Lost Battalion"
+]
+}
+],
+"Krk": [
+{
+"id": 19426,
+"n": "Orb of the Darkmoon",
+"q": 4,
+"st": {
+"sp": 22.0,
+"sta": 11
+},
+"src": "Darkmoon Faire – 1200 tiketov",
+"mat": "",
+"note": "Zbieranie tiketov je dlhodobé. Ber ho len popri farmení.",
+"late": 1
+},
+{
+"id": 22403,
+"n": "Nacreous Shell Necklace",
+"q": 3,
+"st": {
+"sp": 9.0,
+"hit": 1.0,
+"int": 8,
+"sta": 7
+},
+"src": "Stratholme – Cannon Master Willey",
+"mat": ""
+},
+{
+"id": 14558,
+"n": "Lady Maye's Pendant",
+"q": 4,
+"st": {
+"sp": 11.0,
+"int": 19,
+"sta": 10
+},
+"src": "Blackrock Spire – General Drakkisath",
+"mat": ""
+},
+{
+"id": 275736,
+"n": "Horn of Ve'han",
+"q": 3,
+"st": {
+"hit": 1.3,
+"sta": 10
+},
+"src": "Mount Hyjal – quest Work Well Done",
+"mat": ""
+},
+{
+"id": 18723,
+"n": "Animated Chain Necklace",
+"q": 3,
+"st": {
+"sp": 11.0,
+"sta": 8
+},
+"src": "Stratholme – Ramstein the Gorger",
+"mat": ""
+},
+{
+"id": 22150,
+"n": "Beads of Ogre Might",
+"q": 3,
+"st": {
+"hit": 1.0,
+"sta": 7
+},
+"src": "Dire Maul – quest Falrin's Vendetta",
+"mat": ""
+},
+{
+"id": 278546,
+"n": "Shockseed Amulet",
+"q": 4,
+"st": {
+"sp": 15.0,
+"crit": 1.0,
+"sta": 13
+},
+"src": "Hyjal Summit – Sylvestris Dusksong",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Sylvestris Dusksong"
+]
+},
+{
+"id": 278453,
+"n": "Whisperchain Amulet",
+"q": 4,
+"st": {
+"sp": 8.0,
+"crit": 1.0,
+"sta": 13
+},
+"src": "Hyjal Summit – Kathris the Haunted",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Kathris the Haunted"
+]
+},
+{
+"id": 278298,
+"n": "Skywarden Pendant",
+"q": 4,
+"st": {
+"hit": 1.0,
+"crit": 0.5,
+"sta": 6
+},
+"src": "Hyjal Summit – Sylvestris Dusksong",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Sylvestris Dusksong"
+]
+},
+{
+"id": 278271,
+"n": "Seed of Unreason",
+"q": 4,
+"st": {
+"crit": 1.0,
+"int": 9
+},
+"src": "Hyjal Summit – Ancient of Decay",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Ancient of Decay"
+]
+},
+{
+"id": 278933,
+"n": "Riptide Pendant",
+"q": 4,
+"st": {
+"crit": 1.0,
+"sta": 10
+},
+"src": "Barrow Deeps – Well of Sorrow",
+"mat": "",
+"raid": [
+"Barrow Deeps",
+"Well of Sorrow"
+]
+},
+{
+"id": 278475,
+"n": "Gorget of Remorse",
+"q": 4,
+"st": {
+"hit": 0.5,
+"sta": 14
+},
+"src": "Hyjal Summit – Nythus the Dreambound",
+"mat": "",
+"raid": [
+"Hyjal Summit",
+"Nythus the Dreambound"
+]
+}
+],
+"Druhá ruka": [
+{
+"id": 18316,
+"n": "Obsidian Bauble",
+"q": 3,
+"st": {
+"sp": 15.0,
+"crit": 0.5,
+"int": 9
+},
+"src": "Dire Maul East – Pusillin",
+"mat": "",
+"note": "Drop podľa Timesaveru, WarcraftMaps uvádza world drop."
+},
+{
+"id": 22336,
+"n": "Draconian Aegis of the Legion",
+"q": 3,
+"st": {
+"sp": 18.0,
+"sta": 7
+},
+"src": "Blackrock Spire – Lord Valthalak",
+"mat": "Shield"
+},
+{
+"id": 279262,
+"n": "Evergreen Shield",
+"q": 4,
+"st": {
+"sp": 8.0,
+"crit": 1.0,
+"sta": 16
+},
+"src": "Blacksmithing (vyrobiť alebo AH)",
+"mat": "Shield"
+},
+{
+"id": 13205,
+"n": "Rhombeard Protector",
+"q": 3,
+"st": {
+"sp": 12.0,
+"int": 14
+},
+"src": "Blackrock Spire – Gizrul the Slavener",
+"mat": "Shield"
+},
+{
+"id": 18485,
+"n": "Observer's Shield",
+"q": 3,
+"st": {
+"hit": 1.0,
+"int": 14,
+"sta": 7
+},
+"src": "Dire Maul – Cho'Rush the Observer",
+"mat": "Shield"
+},
+{
+"id": 22319,
+"n": "Tome of Divine Right",
+"q": 3,
+"st": {
+"sp": 9.0,
+"int": 6,
+"sta": 6
+},
+"src": "Blackrock Spire – Mor Grayhoof",
+"mat": ""
+}
+],
+"Topánky": [
+{
+"id": 276541,
+"n": "Spiritcaller Boots",
+"q": 4,
+"st": {
+"sp": 25.0,
+"int": 11,
+"sta": 14
+},
+"src": "Leatherworking 300 – treba Malleable Essence of Nature z raidov",
+"mat": "Mail",
+"note": "Najlepší z vyrábaných Spiritcaller kusov. Naraz môžeš nosiť jeden, po Revered s Guardians of Hyjal dva.",
+"late": 1
+},
+{
+"id": 227007,
+"n": "Slippers of The Five Thunders",
+"q": 4,
+"st": {
+"sp": 21.0,
+"int": 16,
+"sta": 12
+},
+"src": "Tier 0.5 – 3. časť",
+"mat": "Mail",
+"set": 1
+},
+{
+"id": 18322,
+"n": "Waterspout Boots",
+"q": 3,
+"st": {
+"sp": 22.0,
+"int": 8
+},
+"src": "Dire Maul – Hydrospawn",
+"mat": "Leather"
+},
+{
+"id": 22240,
+"n": "Greaves of Withering Despair",
+"q": 3,
+"st": {
+"sp": 11.0,
+"hit": 1.0,
+"int": 10,
+"sta": 10
+},
+"src": "Blackrock Depths – High Interrogator Gerstahn",
+"mat": "Mail"
+},
+{
+"id": 275621,
+"n": "Broodwatcher's Treaders",
+"q": 3,
+"st": {
+"sp": 14.0,
+"sta": 10
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Mail"
+},
+{
+"id": 252472,
+"n": "Mender's Leather Boots",
+"q": 3,
+"st": {
+"sp": 9.0,
+"int": 11,
+"sta": 9
+},
+"src": "Leatherworking (vyrobiť alebo AH)",
+"mat": "Leather"
+},
+{
+"id": 278301,
+"n": "Phasewalkers",
+"q": 4,
+"st": {
+"sp": 28.0,
+"int": 17
+},
+"src": "Hyjal Summit – Anara Chillwind",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Anara Chillwind"
+]
+},
+{
+"id": 278238,
+"n": "Thornrot Treads",
+"q": 4,
+"st": {
+"sp": 6.0,
+"int": 18,
+"sta": 8
+},
+"src": "Hyjal Summit – Ancient of Decay",
+"mat": "Mail",
+"raid": [
+"Hyjal Summit",
+"Ancient of Decay"
+]
+},
+{
+"id": 278919,
+"n": "Pulsewalker Boots",
+"q": 4,
+"st": {
+"crit": 1.0,
+"sta": 12
+},
+"src": "Barrow Deeps – Amethrax",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Amethrax"
+]
+},
+{
+"id": 278656,
+"n": "Snowrunners",
+"q": 4,
+"st": {
+"int": 13,
+"sta": 16
+},
+"src": "Barrow Deeps – Chillhowl",
+"mat": "Mail",
+"raid": [
+"Barrow Deeps",
+"Chillhowl"
+]
+}
+],
+"Totem": [
+{
+"id": 23199,
+"n": "Totem of the Storm",
+"q": 3,
+"st": {
+"nat": 33
+},
+"src": "Dire Maul – Mushgog, aj world drop (BoE, pozri AH)",
+"mat": "Totem",
+"note": "Lightning Bolt a Chain Lightning až o 33 silnejšie. Teraz nosíš totem s ilvl 10."
+}
+]
+}
